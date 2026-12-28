@@ -1,5 +1,6 @@
 /** What each button does to the demo data. The real rules live in the backend (server/src/services). */
 import { useAuth } from '@/store/auth';
+import { CODES, nextCode } from '@/modules/codes';
 import { find, newId, nextNo, put, settings, table } from './store';
 
 export class DemoError extends Error { constructor(public status: number, m: string) { super(m); } }
@@ -140,7 +141,7 @@ export function act(api: string, id: string, name: string, b: any): any {
     case 'journals/reverse': made = create('journals', { date: day(), narration: `Reversal of ${d.no}: ${b.reason}`, lines: d.lines.map((l: any) => ({ account: l.account._id, debit: l.credit, credit: l.debit })) }, { sourceType: 'reversal' }); d.status = 'reversed'; d.reversedBy = small(made); break;
     case 'leave-requests/submit': ask('LeaveRequest', d, 'hr:approve', '/hr/leave', `${d.employee.name}: ${d.days} day(s) of ${d.type} leave`, 0, d.reason); break;
     case 'payroll-runs/submit': ask('PayrollRun', d, 'payroll:approve', '/hr/payroll', `Payroll for ${d.month}, ${d.lines.length} employees`, d.net); break; case 'payroll-runs/pay': d.status = 'paid'; d.paidOn = day(b.date); d.paidFrom = small(find('accounts', b.account)); break;
-    case 'leads/convert': made = put('customers', { _id: newId(), createdAt: now(), code: nextNo('CUS'), name: d.business || d.name, contactPerson: d.name, phone: d.phone, type: 'retailer', address: { city: d.city }, creditLimit: 0, creditDays: 15, outstanding: 0, isActive: true }); d.status = 'converted'; d.customer = small(made); break;
+    case 'leads/convert': made = put('customers', { _id: newId(), createdAt: now(), code: nextCode(table('customers').map((c) => c.code), CODES.customers({})), name: d.business || d.name, contactPerson: d.name, phone: d.phone, type: 'retailer', address: { city: d.city }, creditLimit: 0, creditDays: 15, outstanding: 0, isActive: true }); d.status = 'converted'; d.customer = small(made); break;
     default: throw bad('This action is not available in the demo', 404);
   }
   for (const a of table('approvals')) if (a.docId === id && a.status === 'pending' && name === 'cancel') { a.status = 'cancelled'; put('approvals', a); }

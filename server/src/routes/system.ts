@@ -87,6 +87,9 @@ x.get('/lookups/:type', async (req, res) => {
   if (req.params.type === 'items' && req.query.stock) { const lv = await M.StockLevel.find({ item: { $in: rows.map((r: any) => r.value) } }).lean() as any[]; for (const r of rows) r.available = Math.round(lv.filter((y) => String(y.item) === String(r.value)).reduce((s, y) => s + y.onHand - y.reserved - y.held, 0) * 1000) / 1000; }
   res.json(rows);
 });
+/** Codes already in use, so the form can suggest the next free one. */
+const CODED: Record<string, [any, string]> = { items: [M.Item, 'inventory'], warehouses: [M.Warehouse, 'inventory'], suppliers: [M.Supplier, 'suppliers'], customers: [M.Customer, 'customers'], employees: [M.Employee, 'hr'], machines: [M.Machine, 'machines'], accounts: [M.Account, 'finance'] };
+x.get('/:kind/codes', async (req, res, next) => { const c = Object.hasOwn(CODED, req.params.kind) ? CODED[req.params.kind] : undefined; if (!c) return next(); if (!can(`${c[1]}:create`)) throw forbidden(); res.json(await c[0].distinct('code')); });
 /** Open quantities for a source document, used to prefill the next step. */
 x.get('/prefill/:type/:id', async (req, res) => {
   const { type } = req.params; const key = id.parse(req.params.id); const need = (p: string) => { if (!can(p)) throw forbidden(); }; const q3 = (n: number) => Math.round(n * 1000) / 1000;

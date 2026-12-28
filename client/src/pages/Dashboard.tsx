@@ -1,21 +1,15 @@
-import { ArrowDownRight, ArrowUpRight, Banknote, ChevronRight, Droplets, Factory, Gauge as GaugeIcon, HandCoins, Megaphone, PackageCheck, Target, TrendingUp, Truck, UserRound, Wallet, type LucideIcon } from 'lucide-react';
-import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { ArrowDownRight, ArrowUpRight, Banknote, ChevronRight, Droplets, Factory, FileText, Gauge as GaugeIcon, HandCoins, Megaphone, PackageCheck, Stamp, Target, TrendingUp, Truck, UserRound, Wallet, type LucideIcon } from 'lucide-react';
+import type { CSSProperties, ReactNode } from 'react';
 import { Link } from 'react-router';
 import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell as Slice, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import { Avatar } from '@/components/Brand';
+import { CountUp, still } from '@/components/CountUp';
 import { FlowChart } from '@/components/FlowChart';
 import { HUE } from '@/components/Look';
 import { Badge, Button, ErrorBox, Loading } from '@/components/ui';
 import { adDate, bs, cn, compact, money, qty, title, useFetch } from '@/lib/utils';
 import { can, useAuth } from '@/store/auth';
 
-const still = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-/** Counts up to the value once, when the card first appears. */
-function CountUp({ to, format }: { to: number; format: (n: number) => string }) {
-  const [n, setN] = useState(() => (still() ? to : 0)); const from = useRef(0);
-  useEffect(() => { if (still()) { setN(to); return; } let id = 0; const t0 = performance.now(); const a = from.current; const step = (t: number) => { const p = Math.min(1, Math.max(0, (t - t0) / 900)); const v = a + (to - a) * (1 - (1 - p) ** 3); from.current = v; setN(p === 1 ? to : v); if (p < 1) id = requestAnimationFrame(step); }; id = requestAnimationFrame(step); return () => cancelAnimationFrame(id); }, [to]);
-  return <><span aria-hidden="true">{format(n)}</span><span className="sr-only">{format(to)}</span></>;
-}
 interface K { icon: LucideIcon; hue: keyof typeof HUE; label: string; value: number; format: (n: number) => string; sub: string; to: string; warn?: boolean; change?: number }
 function Kpi({ k, i }: { k: K; i: number }) {
   const [tile, card, glow] = HUE[k.hue]; const up = (k.change ?? 0) >= 0;
@@ -39,6 +33,17 @@ function Machine({ m }: { m: any }) {
     <span className="min-w-0 flex-1"><span className="flex items-center gap-1.5 font-semibold"><span className="relative flex size-2"><span className={cn('absolute inset-0 rounded-full', run ? 'animate-[ping-soft_1.6s_ease-out_2] bg-emerald-500' : 'bg-red-500')} /><span className={cn('relative size-2 rounded-full', run ? 'bg-emerald-500' : 'bg-red-500')} /></span>{m.code}<span className="ml-auto text-xs font-normal text-muted">{qty(Math.round(m.runningHours))} h run, {qty(m.downtimeHours)} h down</span></span><span className="mb-1 mt-1 block text-xs text-muted">{left > 0 ? `Next service in ${left} h` : 'Service is due'}</span><Meter pct={used} color={used >= 90 ? '#dc2626' : '#2f8f5b'} /></span></Link></li>;
 }
 
+/** The road of an order from quotation to payment, drawn as arrows that lead into each other. */
+const STEP: { icon: LucideIcon; tile: string; tint: string; bar: string }[] = [
+  { icon: FileText, tile: 'bg-violet-600 text-white', tint: 'bg-violet-50 hover:bg-violet-100', bar: 'text-violet-700' }, { icon: Stamp, tile: 'bg-mustard text-navy', tint: 'bg-amber-50 hover:bg-amber-100', bar: 'text-amber-800' }, { icon: PackageCheck, tile: 'bg-blue-600 text-white', tint: 'bg-blue-50 hover:bg-blue-100', bar: 'text-blue-700' },
+  { icon: Truck, tile: 'bg-cake text-white', tint: 'bg-orange-50 hover:bg-orange-100', bar: 'text-orange-800' }, { icon: HandCoins, tile: 'bg-emerald-600 text-white', tint: 'bg-emerald-50 hover:bg-emerald-100', bar: 'text-emerald-800' },
+];
+const Pipeline = ({ steps }: { steps: any[] }) => <section style={{ '--i': 8 } as CSSProperties} className="rise rounded-xl border border-slate-300/80 bg-white p-1.5"><h2 className="sr-only">Orders from quotation to payment</h2><ol className="grid gap-1.5 sm:grid-cols-2 lg:grid-cols-5 lg:gap-0">{steps.map((x, i) => { const s = STEP[i]; const none = !x.count; return <li key={x.name} className={cn('min-w-0', i && 'lg:-ml-2', i === steps.length - 1 && 'sm:col-span-2 lg:col-span-1')}>
+  <Link to={x.to} className={cn('arrow group flex h-14 items-center gap-2.5 rounded-lg px-3 transition-colors focus-visible:outline-offset-[-3px] lg:rounded-none lg:pr-5', i ? 'lg:pl-6' : 'arrow-first', i === steps.length - 1 && 'arrow-last lg:pr-3', none ? 'bg-slate-100 hover:bg-slate-200/70' : s.tint)}>
+    <span className={cn('flex size-9 shrink-0 items-center justify-center rounded-full transition-transform duration-200 group-hover:scale-105', none ? 'bg-slate-300 text-slate-600' : s.tile)}><s.icon className="size-[18px]" strokeWidth={1.9} aria-hidden="true" /></span>
+    <span className="min-w-0 flex-1 leading-tight"><span className="block truncate text-[12.5px] font-medium text-slate-600">{x.name}</span><span className="num block truncate font-semibold">{none ? <span className="font-normal text-muted">Nothing here now</span> : npr(x.value)}</span></span>
+    <span className={cn('display num text-[26px] font-semibold leading-none', none ? 'text-slate-400' : s.bar)}><CountUp to={x.count} format={int} /></span></Link></li>; })}</ol></section>;
+
 export default function Dashboard() {
   const user = useAuth((s) => s.user)!; const { data: d, error, reload } = useFetch('/dashboard'); if (error) return <ErrorBox message={error} retry={reload} />; if (!d) return <Loading />;
   const s = d.sales; const f = d.finance; const p = d.production; const mk = d.marketing; const stock = d.stockValue?.reduce((a: number, x: any) => a + x.value, 0) ?? 0; const spend = d.expenses?.reduce((a: number, x: any) => a + x.value, 0) ?? 0; const best = Math.max(1, ...(s?.topProducts ?? []).map((x: any) => x.value)); const cust = Math.max(1, ...(d.customers ?? []).map((x: any) => x.value)); const by = d.batches?.length ? d.batches.reduce((a: number, b: any) => a + b.yield, 0) / d.batches.length : 0; const leads = mk ? (mk.leads.new ?? 0) + (mk.leads.contacted ?? 0) + (mk.leads.qualified ?? 0) : 0;
@@ -59,7 +64,7 @@ export default function Dashboard() {
   return <div className="mx-auto max-w-[1600px] space-y-2.5">
     <div className="flex flex-wrap items-center justify-between gap-2"><div><h1 className="text-xl font-semibold leading-tight">Namaste, {user.name.split(' ')[0]}</h1><p className="text-xs text-muted">Figures up to {adDate(d.asOf)}, {bs(d.asOf)} BS{f && `. Fiscal year ${f.fyLabel}`}</p></div><div className="flex gap-2">{can('production:create') && <Button variant="outline" asChild><Link to="/production/batches/new">New batch</Link></Button>}{can('sales:create') && <Button asChild><Link to="/sales/orders/new">New sales order</Link></Button>}{!can('sales:create') && can('marketing:create') && <Button asChild><Link to="/marketing/campaigns/new">New campaign</Link></Button>}</div></div>
     <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-[repeat(auto-fit,minmax(var(--w),1fr))]" style={{ '--w': kpis.length > 6 ? '23%' : '190px' } as CSSProperties}>{kpis.map((k, i) => <Kpi key={k.label} k={k} i={i} />)}</div>
-    {d.pipeline && <section style={{ '--i': 8 } as CSSProperties} className="rise overflow-hidden rounded-xl border border-slate-300/80 bg-white"><h2 className="sr-only">Order pipeline</h2><ol className="grid grid-cols-2 gap-px bg-line sm:grid-cols-3 lg:grid-cols-5">{d.pipeline.map((x: any) => <li key={x.name} className="bg-white last:col-span-2 sm:last:col-span-1"><Link to={x.to} className="flex items-center gap-2.5 px-3 py-2 hover:bg-mustard-soft"><span className="display num text-2xl font-semibold leading-none"><CountUp to={x.count} format={int} /></span><span className="min-w-0 leading-tight"><span className="block truncate font-medium">{x.name}</span><span className="num block text-xs text-muted">{npr(x.value)}</span></span></Link></li>)}</ol></section>}
+    {d.pipeline && <Pipeline steps={d.pipeline} />}
     <Row>
       {d.flow && <Panel i={6} w="2.4 1 560px" title="From seed to sale" note="Where every kilogram went this fiscal year" className="flex flex-col justify-center p-3"><FlowChart f={d.flow} /></Panel>}
       {d.todo?.length > 0 && <Panel i={7} w="1 1 290px" title="Needs attention" note="Today"><ul className="divide-y">{d.todo.slice(0, 6).map((t: any) => <li key={t.text}><Link to={t.to} className="group flex items-center gap-2.5 px-3 py-[7px] hover:bg-slate-50"><span className={cn('num flex h-6 min-w-6 items-center justify-center rounded-md px-1 text-xs font-semibold text-white', TODO[t.tone])}>{t.n}</span><span className="min-w-0 flex-1 leading-tight"><span className="block font-medium">{t.text}</span><span className="block truncate text-xs text-muted">{t.sub}</span></span><ChevronRight className="size-4 text-slate-400 transition-transform group-hover:translate-x-0.5" /></Link></li>)}</ul></Panel>}

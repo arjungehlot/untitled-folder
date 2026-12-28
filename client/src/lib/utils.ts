@@ -17,6 +17,8 @@ export function bs(d: unknown) { if (!d) return ''; const [y, m, x] = isoDay(d).
 /** Today's date in Nepal, whatever the time zone of the computer. */
 export const todayIso = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kathmandu' }).format(new Date());
 
+const CHANGED = 'records-changed';
+export const recordsChanged = () => window.dispatchEvent(new Event(CHANGED));
 export function useFetch<T = any>(url: string | null, params?: Record<string, unknown>) {
   const [data, setData] = useState<T | null>(null); const [error, setError] = useState(''); const [loading, setLoading] = useState(!!url); const key = JSON.stringify(params ?? {}); const seq = useRef(0);
   const reload = useCallback(async () => {
@@ -24,5 +26,7 @@ export function useFetch<T = any>(url: string | null, params?: Record<string, un
     try { const r = await api.get(url, { params: JSON.parse(key) }); if (n === seq.current) setData(r.data); } catch (e) { if (n === seq.current) { setError(errorText(e)); setData(null); } } finally { if (n === seq.current) setLoading(false); }
   }, [url, key]);
   useEffect(() => { void reload(); return () => { seq.current++; }; }, [reload]);
+  // A form that opens over a page saves behind its back, so the page loads its figures again.
+  useEffect(() => { const f = () => void reload(); window.addEventListener(CHANGED, f); return () => window.removeEventListener(CHANGED, f); }, [reload]);
   return { data, error, loading, reload };
 }

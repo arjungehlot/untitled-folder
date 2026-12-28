@@ -8,4 +8,10 @@ addEventListener('vite:preloadError', (e) => {
   e.preventDefault(); location.reload();
 });
 
+// Escape in an open drop-down list closes only the list, not the form behind it.
+addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || !(e.target instanceof Element)) return; const list = e.target.closest('select');
+  try { if (list?.matches(':open')) e.stopImmediatePropagation(); } catch { /* older browsers close their own list */ }
+}, true);
+
 createRoot(document.getElementById('root')!).render(<App />);
