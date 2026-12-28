@@ -1,0 +1,306 @@
+[
+ {
+  "_id": "6b323b8baeac81d34d3eb994",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af79",
+   "code": "PK-CAP",
+   "name": "Tamper-proof Cap",
+   "category": "packaging",
+   "uom": "PCS",
+   "reorderLevel": 3000
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:55.091Z",
+  "held": 0,
+  "onHand": 26876,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8baeac81d34d3eb99b",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7a",
+   "code": "PK-LBL",
+   "name": "Printed Label Set",
+   "category": "packaging",
+   "uom": "PCS",
+   "reorderLevel": 3000
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:55.098Z",
+  "held": 0,
+  "onHand": 26816,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8baeac81d34d3eba54",
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "category": "cake",
+   "uom": "KG",
+   "reorderLevel": 500
+  },
+  "createdAt": "2026-12-28T10:35:55.350Z",
+  "held": 0,
+  "onHand": 15238.09,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8aaeac81d34d3eb913",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af76",
+   "code": "PK-1000",
+   "name": "PET Bottle 1 Litre",
+   "category": "packaging",
+   "uom": "PCS",
+   "reorderLevel": 1500
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:54.927Z",
+  "held": 0,
+  "onHand": 14632,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8aaeac81d34d3eb89a",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "category": "raw_material",
+   "uom": "KG",
+   "reorderLevel": 3000
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "createdAt": "2026-12-28T10:35:54.762Z",
+  "held": 0,
+  "onHand": 13128,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8aaeac81d34d3eb90c",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af75",
+   "code": "PK-500",
+   "name": "PET Bottle 500 ML",
+   "category": "packaging",
+   "uom": "PCS",
+   "reorderLevel": 1000
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:54.920Z",
+  "held": 0,
+  "onHand": 8330,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8baeac81d34d3ebb0d",
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "category": "finished",
+   "uom": "PCS",
+   "reorderLevel": 150
+  },
+  "createdAt": "2026-12-28T10:35:55.605Z",
+  "held": 0,
+  "onHand": 4997,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8aaeac81d34d3eb905",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af74",
+   "code": "PK-250",
+   "name": "PET Bottle 250 ML",
+   "category": "packaging",
+   "uom": "PCS",
+   "reorderLevel": 6000
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:54.913Z",
+  "held": 0,
+  "onHand": 4816,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b93aeac81d34d3ed2ff",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af73",
+   "code": "RM-002",
+   "name": "Mustard Seed - Black",
+   "category": "raw_material",
+   "uom": "KG",
+   "reorderLevel": 1500
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "createdAt": "2026-12-28T10:36:03.197Z",
+  "held": 0,
+  "onHand": 4800,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8caeac81d34d3ebe4d",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7d",
+   "code": "FG-250",
+   "name": "Himalaya Pure Mustard Oil 250 ML",
+   "category": "finished",
+   "uom": "PCS",
+   "reorderLevel": 150
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:56.744Z",
+  "held": 0,
+  "onHand": 3892,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8baeac81d34d3eba4e",
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "category": "bulk_oil",
+   "uom": "KG",
+   "reorderLevel": 300
+  },
+  "createdAt": "2026-12-28T10:35:55.345Z",
+  "held": 1946.16,
+  "onHand": 3335.329,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8aaeac81d34d3eb950",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af77",
+   "code": "PK-2000",
+   "name": "HDPE Jar 2 Litre",
+   "category": "packaging",
+   "uom": "PCS",
+   "reorderLevel": 3000
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:55.004Z",
+  "held": 0,
+  "onHand": 2705,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8baeac81d34d3eb957",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af78",
+   "code": "PK-5000",
+   "name": "HDPE Jar 5 Litre",
+   "category": "packaging",
+   "uom": "PCS",
+   "reorderLevel": 250
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:55.012Z",
+  "held": 0,
+  "onHand": 2693,
+  "reserved": 0
+ },
+ {
+  "_id": "6b323b8baeac81d34d3ebad1",
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "category": "finished",
+   "uom": "PCS",
+   "reorderLevel": 150
+  },
+  "createdAt": "2026-12-28T10:35:55.528Z",
+  "held": 0,
+  "onHand": 1612,
+  "reserved": 410
+ },
+ {
+  "_id": "6b323b8caeac81d34d3ebe11",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af8c",
+   "code": "FG-2000",
+   "name": "Himalaya Pure Mustard Oil 2 Litre",
+   "category": "finished",
+   "uom": "PCS",
+   "reorderLevel": 40
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "createdAt": "2026-12-28T10:35:56.673Z",
+  "held": 0,
+  "onHand": 763,
+  "reserved": 91
+ },
+ {
+  "_id": "6b323b8baeac81d34d3ebb4b",
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af91",
+   "code": "FG-5000",
+   "name": "Himalaya Pure Mustard Oil 5 Litre",
+   "category": "finished",
+   "uom": "PCS",
+   "reorderLevel": 40
+  },
+  "createdAt": "2026-12-28T10:35:55.678Z",
+  "held": 0,
+  "onHand": 242,
+  "reserved": 0
+ }
+]

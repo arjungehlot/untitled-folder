@@ -1,0 +1,2258 @@
+{
+ "6b323b93cfff897bd4c6be5e": {
+  "grns": [
+   {
+    "_id": "6b323b90cfff897bd4c6ba2d",
+    "no": "GRN-8384-0012",
+    "date": "2026-10-21T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af98",
+     "code": "SUP-003",
+     "name": "Chitwan Agro Suppliers"
+    }
+   },
+   {
+    "_id": "6b323b91cfff897bd4c6baee",
+    "no": "GRN-8384-0013",
+    "date": "2026-11-04T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af99",
+     "code": "SUP-004",
+     "name": "Siraha Kisan Sahakari"
+    }
+   }
+  ],
+  "packs": [],
+  "dispatches": []
+ },
+ "6b323b92cfff897bd4c6bd03": {
+  "grns": [
+   {
+    "_id": "6b323b8fcfff897bd4c6b8d2",
+    "no": "GRN-8384-0010",
+    "date": "2026-10-07T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af97",
+     "code": "SUP-002",
+     "name": "Sarlahi Tel Biu Bhandar"
+    }
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6ba2d",
+    "no": "GRN-8384-0012",
+    "date": "2026-10-21T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af98",
+     "code": "SUP-003",
+     "name": "Chitwan Agro Suppliers"
+    }
+   }
+  ],
+  "packs": [
+   {
+    "_id": "6b323b92cfff897bd4c6bd2d",
+    "no": "PKG-8384-0025",
+    "date": "2026-12-07T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af88",
+     "name": "1 Litre"
+    },
+    "productionBatch": "6b323b92cfff897bd4c6bd03",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1110,
+    "goodUnits": 1108,
+    "rejectedUnits": 2,
+    "oilLossKg": 0.3,
+    "oilUsedKg": 1010.4,
+    "costs": {
+     "oil": 285392.25,
+     "materials": 19758,
+     "labour": 1554,
+     "total": 306704.25,
+     "perUnit": 276.8089
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af76",
+      "qty": 1110,
+      "value": 15540
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1110,
+      "value": 1776
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1110,
+      "value": 2442
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:02.715Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-12-05T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0008"
+   },
+   {
+    "_id": "6b323b92cfff897bd4c6bd46",
+    "no": "PKG-8384-0026",
+    "date": "2026-12-07T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af8d",
+     "name": "2 Litre"
+    },
+    "productionBatch": "6b323b92cfff897bd4c6bd03",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 416,
+    "goodUnits": 413,
+    "rejectedUnits": 3,
+    "oilLossKg": 1.4,
+    "oilUsedKg": 758.52,
+    "costs": {
+     "oil": 214247.55,
+     "materials": 14892.8,
+     "labour": 915.2,
+     "total": 230055.55,
+     "perUnit": 557.0352
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af77",
+      "qty": 416,
+      "value": 13312
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 416,
+      "value": 665.6
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 416,
+      "value": 915.2
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:02.783Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-12-05T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0008"
+   },
+   {
+    "_id": "6b323b92cfff897bd4c6bd5f",
+    "no": "PKG-8384-0027",
+    "date": "2026-12-07T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af7e",
+     "name": "250 ML"
+    },
+    "productionBatch": "6b323b92cfff897bd4c6bd03",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1665,
+    "goodUnits": 1662,
+    "rejectedUnits": 3,
+    "oilLossKg": 1.1,
+    "oilUsedKg": 379.888,
+    "costs": {
+     "oil": 107301.16,
+     "materials": 17149.5,
+     "labour": 1498.5,
+     "total": 125949.16,
+     "perUnit": 75.7817
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af74",
+      "qty": 1665,
+      "value": 10822.5
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1665,
+      "value": 2664
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1665,
+      "value": 3663
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:02.851Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-12-05T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0008"
+   },
+   {
+    "_id": "6b323b92cfff897bd4c6bd79",
+    "no": "PKG-8384-0028",
+    "date": "2026-12-07T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af83",
+     "name": "500 ML"
+    },
+    "productionBatch": "6b323b92cfff897bd4c6bd03",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 832,
+    "goodUnits": 829,
+    "rejectedUnits": 3,
+    "oilLossKg": 1.5,
+    "oilUsedKg": 380.06,
+    "costs": {
+     "oil": 107349.74,
+     "materials": 10649.6,
+     "labour": 915.2,
+     "total": 118914.54,
+     "perUnit": 143.4434
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af75",
+      "qty": 832,
+      "value": 7488
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 832,
+      "value": 1331.2
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 832,
+      "value": 1830.4
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:02.929Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-12-05T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0008"
+   }
+  ],
+  "dispatches": []
+ },
+ "6b323b91cfff897bd4c6bb50": {
+  "grns": [
+   {
+    "_id": "6b323b8ecfff897bd4c6b7d3",
+    "no": "GRN-8384-0009",
+    "date": "2026-09-23T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af9a",
+     "code": "SUP-005",
+     "name": "Dang Valley Oilseeds"
+    }
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b8d2",
+    "no": "GRN-8384-0010",
+    "date": "2026-10-07T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af97",
+     "code": "SUP-002",
+     "name": "Sarlahi Tel Biu Bhandar"
+    }
+   }
+  ],
+  "packs": [
+   {
+    "_id": "6b323b91cfff897bd4c6bb85",
+    "no": "PKG-8384-0022",
+    "date": "2026-11-13T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af88",
+     "name": "1 Litre"
+    },
+    "productionBatch": "6b323b91cfff897bd4c6bb50",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1474,
+    "goodUnits": 1470,
+    "rejectedUnits": 4,
+    "oilLossKg": 1.3,
+    "oilUsedKg": 1342.64,
+    "costs": {
+     "oil": 370049.01,
+     "materials": 26237.2,
+     "labour": 2063.6,
+     "total": 398349.81,
+     "perUnit": 270.9863
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af76",
+      "qty": 1474,
+      "value": 20636
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1474,
+      "value": 2358.4
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1474,
+      "value": 3242.8
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:01.525Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-11-11T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0007"
+   },
+   {
+    "_id": "6b323b91cfff897bd4c6bb9e",
+    "no": "PKG-8384-0023",
+    "date": "2026-11-13T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af83",
+     "name": "500 ML"
+    },
+    "productionBatch": "6b323b91cfff897bd4c6bb50",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1474,
+    "goodUnits": 1470,
+    "rejectedUnits": 4,
+    "oilLossKg": 1.3,
+    "oilUsedKg": 671.97,
+    "costs": {
+     "oil": 185203.65,
+     "materials": 18867.2,
+     "labour": 1621.4,
+     "total": 205692.25,
+     "perUnit": 139.9267
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af75",
+      "qty": 1474,
+      "value": 13266
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1474,
+      "value": 2358.4
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1474,
+      "value": 3242.8
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:01.591Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-11-11T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0007"
+   },
+   {
+    "_id": "6b323b91cfff897bd4c6bbb7",
+    "no": "PKG-8384-0024",
+    "date": "2026-11-13T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af92",
+     "name": "5 Litre"
+    },
+    "productionBatch": "6b323b91cfff897bd4c6bb50",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 147,
+    "goodUnits": 146,
+    "rejectedUnits": 1,
+    "oilLossKg": 0.9,
+    "oilUsedKg": 669.75,
+    "costs": {
+     "oil": 184591.8,
+     "materials": 10554.6,
+     "labour": 588,
+     "total": 195734.4,
+     "perUnit": 1340.6466
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af78",
+      "qty": 147,
+      "value": 9996
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 147,
+      "value": 235.2
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 147,
+      "value": 323.4
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:01.653Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-11-11T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0007"
+   }
+  ],
+  "dispatches": [
+   {
+    "_id": "6b323b93cfff897bd4c6bd9a",
+    "no": "DC-8384-0017",
+    "date": "2026-12-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa3",
+     "name": "Biratnagar Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 236
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6be40",
+    "no": "DC-8384-0019",
+    "date": "2026-12-23T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa5",
+     "name": "Mahendranagar Suppliers"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 456
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6be95",
+    "no": "DC-8384-0020",
+    "date": "2026-12-27T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afb1",
+     "name": "Lalitpur Organic Store"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 274
+     }
+    ]
+   }
+  ]
+ },
+ "6b323b90cfff897bd4c6b98b": {
+  "grns": [
+   {
+    "_id": "6b323b8dcfff897bd4c6b69b",
+    "no": "GRN-8384-0008",
+    "date": "2026-09-09T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af96",
+     "code": "SUP-001",
+     "name": "Mithila Krishi Traders"
+    }
+   },
+   {
+    "_id": "6b323b8ecfff897bd4c6b7d3",
+    "no": "GRN-8384-0009",
+    "date": "2026-09-23T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af9a",
+     "code": "SUP-005",
+     "name": "Dang Valley Oilseeds"
+    }
+   }
+  ],
+  "packs": [
+   {
+    "_id": "6b323b90cfff897bd4c6b9ce",
+    "no": "PKG-8384-0018",
+    "date": "2026-10-20T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af88",
+     "name": "1 Litre"
+    },
+    "productionBatch": "6b323b90cfff897bd4c6b98b",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1216,
+    "goodUnits": 1213,
+    "rejectedUnits": 3,
+    "oilLossKg": 0.8,
+    "oilUsedKg": 1107.36,
+    "costs": {
+     "oil": 306702.24,
+     "materials": 21644.8,
+     "labour": 1702.4,
+     "total": 330049.44,
+     "perUnit": 272.0935
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af76",
+      "qty": 1216,
+      "value": 17024
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1216,
+      "value": 1945.6
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1216,
+      "value": 2675.2
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:00.266Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-10-18T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0006"
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6b9e7",
+    "no": "PKG-8384-0019",
+    "date": "2026-10-20T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af8d",
+     "name": "2 Litre"
+    },
+    "productionBatch": "6b323b90cfff897bd4c6b98b",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 456,
+    "goodUnits": 456,
+    "rejectedUnits": 0,
+    "oilLossKg": 0.3,
+    "oilUsedKg": 830.22,
+    "costs": {
+     "oil": 229943.59,
+     "materials": 16324.8,
+     "labour": 1003.2,
+     "total": 247271.59,
+     "perUnit": 542.2623
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af77",
+      "qty": 456,
+      "value": 14592
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 456,
+      "value": 729.6
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 456,
+      "value": 1003.2
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:00.329Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-10-18T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0006"
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6ba00",
+    "no": "PKG-8384-0020",
+    "date": "2026-10-20T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af7e",
+     "name": "250 ML"
+    },
+    "productionBatch": "6b323b90cfff897bd4c6b98b",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1824,
+    "goodUnits": 1823,
+    "rejectedUnits": 1,
+    "oilLossKg": 1.4,
+    "oilUsedKg": 416.36,
+    "costs": {
+     "oil": 115318.01,
+     "materials": 18787.2,
+     "labour": 1641.6,
+     "total": 135746.81,
+     "perUnit": 74.4634
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af74",
+      "qty": 1824,
+      "value": 11856
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1824,
+      "value": 2918.4
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1824,
+      "value": 4012.8
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:00.399Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-10-18T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0006"
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6ba19",
+    "no": "PKG-8384-0021",
+    "date": "2026-10-20T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af83",
+     "name": "500 ML"
+    },
+    "productionBatch": "6b323b90cfff897bd4c6b98b",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 912,
+    "goodUnits": 911,
+    "rejectedUnits": 1,
+    "oilLossKg": 0.8,
+    "oilUsedKg": 415.76,
+    "costs": {
+     "oil": 115151.82,
+     "materials": 11673.6,
+     "labour": 1003.2,
+     "total": 127828.62,
+     "perUnit": 140.3168
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af75",
+      "qty": 912,
+      "value": 8208
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 912,
+      "value": 1459.2
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 912,
+      "value": 2006.4
+     }
+    ],
+    "createdAt": "2026-12-28T10:36:00.462Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-10-18T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0006"
+   }
+  ],
+  "dispatches": [
+   {
+    "_id": "6b323b91cfff897bd4c6bc04",
+    "no": "DC-8384-0014",
+    "date": "2026-11-18T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa0",
+     "name": "Janaki Kirana Distributors"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 217
+     }
+    ]
+   },
+   {
+    "_id": "6b323b92cfff897bd4c6bc66",
+    "no": "DC-8384-0015",
+    "date": "2026-11-26T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afaa",
+     "name": "Bardibas Trade House"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 502
+     }
+    ]
+   },
+   {
+    "_id": "6b323b92cfff897bd4c6bcd6",
+    "no": "DC-8384-0016",
+    "date": "2026-12-03T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afb0",
+     "name": "Rajbiraj Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 2 Litre",
+      "qty": 106
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6bd9a",
+    "no": "DC-8384-0017",
+    "date": "2026-12-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa3",
+     "name": "Biratnagar Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 494
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6bdf7",
+    "no": "DC-8384-0018",
+    "date": "2026-12-17T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa8",
+     "name": "Mithila Pashu Dana Udhyog"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 2016.19
+     }
+    ]
+   }
+  ]
+ },
+ "6b323b8fcfff897bd4c6b847": {
+  "grns": [
+   {
+    "_id": "6b323b8dcfff897bd4c6b5cb",
+    "no": "GRN-8384-0007",
+    "date": "2026-08-26T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af99",
+     "code": "SUP-004",
+     "name": "Siraha Kisan Sahakari"
+    }
+   },
+   {
+    "_id": "6b323b8dcfff897bd4c6b69b",
+    "no": "GRN-8384-0008",
+    "date": "2026-09-09T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af96",
+     "code": "SUP-001",
+     "name": "Mithila Krishi Traders"
+    }
+   }
+  ],
+  "packs": [
+   {
+    "_id": "6b323b8fcfff897bd4c6b875",
+    "no": "PKG-8384-0015",
+    "date": "2026-10-04T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af88",
+     "name": "1 Litre"
+    },
+    "productionBatch": "6b323b8fcfff897bd4c6b847",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1462,
+    "goodUnits": 1459,
+    "rejectedUnits": 3,
+    "oilLossKg": 0.9,
+    "oilUsedKg": 1331.32,
+    "costs": {
+     "oil": 366632.88,
+     "materials": 26023.6,
+     "labour": 2046.8,
+     "total": 394703.28,
+     "perUnit": 270.53
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af76",
+      "qty": 1462,
+      "value": 20468
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1462,
+      "value": 2339.2
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1462,
+      "value": 3216.4
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:59.287Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-10-02T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0005"
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b88e",
+    "no": "PKG-8384-0016",
+    "date": "2026-10-04T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af83",
+     "name": "500 ML"
+    },
+    "productionBatch": "6b323b8fcfff897bd4c6b847",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1462,
+    "goodUnits": 1460,
+    "rejectedUnits": 2,
+    "oilLossKg": 1.1,
+    "oilUsedKg": 666.31,
+    "costs": {
+     "oil": 183495.44,
+     "materials": 18713.6,
+     "labour": 1608.2,
+     "total": 203817.24,
+     "perUnit": 139.6008
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af75",
+      "qty": 1462,
+      "value": 13158
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1462,
+      "value": 2339.2
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1462,
+      "value": 3216.4
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:59.353Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-10-02T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0005"
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b8a7",
+    "no": "PKG-8384-0017",
+    "date": "2026-10-04T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af92",
+     "name": "5 Litre"
+    },
+    "productionBatch": "6b323b8fcfff897bd4c6b847",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 146,
+    "goodUnits": 146,
+    "rejectedUnits": 0,
+    "oilLossKg": 1.4,
+    "oilUsedKg": 665.7,
+    "costs": {
+     "oil": 183327.46,
+     "materials": 10482.8,
+     "labour": 584,
+     "total": 194394.26,
+     "perUnit": 1331.4675
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af78",
+      "qty": 146,
+      "value": 9928
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 146,
+      "value": 233.6
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 146,
+      "value": 321.2
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:59.420Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-10-02T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0005"
+   }
+  ],
+  "dispatches": [
+   {
+    "_id": "6b323b90cfff897bd4c6ba5c",
+    "no": "DC-8384-0011",
+    "date": "2026-10-26T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa1",
+     "name": "Kathmandu Valley Foods"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 263
+     }
+    ]
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6baa9",
+    "no": "DC-8384-0012",
+    "date": "2026-10-30T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa9",
+     "name": "Sunsari Dairy Cooperative"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 81.67
+     }
+    ]
+   },
+   {
+    "_id": "6b323b91cfff897bd4c6bb28",
+    "no": "DC-8384-0013",
+    "date": "2026-11-09T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afae",
+     "name": "Nepalgunj Agencies"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 547
+     }
+    ]
+   },
+   {
+    "_id": "6b323b91cfff897bd4c6bc04",
+    "no": "DC-8384-0014",
+    "date": "2026-11-18T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa0",
+     "name": "Janaki Kirana Distributors"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 649
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6bd9a",
+    "no": "DC-8384-0017",
+    "date": "2026-12-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa3",
+     "name": "Biratnagar Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 5 Litre",
+      "qty": 50
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6bdf7",
+    "no": "DC-8384-0018",
+    "date": "2026-12-17T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa8",
+     "name": "Mithila Pashu Dana Udhyog"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 4583.81
+     }
+    ]
+   }
+  ]
+ },
+ "6b323b8ecfff897bd4c6b729": {
+  "grns": [
+   {
+    "_id": "6b323b8ccfff897bd4c6b4d6",
+    "no": "GRN-8384-0006",
+    "date": "2026-08-12T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af98",
+     "code": "SUP-003",
+     "name": "Chitwan Agro Suppliers"
+    }
+   },
+   {
+    "_id": "6b323b8dcfff897bd4c6b5cb",
+    "no": "GRN-8384-0007",
+    "date": "2026-08-26T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af99",
+     "code": "SUP-004",
+     "name": "Siraha Kisan Sahakari"
+    }
+   }
+  ],
+  "packs": [
+   {
+    "_id": "6b323b8ecfff897bd4c6b74b",
+    "no": "PKG-8384-0011",
+    "date": "2026-09-19T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af88",
+     "name": "1 Litre"
+    },
+    "productionBatch": "6b323b8ecfff897bd4c6b729",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1216,
+    "goodUnits": 1214,
+    "rejectedUnits": 2,
+    "oilLossKg": 1.4,
+    "oilUsedKg": 1107.96,
+    "costs": {
+     "oil": 300715.24,
+     "materials": 21644.8,
+     "labour": 1702.4,
+     "total": 324062.44,
+     "perUnit": 266.9378
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af76",
+      "qty": 1216,
+      "value": 17024
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1216,
+      "value": 1945.6
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1216,
+      "value": 2675.2
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:58.421Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-09-17T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0004"
+   },
+   {
+    "_id": "6b323b8ecfff897bd4c6b764",
+    "no": "PKG-8384-0012",
+    "date": "2026-09-19T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af8d",
+     "name": "2 Litre"
+    },
+    "productionBatch": "6b323b8ecfff897bd4c6b729",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 456,
+    "goodUnits": 454,
+    "rejectedUnits": 2,
+    "oilLossKg": 0.7,
+    "oilUsedKg": 830.62,
+    "costs": {
+     "oil": 225441.43,
+     "materials": 16324.8,
+     "labour": 1003.2,
+     "total": 242769.43,
+     "perUnit": 534.7344
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af77",
+      "qty": 456,
+      "value": 14592
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 456,
+      "value": 729.6
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 456,
+      "value": 1003.2
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:58.492Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-09-17T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0004"
+   },
+   {
+    "_id": "6b323b8ecfff897bd4c6b77e",
+    "no": "PKG-8384-0013",
+    "date": "2026-09-19T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af7e",
+     "name": "250 ML"
+    },
+    "productionBatch": "6b323b8ecfff897bd4c6b729",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1824,
+    "goodUnits": 1822,
+    "rejectedUnits": 2,
+    "oilLossKg": 0.5,
+    "oilUsedKg": 415.46,
+    "costs": {
+     "oil": 112761.43,
+     "materials": 18787.2,
+     "labour": 1641.6,
+     "total": 133190.23,
+     "perUnit": 73.1011
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af74",
+      "qty": 1824,
+      "value": 11856
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1824,
+      "value": 2918.4
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1824,
+      "value": 4012.8
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:58.567Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-09-17T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0004"
+   },
+   {
+    "_id": "6b323b8ecfff897bd4c6b797",
+    "no": "PKG-8384-0014",
+    "date": "2026-09-19T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af83",
+     "name": "500 ML"
+    },
+    "productionBatch": "6b323b8ecfff897bd4c6b729",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 912,
+    "goodUnits": 908,
+    "rejectedUnits": 4,
+    "oilLossKg": 1.4,
+    "oilUsedKg": 416.36,
+    "costs": {
+     "oil": 113005.7,
+     "materials": 11673.6,
+     "labour": 1003.2,
+     "total": 125682.5,
+     "perUnit": 138.4169
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af75",
+      "qty": 912,
+      "value": 8208
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 912,
+      "value": 1459.2
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 912,
+      "value": 2006.4
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:58.637Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-09-17T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0004"
+   }
+  ],
+  "dispatches": [
+   {
+    "_id": "6b323b8ecfff897bd4c6b7e6",
+    "no": "DC-8384-0007",
+    "date": "2026-09-23T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa2",
+     "name": "Pokhara Grocery Wholesale"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 2 Litre",
+      "qty": 59
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b907",
+    "no": "DC-8384-0009",
+    "date": "2026-10-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afb2",
+     "name": "Birgunj Wholesale Hub"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 360
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b953",
+    "no": "DC-8384-0010",
+    "date": "2026-10-14T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa7",
+     "name": "Butwal Super Store"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 205
+     }
+    ]
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6ba5c",
+    "no": "DC-8384-0011",
+    "date": "2026-10-26T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa1",
+     "name": "Kathmandu Valley Foods"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 649
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 2 Litre",
+      "qty": 296
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 250 ML",
+      "qty": 594
+     }
+    ]
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6baa9",
+    "no": "DC-8384-0012",
+    "date": "2026-10-30T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa9",
+     "name": "Sunsari Dairy Cooperative"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 4837.14
+     }
+    ]
+   },
+   {
+    "_id": "6b323b92cfff897bd4c6bc66",
+    "no": "DC-8384-0015",
+    "date": "2026-11-26T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afaa",
+     "name": "Bardibas Trade House"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 250 ML",
+      "qty": 365
+     }
+    ]
+   },
+   {
+    "_id": "6b323b92cfff897bd4c6bcd6",
+    "no": "DC-8384-0016",
+    "date": "2026-12-03T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afb0",
+     "name": "Rajbiraj Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 2 Litre",
+      "qty": 99
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 216
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6be40",
+    "no": "DC-8384-0019",
+    "date": "2026-12-23T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa5",
+     "name": "Mahendranagar Suppliers"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 250 ML",
+      "qty": 456
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6be95",
+    "no": "DC-8384-0020",
+    "date": "2026-12-27T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afb1",
+     "name": "Lalitpur Organic Store"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 365
+     }
+    ]
+   }
+  ]
+ },
+ "6b323b8dcfff897bd4c6b614": {
+  "grns": [
+   {
+    "_id": "6b323b8bcfff897bd4c6b3a2",
+    "no": "GRN-8384-0005",
+    "date": "2026-07-31T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af97",
+     "code": "SUP-002",
+     "name": "Sarlahi Tel Biu Bhandar"
+    }
+   },
+   {
+    "_id": "6b323b8ccfff897bd4c6b4d6",
+    "no": "GRN-8384-0006",
+    "date": "2026-08-12T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af98",
+     "code": "SUP-003",
+     "name": "Chitwan Agro Suppliers"
+    }
+   }
+  ],
+  "packs": [
+   {
+    "_id": "6b323b8dcfff897bd4c6b63a",
+    "no": "PKG-8384-0008",
+    "date": "2026-09-04T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af88",
+     "name": "1 Litre"
+    },
+    "productionBatch": "6b323b8dcfff897bd4c6b614",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1550,
+    "goodUnits": 1546,
+    "rejectedUnits": 4,
+    "oilLossKg": 1.1,
+    "oilUsedKg": 1411.6,
+    "costs": {
+     "oil": 380091.28,
+     "materials": 27590,
+     "labour": 2170,
+     "total": 409851.28,
+     "perUnit": 265.1043
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af76",
+      "qty": 1550,
+      "value": 21700
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1550,
+      "value": 2480
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1550,
+      "value": 3410
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:57.457Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-09-02T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0003"
+   },
+   {
+    "_id": "6b323b8dcfff897bd4c6b653",
+    "no": "PKG-8384-0009",
+    "date": "2026-09-04T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af83",
+     "name": "500 ML"
+    },
+    "productionBatch": "6b323b8dcfff897bd4c6b614",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1550,
+    "goodUnits": 1549,
+    "rejectedUnits": 1,
+    "oilLossKg": 0.5,
+    "oilUsedKg": 705.75,
+    "costs": {
+     "oil": 190032.18,
+     "materials": 19840,
+     "labour": 1705,
+     "total": 211577.18,
+     "perUnit": 136.5895
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af75",
+      "qty": 1550,
+      "value": 13950
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1550,
+      "value": 2480
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1550,
+      "value": 3410
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:57.531Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-09-02T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0003"
+   },
+   {
+    "_id": "6b323b8dcfff897bd4c6b66c",
+    "no": "PKG-8384-0010",
+    "date": "2026-09-04T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af92",
+     "name": "5 Litre"
+    },
+    "productionBatch": "6b323b8dcfff897bd4c6b614",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 155,
+    "goodUnits": 155,
+    "rejectedUnits": 0,
+    "oilLossKg": 0.8,
+    "oilUsedKg": 706.05,
+    "costs": {
+     "oil": 190112.95,
+     "materials": 11129,
+     "labour": 620,
+     "total": 201861.95,
+     "perUnit": 1302.3352
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af78",
+      "qty": 155,
+      "value": 10540
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 155,
+      "value": 248
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 155,
+      "value": 341
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:57.603Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-09-02T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0003"
+   }
+  ],
+  "dispatches": [
+   {
+    "_id": "6b323b8ecfff897bd4c6b7e6",
+    "no": "DC-8384-0007",
+    "date": "2026-09-23T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa2",
+     "name": "Pokhara Grocery Wholesale"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 812
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b81f",
+    "no": "DC-8384-0008",
+    "date": "2026-09-26T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa8",
+     "name": "Mithila Pashu Dana Udhyog"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 4074.04
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b907",
+    "no": "DC-8384-0009",
+    "date": "2026-10-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afb2",
+     "name": "Birgunj Wholesale Hub"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 734
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 5 Litre",
+      "qty": 68
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b953",
+    "no": "DC-8384-0010",
+    "date": "2026-10-14T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa7",
+     "name": "Butwal Super Store"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 32
+     }
+    ]
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6baa9",
+    "no": "DC-8384-0012",
+    "date": "2026-10-30T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa9",
+     "name": "Sunsari Dairy Cooperative"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 781.19
+     }
+    ]
+   },
+   {
+    "_id": "6b323b91cfff897bd4c6bb28",
+    "no": "DC-8384-0013",
+    "date": "2026-11-09T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afae",
+     "name": "Nepalgunj Agencies"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 593
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 5 Litre",
+      "qty": 46
+     }
+    ]
+   },
+   {
+    "_id": "6b323b91cfff897bd4c6bc04",
+    "no": "DC-8384-0014",
+    "date": "2026-11-18T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa0",
+     "name": "Janaki Kirana Distributors"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 684
+     }
+    ]
+   },
+   {
+    "_id": "6b323b92cfff897bd4c6bcd6",
+    "no": "DC-8384-0016",
+    "date": "2026-12-03T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afb0",
+     "name": "Rajbiraj Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 240
+     }
+    ]
+   },
+   {
+    "_id": "6b323b93cfff897bd4c6bd9a",
+    "no": "DC-8384-0017",
+    "date": "2026-12-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa3",
+     "name": "Biratnagar Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 5 Litre",
+      "qty": 41
+     }
+    ]
+   }
+  ]
+ },
+ "6b323b8ccfff897bd4c6b4f8": {
+  "grns": [
+   {
+    "_id": "6b323b8acfff897bd4c6b2da",
+    "no": "GRN-8384-0001",
+    "date": "2026-07-23T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af96",
+     "code": "SUP-001",
+     "name": "Mithila Krishi Traders"
+    }
+   },
+   {
+    "_id": "6b323b8bcfff897bd4c6b3a2",
+    "no": "GRN-8384-0005",
+    "date": "2026-07-31T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af97",
+     "code": "SUP-002",
+     "name": "Sarlahi Tel Biu Bhandar"
+    }
+   }
+  ],
+  "packs": [
+   {
+    "_id": "6b323b8ccfff897bd4c6b51a",
+    "no": "PKG-8384-0004",
+    "date": "2026-08-19T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af88",
+     "name": "1 Litre"
+    },
+    "productionBatch": "6b323b8ccfff897bd4c6b4f8",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1247,
+    "goodUnits": 1245,
+    "rejectedUnits": 2,
+    "oilLossKg": 1.4,
+    "oilUsedKg": 1136.17,
+    "costs": {
+     "oil": 309910.31,
+     "materials": 22196.6,
+     "labour": 1745.8,
+     "total": 333852.71,
+     "perUnit": 268.1548
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af76",
+      "qty": 1247,
+      "value": 17458
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1247,
+      "value": 1995.2
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1247,
+      "value": 2743.4
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:56.549Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-08-17T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0002"
+   },
+   {
+    "_id": "6b323b8ccfff897bd4c6b533",
+    "no": "PKG-8384-0005",
+    "date": "2026-08-19T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af8d",
+     "name": "2 Litre"
+    },
+    "productionBatch": "6b323b8ccfff897bd4c6b4f8",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 467,
+    "goodUnits": 466,
+    "rejectedUnits": 1,
+    "oilLossKg": 0.4,
+    "oilUsedKg": 850.34,
+    "costs": {
+     "oil": 231945.17,
+     "materials": 16718.6,
+     "labour": 1027.4,
+     "total": 249691.17,
+     "perUnit": 535.818
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af77",
+      "qty": 467,
+      "value": 14944
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 467,
+      "value": 747.2
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 467,
+      "value": 1027.4
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:56.623Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-08-17T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0002"
+   },
+   {
+    "_id": "6b323b8ccfff897bd4c6b54c",
+    "no": "PKG-8384-0006",
+    "date": "2026-08-19T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af7e",
+     "name": "250 ML"
+    },
+    "productionBatch": "6b323b8ccfff897bd4c6b4f8",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1871,
+    "goodUnits": 1868,
+    "rejectedUnits": 3,
+    "oilLossKg": 1,
+    "oilUsedKg": 426.653,
+    "costs": {
+     "oil": 116377.1,
+     "materials": 19271.3,
+     "labour": 1683.9,
+     "total": 137332.3,
+     "perUnit": 73.5184
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af74",
+      "qty": 1871,
+      "value": 12161.5
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1871,
+      "value": 2993.6
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1871,
+      "value": 4116.2
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:56.693Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-08-17T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0002"
+   },
+   {
+    "_id": "6b323b8ccfff897bd4c6b565",
+    "no": "PKG-8384-0007",
+    "date": "2026-08-19T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af83",
+     "name": "500 ML"
+    },
+    "productionBatch": "6b323b8ccfff897bd4c6b4f8",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 935,
+    "goodUnits": 932,
+    "rejectedUnits": 3,
+    "oilLossKg": 1,
+    "oilUsedKg": 426.425,
+    "costs": {
+     "oil": 116314.9,
+     "materials": 11968,
+     "labour": 1028.5,
+     "total": 129311.4,
+     "perUnit": 138.7461
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af75",
+      "qty": 935,
+      "value": 8415
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 935,
+      "value": 1496
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 935,
+      "value": 2057
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:56.764Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-08-17T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0002"
+   }
+  ],
+  "dispatches": [
+   {
+    "_id": "6b323b8ccfff897bd4c6b584",
+    "no": "DC-8384-0003",
+    "date": "2026-08-23T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa1",
+     "name": "Kathmandu Valley Foods"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 188
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 2 Litre",
+      "qty": 251
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 250 ML",
+      "qty": 958
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8dcfff897bd4c6b5ed",
+    "no": "DC-8384-0004",
+    "date": "2026-08-27T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa9",
+     "name": "Sunsari Dairy Cooperative"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 3708.51
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8dcfff897bd4c6b6c1",
+    "no": "DC-8384-0005",
+    "date": "2026-09-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa3",
+     "name": "Biratnagar Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 1003
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8ecfff897bd4c6b70a",
+    "no": "DC-8384-0006",
+    "date": "2026-09-14T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa4",
+     "name": "Narayani Mart"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 52
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 250 ML",
+      "qty": 410
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8ecfff897bd4c6b7e6",
+    "no": "DC-8384-0007",
+    "date": "2026-09-23T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa2",
+     "name": "Pokhara Grocery Wholesale"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 54
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 2 Litre",
+      "qty": 215
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 410
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b81f",
+    "no": "DC-8384-0008",
+    "date": "2026-09-26T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa8",
+     "name": "Mithila Pashu Dana Udhyog"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 1325.96
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b953",
+    "no": "DC-8384-0010",
+    "date": "2026-10-14T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa7",
+     "name": "Butwal Super Store"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 470
+     }
+    ]
+   },
+   {
+    "_id": "6b323b90cfff897bd4c6ba5c",
+    "no": "DC-8384-0011",
+    "date": "2026-10-26T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa1",
+     "name": "Kathmandu Valley Foods"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 250 ML",
+      "qty": 500
+     }
+    ]
+   }
+  ]
+ },
+ "6b323b8bcfff897bd4c6b3b2": {
+  "grns": [
+   {
+    "_id": "6b323b8acfff897bd4c6b2da",
+    "no": "GRN-8384-0001",
+    "date": "2026-07-23T00:00:00.000Z",
+    "supplier": {
+     "_id": "6b323b8acfff897bd4c6af96",
+     "code": "SUP-001",
+     "name": "Mithila Krishi Traders"
+    }
+   }
+  ],
+  "packs": [
+   {
+    "_id": "6b323b8bcfff897bd4c6b3e9",
+    "no": "PKG-8384-0001",
+    "date": "2026-08-03T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af88",
+     "name": "1 Litre"
+    },
+    "productionBatch": "6b323b8bcfff897bd4c6b3b2",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1593,
+    "goodUnits": 1590,
+    "rejectedUnits": 3,
+    "oilLossKg": 0.5,
+    "oilUsedKg": 1450.13,
+    "costs": {
+     "oil": 386288.4,
+     "materials": 28355.4,
+     "labour": 2230.2,
+     "total": 416874,
+     "perUnit": 262.1849
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af76",
+      "qty": 1593,
+      "value": 22302
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1593,
+      "value": 2548.8
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1593,
+      "value": 3504.6
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:55.465Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-08-01T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0001"
+   },
+   {
+    "_id": "6b323b8bcfff897bd4c6b402",
+    "no": "PKG-8384-0002",
+    "date": "2026-08-03T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af83",
+     "name": "500 ML"
+    },
+    "productionBatch": "6b323b8bcfff897bd4c6b3b2",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 1593,
+    "goodUnits": 1590,
+    "rejectedUnits": 3,
+    "oilLossKg": 0.8,
+    "oilUsedKg": 725.615,
+    "costs": {
+     "oil": 193290.71,
+     "materials": 20390.4,
+     "labour": 1752.3,
+     "total": 215433.41,
+     "perUnit": 135.4927
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af75",
+      "qty": 1593,
+      "value": 14337
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 1593,
+      "value": 2548.8
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 1593,
+      "value": 3504.6
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:55.552Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-08-01T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0001"
+   },
+   {
+    "_id": "6b323b8bcfff897bd4c6b41b",
+    "no": "PKG-8384-0003",
+    "date": "2026-08-03T00:00:00.000Z",
+    "packSize": {
+     "_id": "6b323b8acfff897bd4c6af92",
+     "name": "5 Litre"
+    },
+    "productionBatch": "6b323b8bcfff897bd4c6b3b2",
+    "warehouse": "6b323b88aeac81d34d3eb7c9",
+    "plannedUnits": 159,
+    "goodUnits": 155,
+    "rejectedUnits": 4,
+    "oilLossKg": 0.9,
+    "oilUsedKg": 724.35,
+    "costs": {
+     "oil": 192953.73,
+     "materials": 11416.2,
+     "labour": 636,
+     "total": 205005.93,
+     "perUnit": 1322.6189
+    },
+    "status": "completed",
+    "materialsUsed": [
+     {
+      "item": "6b323b8acfff897bd4c6af78",
+      "qty": 159,
+      "value": 10812
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af79",
+      "qty": 159,
+      "value": 254.4
+     },
+     {
+      "item": "6b323b8acfff897bd4c6af7a",
+      "qty": 159,
+      "value": 349.8
+     }
+    ],
+    "createdAt": "2026-12-28T10:35:55.625Z",
+    "createdByName": "Sunil Yadav",
+    "expiryDate": "2027-08-01T00:00:00.000Z",
+    "fgBatchNo": "MOB-8384-0001"
+   }
+  ],
+  "dispatches": [
+   {
+    "_id": "6b323b8bcfff897bd4c6b46c",
+    "no": "DC-8384-0001",
+    "date": "2026-08-07T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa0",
+     "name": "Janaki Kirana Distributors"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 684
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 593
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 5 Litre",
+      "qty": 68
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8ccfff897bd4c6b4a5",
+    "no": "DC-8384-0002",
+    "date": "2026-08-09T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa8",
+     "name": "Mithila Pashu Dana Udhyog"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 4200
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8ccfff897bd4c6b584",
+    "no": "DC-8384-0003",
+    "date": "2026-08-23T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa1",
+     "name": "Kathmandu Valley Foods"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 1 Litre",
+      "qty": 906
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8dcfff897bd4c6b5ed",
+    "no": "DC-8384-0004",
+    "date": "2026-08-27T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa9",
+     "name": "Sunsari Dairy Cooperative"
+    },
+    "lines": [
+     {
+      "item": "Mustard Cake",
+      "qty": 791.49
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8dcfff897bd4c6b6c1",
+    "no": "DC-8384-0005",
+    "date": "2026-09-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa3",
+     "name": "Biratnagar Traders"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 730
+     },
+     {
+      "item": "Himalaya Pure Mustard Oil 5 Litre",
+      "qty": 64
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8ecfff897bd4c6b70a",
+    "no": "DC-8384-0006",
+    "date": "2026-09-14T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afa4",
+     "name": "Narayani Mart"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 500 ML",
+      "qty": 267
+     }
+    ]
+   },
+   {
+    "_id": "6b323b8fcfff897bd4c6b907",
+    "no": "DC-8384-0009",
+    "date": "2026-10-10T00:00:00.000Z",
+    "customer": {
+     "_id": "6b323b8acfff897bd4c6afb2",
+     "name": "Birgunj Wholesale Hub"
+    },
+    "lines": [
+     {
+      "item": "Himalaya Pure Mustard Oil 5 Litre",
+      "qty": 23
+     }
+    ]
+   }
+  ]
+ }
+}

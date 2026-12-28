@@ -1,0 +1,1068 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6be82",
+  "no": "PO-8384-0020",
+  "date": "2026-12-27T00:00:00.000Z",
+  "expectedDate": "2026-12-30T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders",
+   "phone": "+977 9800000100"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 9000,
+    "rate": 121.5,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 1093500,
+    "discount": 0,
+    "amount": 1093500,
+    "vat": 0,
+    "receivedQty": 0,
+    "_id": "6b323b93cfff897bd4c6be83"
+   }
+  ],
+  "subTotal": 1093500,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 1093500,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 1093500,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "pending",
+  "createdAt": "2026-12-28T10:36:03.658Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be35",
+  "no": "PO-8384-0019",
+  "date": "2026-12-23T00:00:00.000Z",
+  "expectedDate": "2026-12-26T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers",
+   "phone": "+977 9800000102"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7200,
+    "rate": 122,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 878400,
+    "discount": 0,
+    "amount": 878400,
+    "vat": 0,
+    "receivedQty": 0,
+    "_id": "6b323b93cfff897bd4c6be36"
+   }
+  ],
+  "subTotal": 878400,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 878400,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 878400,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:03.455Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bddd",
+  "no": "PO-8384-0018",
+  "date": "2026-12-16T00:00:00.000Z",
+  "expectedDate": "2026-12-19T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9d",
+   "code": "SUP-008",
+   "name": "Hetauda Plastic Udhyog",
+   "phone": "+977 9800000107"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af77",
+     "code": "PK-2000",
+     "name": "HDPE Jar 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 900,
+    "rate": 32,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 28800,
+    "discount": 0,
+    "amount": 28800,
+    "vat": 3744,
+    "receivedQty": 900,
+    "_id": "6b323b93cfff897bd4c6bdde"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af78",
+     "code": "PK-5000",
+     "name": "HDPE Jar 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 900,
+    "rate": 68,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 61200,
+    "discount": 0,
+    "amount": 61200,
+    "vat": 7956,
+    "receivedQty": 900,
+    "_id": "6b323b93cfff897bd4c6bddf"
+   }
+  ],
+  "subTotal": 90000,
+  "discountTotal": 0,
+  "taxableAmount": 90000,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 11700,
+  "total": 101700,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:36:03.217Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdc3",
+  "no": "PO-8384-0017",
+  "date": "2026-12-13T00:00:00.000Z",
+  "expectedDate": "2026-12-16T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar",
+   "phone": "+977 9800000101"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af73",
+     "code": "RM-002",
+     "name": "Mustard Seed - Black",
+     "uom": "KG"
+    },
+    "qty": 4800,
+    "rate": 109,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 523200,
+    "discount": 0,
+    "amount": 523200,
+    "vat": 0,
+    "receivedQty": 4800,
+    "_id": "6b323b93cfff897bd4c6bdc4"
+   }
+  ],
+  "subTotal": 523200,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 523200,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 523200,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:36:03.151Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc9c",
+  "no": "PO-8384-0016",
+  "date": "2026-11-30T00:00:00.000Z",
+  "expectedDate": "2026-12-03T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9a",
+   "code": "SUP-005",
+   "name": "Dang Valley Oilseeds",
+   "phone": "+977 9800000104"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7800,
+    "rate": 121,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 943800,
+    "discount": 0,
+    "amount": 943800,
+    "vat": 0,
+    "receivedQty": 7782,
+    "_id": "6b323b92cfff897bd4c6bc9d"
+   }
+  ],
+  "subTotal": 943800,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 943800,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 943800,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "partially_received",
+  "createdAt": "2026-12-28T10:36:02.287Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbfb",
+  "no": "PO-8384-0015",
+  "date": "2026-11-18T00:00:00.000Z",
+  "expectedDate": "2026-11-21T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9c",
+   "code": "SUP-007",
+   "name": "Terai Print & Pack",
+   "phone": "+977 9800000106"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qty": 15000,
+    "rate": 1.6,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 24000,
+    "discount": 0,
+    "amount": 24000,
+    "vat": 3120,
+    "receivedQty": 15000,
+    "_id": "6b323b91cfff897bd4c6bbfc"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qty": 15000,
+    "rate": 2.2,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 33000,
+    "discount": 0,
+    "amount": 33000,
+    "vat": 4290,
+    "receivedQty": 15000,
+    "_id": "6b323b91cfff897bd4c6bbfd"
+   }
+  ],
+  "subTotal": 57000,
+  "discountTotal": 0,
+  "taxableAmount": 57000,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 7410,
+  "total": 64410,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:36:01.862Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbd4",
+  "no": "PO-8384-0014",
+  "date": "2026-11-16T00:00:00.000Z",
+  "expectedDate": "2026-11-19T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders",
+   "phone": "+977 9800000100"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7200,
+    "rate": 120,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 864000,
+    "discount": 0,
+    "amount": 864000,
+    "vat": 0,
+    "receivedQty": 7200,
+    "_id": "6b323b91cfff897bd4c6bbd5"
+   }
+  ],
+  "subTotal": 864000,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 864000,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 864000,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:36:01.750Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bae0",
+  "no": "PO-8384-0013",
+  "date": "2026-11-02T00:00:00.000Z",
+  "expectedDate": "2026-11-05T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af99",
+   "code": "SUP-004",
+   "name": "Siraha Kisan Sahakari",
+   "phone": "+977 9800000103"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 6000,
+    "rate": 119.5,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 717000,
+    "discount": 0,
+    "amount": 717000,
+    "vat": 0,
+    "receivedQty": 6000,
+    "_id": "6b323b91cfff897bd4c6bae1"
+   }
+  ],
+  "subTotal": 717000,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 717000,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 717000,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:36:01.094Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9ba",
+  "no": "PO-8384-0012",
+  "date": "2026-10-19T00:00:00.000Z",
+  "expectedDate": "2026-10-22T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers",
+   "phone": "+977 9800000102"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7500,
+    "rate": 119,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 892500,
+    "discount": 0,
+    "amount": 892500,
+    "vat": 0,
+    "receivedQty": 7500,
+    "_id": "6b323b90cfff897bd4c6b9bb"
+   }
+  ],
+  "subTotal": 892500,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 892500,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 892500,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:36:00.228Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b946",
+  "no": "PO-8384-0011",
+  "date": "2026-10-14T00:00:00.000Z",
+  "expectedDate": "2026-10-17T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9b",
+   "code": "SUP-006",
+   "name": "Birgunj Polymers",
+   "phone": "+977 9800000105"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af75",
+     "code": "PK-500",
+     "name": "PET Bottle 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 4500,
+    "rate": 9,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 40500,
+    "discount": 0,
+    "amount": 40500,
+    "vat": 5265,
+    "receivedQty": 4500,
+    "_id": "6b323b8fcfff897bd4c6b947"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af76",
+     "code": "PK-1000",
+     "name": "PET Bottle 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 7500,
+    "rate": 14,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 105000,
+    "discount": 0,
+    "amount": 105000,
+    "vat": 13650,
+    "receivedQty": 7500,
+    "_id": "6b323b8fcfff897bd4c6b948"
+   }
+  ],
+  "subTotal": 145500,
+  "discountTotal": 0,
+  "taxableAmount": 145500,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 18915,
+  "total": 164415,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:35:59.923Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8c8",
+  "no": "PO-8384-0010",
+  "date": "2026-10-05T00:00:00.000Z",
+  "expectedDate": "2026-10-08T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar",
+   "phone": "+977 9800000101"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7800,
+    "rate": 118,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 920400,
+    "discount": 0,
+    "amount": 920400,
+    "vat": 0,
+    "receivedQty": 7800,
+    "_id": "6b323b8fcfff897bd4c6b8c9"
+   }
+  ],
+  "subTotal": 920400,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 920400,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 920400,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:35:59.550Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7b4",
+  "no": "PO-8384-0009",
+  "date": "2026-09-21T00:00:00.000Z",
+  "expectedDate": "2026-09-24T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9a",
+   "code": "SUP-005",
+   "name": "Dang Valley Oilseeds",
+   "phone": "+977 9800000104"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7800,
+    "rate": 118,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 920400,
+    "discount": 0,
+    "amount": 920400,
+    "vat": 0,
+    "receivedQty": 7800,
+    "_id": "6b323b8ecfff897bd4c6b7b5"
+   }
+  ],
+  "subTotal": 920400,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 920400,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 920400,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:35:58.757Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b68d",
+  "no": "PO-8384-0008",
+  "date": "2026-09-07T00:00:00.000Z",
+  "expectedDate": "2026-09-10T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders",
+   "phone": "+977 9800000100"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 8400,
+    "rate": 117,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 982800,
+    "discount": 0,
+    "amount": 982800,
+    "vat": 0,
+    "receivedQty": 8384,
+    "_id": "6b323b8dcfff897bd4c6b68e"
+   }
+  ],
+  "subTotal": 982800,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 982800,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 982800,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "partially_received",
+  "createdAt": "2026-12-28T10:35:57.746Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5b7",
+  "no": "PO-8384-0007",
+  "date": "2026-08-24T00:00:00.000Z",
+  "expectedDate": "2026-08-27T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af99",
+   "code": "SUP-004",
+   "name": "Siraha Kisan Sahakari",
+   "phone": "+977 9800000103"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 6600,
+    "rate": 115,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 759000,
+    "discount": 0,
+    "amount": 759000,
+    "vat": 0,
+    "receivedQty": 6600,
+    "_id": "6b323b8dcfff897bd4c6b5b8"
+   }
+  ],
+  "subTotal": 759000,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 759000,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 759000,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:35:57.009Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4c2",
+  "no": "PO-8384-0006",
+  "date": "2026-08-10T00:00:00.000Z",
+  "expectedDate": "2026-08-13T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers",
+   "phone": "+977 9800000102"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 9000,
+    "rate": 116.5,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 1048500,
+    "discount": 0,
+    "amount": 1048500,
+    "vat": 0,
+    "receivedQty": 9000,
+    "_id": "6b323b8ccfff897bd4c6b4c3"
+   }
+  ],
+  "subTotal": 1048500,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 1048500,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 1048500,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:35:56.231Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b38a",
+  "no": "PO-8384-0005",
+  "date": "2026-07-29T00:00:00.000Z",
+  "expectedDate": "2026-08-01T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar",
+   "phone": "+977 9800000101"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 8400,
+    "rate": 115,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 966000,
+    "discount": 0,
+    "amount": 966000,
+    "vat": 0,
+    "receivedQty": 8373,
+    "_id": "6b323b8bcfff897bd4c6b38b"
+   }
+  ],
+  "subTotal": 966000,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 966000,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 966000,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "partially_received",
+  "createdAt": "2026-12-28T10:35:55.152Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b32c",
+  "no": "PO-8384-0004",
+  "date": "2026-07-25T00:00:00.000Z",
+  "expectedDate": "2026-07-28T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9c",
+   "code": "SUP-007",
+   "name": "Terai Print & Pack",
+   "phone": "+977 9800000106"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qty": 42000,
+    "rate": 1.6,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 67200,
+    "discount": 0,
+    "amount": 67200,
+    "vat": 8736,
+    "receivedQty": 42000,
+    "_id": "6b323b8acfff897bd4c6b32d"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qty": 42000,
+    "rate": 2.2,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 92400,
+    "discount": 0,
+    "amount": 92400,
+    "vat": 12012,
+    "receivedQty": 42000,
+    "_id": "6b323b8acfff897bd4c6b32e"
+   }
+  ],
+  "subTotal": 159600,
+  "discountTotal": 0,
+  "taxableAmount": 159600,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 20748,
+  "total": 180348,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:35:54.951Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2f7",
+  "no": "PO-8384-0003",
+  "date": "2026-07-24T00:00:00.000Z",
+  "expectedDate": "2026-07-27T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9d",
+   "code": "SUP-008",
+   "name": "Hetauda Plastic Udhyog",
+   "phone": "+977 9800000107"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af77",
+     "code": "PK-2000",
+     "name": "HDPE Jar 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 3600,
+    "rate": 32,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 115200,
+    "discount": 0,
+    "amount": 115200,
+    "vat": 14976,
+    "receivedQty": 3600,
+    "_id": "6b323b8acfff897bd4c6b2f8"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af78",
+     "code": "PK-5000",
+     "name": "HDPE Jar 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 2400,
+    "rate": 68,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 163200,
+    "discount": 0,
+    "amount": 163200,
+    "vat": 21216,
+    "receivedQty": 2400,
+    "_id": "6b323b8acfff897bd4c6b2f9"
+   }
+  ],
+  "subTotal": 278400,
+  "discountTotal": 0,
+  "taxableAmount": 278400,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 36192,
+  "total": 314592,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:35:54.822Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2ea",
+  "no": "PO-8384-0002",
+  "date": "2026-07-23T00:00:00.000Z",
+  "expectedDate": "2026-07-26T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9b",
+   "code": "SUP-006",
+   "name": "Birgunj Polymers",
+   "phone": "+977 9800000105"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af74",
+     "code": "PK-250",
+     "name": "PET Bottle 250 ML",
+     "uom": "PCS"
+    },
+    "qty": 12000,
+    "rate": 6.5,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 78000,
+    "discount": 0,
+    "amount": 78000,
+    "vat": 10140,
+    "receivedQty": 12000,
+    "_id": "6b323b8acfff897bd4c6b2eb"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af75",
+     "code": "PK-500",
+     "name": "PET Bottle 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 13500,
+    "rate": 9,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 121500,
+    "discount": 0,
+    "amount": 121500,
+    "vat": 15795,
+    "receivedQty": 13500,
+    "_id": "6b323b8acfff897bd4c6b2ec"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af76",
+     "code": "PK-1000",
+     "name": "PET Bottle 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 18000,
+    "rate": 14,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 252000,
+    "discount": 0,
+    "amount": 252000,
+    "vat": 32760,
+    "receivedQty": 18000,
+    "_id": "6b323b8acfff897bd4c6b2ed"
+   }
+  ],
+  "subTotal": 451500,
+  "discountTotal": 0,
+  "taxableAmount": 451500,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 58695,
+  "total": 510195,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "received",
+  "createdAt": "2026-12-28T10:35:54.789Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2d0",
+  "no": "PO-8384-0001",
+  "date": "2026-07-21T00:00:00.000Z",
+  "expectedDate": "2026-07-24T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders",
+   "phone": "+977 9800000100"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 9600,
+    "rate": 114,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 1094400,
+    "discount": 0,
+    "amount": 1094400,
+    "vat": 0,
+    "receivedQty": 9589,
+    "_id": "6b323b8acfff897bd4c6b2d1"
+   }
+  ],
+  "subTotal": 1094400,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 1094400,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 1094400,
+  "terms": "Weight and moisture verified at the factory gate.",
+  "status": "partially_received",
+  "createdAt": "2026-12-28T10:35:54.696Z",
+  "createdByName": "Sunil Yadav"
+ }
+]

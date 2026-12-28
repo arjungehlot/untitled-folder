@@ -1,0 +1,452 @@
+[
+ {
+  "_id": "6b323b92cfff897bd4c6bca9",
+  "no": "PAY-8384-0002",
+  "month": "2026-11",
+  "date": "2026-11-30T00:00:00.000Z",
+  "lines": [
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb5",
+     "code": "EMP-001",
+     "name": "Sunil Yadav",
+     "designation": "Factory Manager"
+    },
+    "basic": 52000,
+    "allowance": 10400,
+    "absentDays": 0,
+    "absentDeduction": 0,
+    "gross": 62400,
+    "ssfEmployee": 5720,
+    "ssfEmployer": 10400,
+    "tds": 450,
+    "net": 56230
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb6",
+     "code": "EMP-002",
+     "name": "Anita Jha",
+     "designation": "Accountant"
+    },
+    "basic": 42000,
+    "allowance": 8400,
+    "absentDays": 2,
+    "absentDeduction": 3360,
+    "gross": 47040,
+    "ssfEmployee": 4620,
+    "ssfEmployer": 8400,
+    "tds": 450,
+    "net": 41970
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb7",
+     "code": "EMP-003",
+     "name": "Bikash Mandal",
+     "designation": "Sales Executive"
+    },
+    "basic": 34000,
+    "allowance": 6800,
+    "absentDays": 2,
+    "absentDeduction": 2720,
+    "gross": 38080,
+    "ssfEmployee": 3740,
+    "ssfEmployer": 6800,
+    "tds": 0,
+    "net": 34340
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb8",
+     "code": "EMP-004",
+     "name": "Priya Karna",
+     "designation": "Digital Marketing Manager"
+    },
+    "basic": 40000,
+    "allowance": 8000,
+    "absentDays": 1.5,
+    "absentDeduction": 2400,
+    "gross": 45600,
+    "ssfEmployee": 4400,
+    "ssfEmployer": 8000,
+    "tds": 450,
+    "net": 40750
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "code": "EMP-005",
+     "name": "Rajesh Mahara",
+     "designation": "Expeller Operator"
+    },
+    "basic": 22000,
+    "allowance": 4400,
+    "absentDays": 0,
+    "absentDeduction": 0,
+    "gross": 26400,
+    "ssfEmployee": 2420,
+    "ssfEmployer": 4400,
+    "tds": 0,
+    "net": 23980
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "code": "EMP-006",
+     "name": "Suresh Paswan",
+     "designation": "Expeller Operator"
+    },
+    "basic": 22000,
+    "allowance": 4400,
+    "absentDays": 1.5,
+    "absentDeduction": 1320,
+    "gross": 25080,
+    "ssfEmployee": 2420,
+    "ssfEmployer": 4400,
+    "tds": 0,
+    "net": 22660
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "code": "EMP-007",
+     "name": "Kamal Das",
+     "designation": "Expeller Operator"
+    },
+    "basic": 21500,
+    "allowance": 4300,
+    "absentDays": 3,
+    "absentDeduction": 2580,
+    "gross": 23220,
+    "ssfEmployee": 2365,
+    "ssfEmployer": 4300,
+    "tds": 0,
+    "net": 20855
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbc",
+     "code": "EMP-008",
+     "name": "Sabita Chaudhary",
+     "designation": "Lab Technician"
+    },
+    "basic": 28000,
+    "allowance": 5600,
+    "absentDays": 0.5,
+    "absentDeduction": 560,
+    "gross": 33040,
+    "ssfEmployee": 3080,
+    "ssfEmployer": 5600,
+    "tds": 0,
+    "net": 29960
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbd",
+     "code": "EMP-009",
+     "name": "Gita Devi Sah",
+     "designation": "Packaging Supervisor"
+    },
+    "basic": 24000,
+    "allowance": 4800,
+    "absentDays": 0,
+    "absentDeduction": 0,
+    "gross": 28800,
+    "ssfEmployee": 2640,
+    "ssfEmployer": 4800,
+    "tds": 0,
+    "net": 26160
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbe",
+     "code": "EMP-010",
+     "name": "Mina Kumari Ram",
+     "designation": "Packaging Worker"
+    },
+    "basic": 18500,
+    "allowance": 3700,
+    "absentDays": 0.5,
+    "absentDeduction": 370,
+    "gross": 21830,
+    "ssfEmployee": 2035,
+    "ssfEmployer": 3700,
+    "tds": 0,
+    "net": 19795
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbf",
+     "code": "EMP-011",
+     "name": "Hari Narayan Thakur",
+     "designation": "Store Keeper"
+    },
+    "basic": 23000,
+    "allowance": 4600,
+    "absentDays": 1.5,
+    "absentDeduction": 1380,
+    "gross": 26220,
+    "ssfEmployee": 2530,
+    "ssfEmployer": 4600,
+    "tds": 0,
+    "net": 23690
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afc0",
+     "code": "EMP-012",
+     "name": "Raju Khatwe",
+     "designation": "Driver"
+    },
+    "basic": 21000,
+    "allowance": 4200,
+    "absentDays": 1,
+    "absentDeduction": 840,
+    "gross": 24360,
+    "ssfEmployee": 2310,
+    "ssfEmployer": 4200,
+    "tds": 0,
+    "net": 22050
+   }
+  ],
+  "gross": 402070,
+  "ssfEmployee": 38280,
+  "ssfEmployer": 69600,
+  "tds": 1350,
+  "net": 362440,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:36:02.337Z",
+  "createdByName": "Anita Jha",
+  "paidFrom": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "name": "Bank - Current Account"
+  },
+  "paidOn": "2026-11-30T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6bacb",
+  "no": "PAY-8384-0001",
+  "month": "2026-10",
+  "date": "2026-10-31T00:00:00.000Z",
+  "lines": [
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb5",
+     "code": "EMP-001",
+     "name": "Sunil Yadav",
+     "designation": "Factory Manager"
+    },
+    "basic": 52000,
+    "allowance": 10400,
+    "absentDays": 1,
+    "absentDeduction": 2080,
+    "gross": 60320,
+    "ssfEmployee": 5720,
+    "ssfEmployer": 10400,
+    "tds": 450,
+    "net": 54150
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb6",
+     "code": "EMP-002",
+     "name": "Anita Jha",
+     "designation": "Accountant"
+    },
+    "basic": 42000,
+    "allowance": 8400,
+    "absentDays": 0.5,
+    "absentDeduction": 840,
+    "gross": 49560,
+    "ssfEmployee": 4620,
+    "ssfEmployer": 8400,
+    "tds": 450,
+    "net": 44490
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb7",
+     "code": "EMP-003",
+     "name": "Bikash Mandal",
+     "designation": "Sales Executive"
+    },
+    "basic": 34000,
+    "allowance": 6800,
+    "absentDays": 0,
+    "absentDeduction": 0,
+    "gross": 40800,
+    "ssfEmployee": 3740,
+    "ssfEmployer": 6800,
+    "tds": 0,
+    "net": 37060
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb8",
+     "code": "EMP-004",
+     "name": "Priya Karna",
+     "designation": "Digital Marketing Manager"
+    },
+    "basic": 40000,
+    "allowance": 8000,
+    "absentDays": 0,
+    "absentDeduction": 0,
+    "gross": 48000,
+    "ssfEmployee": 4400,
+    "ssfEmployer": 8000,
+    "tds": 450,
+    "net": 43150
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "code": "EMP-005",
+     "name": "Rajesh Mahara",
+     "designation": "Expeller Operator"
+    },
+    "basic": 22000,
+    "allowance": 4400,
+    "absentDays": 0.5,
+    "absentDeduction": 440,
+    "gross": 25960,
+    "ssfEmployee": 2420,
+    "ssfEmployer": 4400,
+    "tds": 0,
+    "net": 23540
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "code": "EMP-006",
+     "name": "Suresh Paswan",
+     "designation": "Expeller Operator"
+    },
+    "basic": 22000,
+    "allowance": 4400,
+    "absentDays": 1,
+    "absentDeduction": 880,
+    "gross": 25520,
+    "ssfEmployee": 2420,
+    "ssfEmployer": 4400,
+    "tds": 0,
+    "net": 23100
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "code": "EMP-007",
+     "name": "Kamal Das",
+     "designation": "Expeller Operator"
+    },
+    "basic": 21500,
+    "allowance": 4300,
+    "absentDays": 1.5,
+    "absentDeduction": 1290,
+    "gross": 24510,
+    "ssfEmployee": 2365,
+    "ssfEmployer": 4300,
+    "tds": 0,
+    "net": 22145
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbc",
+     "code": "EMP-008",
+     "name": "Sabita Chaudhary",
+     "designation": "Lab Technician"
+    },
+    "basic": 28000,
+    "allowance": 5600,
+    "absentDays": 2,
+    "absentDeduction": 2240,
+    "gross": 31360,
+    "ssfEmployee": 3080,
+    "ssfEmployer": 5600,
+    "tds": 0,
+    "net": 28280
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbd",
+     "code": "EMP-009",
+     "name": "Gita Devi Sah",
+     "designation": "Packaging Supervisor"
+    },
+    "basic": 24000,
+    "allowance": 4800,
+    "absentDays": 0,
+    "absentDeduction": 0,
+    "gross": 28800,
+    "ssfEmployee": 2640,
+    "ssfEmployer": 4800,
+    "tds": 0,
+    "net": 26160
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbe",
+     "code": "EMP-010",
+     "name": "Mina Kumari Ram",
+     "designation": "Packaging Worker"
+    },
+    "basic": 18500,
+    "allowance": 3700,
+    "absentDays": 2,
+    "absentDeduction": 1480,
+    "gross": 20720,
+    "ssfEmployee": 2035,
+    "ssfEmployer": 3700,
+    "tds": 0,
+    "net": 18685
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afbf",
+     "code": "EMP-011",
+     "name": "Hari Narayan Thakur",
+     "designation": "Store Keeper"
+    },
+    "basic": 23000,
+    "allowance": 4600,
+    "absentDays": 1.5,
+    "absentDeduction": 1380,
+    "gross": 26220,
+    "ssfEmployee": 2530,
+    "ssfEmployer": 4600,
+    "tds": 0,
+    "net": 23690
+   },
+   {
+    "employee": {
+     "_id": "6b323b8acfff897bd4c6afc0",
+     "code": "EMP-012",
+     "name": "Raju Khatwe",
+     "designation": "Driver"
+    },
+    "basic": 21000,
+    "allowance": 4200,
+    "absentDays": 1.5,
+    "absentDeduction": 1260,
+    "gross": 23940,
+    "ssfEmployee": 2310,
+    "ssfEmployer": 4200,
+    "tds": 0,
+    "net": 21630
+   }
+  ],
+  "gross": 405710,
+  "ssfEmployee": 38280,
+  "ssfEmployer": 69600,
+  "tds": 1350,
+  "net": 366080,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:36:00.996Z",
+  "createdByName": "Anita Jha",
+  "paidFrom": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "name": "Bank - Current Account"
+  },
+  "paidOn": "2026-10-31T00:00:00.000Z"
+ }
+]

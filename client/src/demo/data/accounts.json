@@ -1,0 +1,466 @@
+[
+ {
+  "_id": "6b323b88aeac81d34d3eb767",
+  "code": "1000",
+  "createdAt": "2026-12-28T10:35:52.613Z",
+  "group": "Cash & bank",
+  "isActive": true,
+  "isCash": true,
+  "isSystem": true,
+  "name": "Cash in Hand",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb769",
+  "code": "1020",
+  "createdAt": "2026-12-28T10:35:52.615Z",
+  "group": "Cash & bank",
+  "isActive": true,
+  "isBank": true,
+  "isSystem": true,
+  "name": "Bank - Current Account",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb76b",
+  "code": "1030",
+  "createdAt": "2026-12-28T10:35:52.618Z",
+  "group": "Cash & bank",
+  "isActive": true,
+  "isBank": true,
+  "name": "Bank - Collection Account",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb76d",
+  "code": "1100",
+  "createdAt": "2026-12-28T10:35:52.620Z",
+  "group": "Receivables",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Accounts Receivable",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb76f",
+  "code": "1200",
+  "createdAt": "2026-12-28T10:35:52.622Z",
+  "group": "Tax",
+  "isActive": true,
+  "isSystem": true,
+  "name": "VAT Receivable (Input)",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb771",
+  "code": "1210",
+  "createdAt": "2026-12-28T10:35:52.624Z",
+  "group": "Tax",
+  "isActive": true,
+  "isSystem": true,
+  "name": "TDS Receivable",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb773",
+  "code": "1300",
+  "createdAt": "2026-12-28T10:35:52.626Z",
+  "group": "Inventory",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Inventory - Raw Material",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb775",
+  "code": "1310",
+  "createdAt": "2026-12-28T10:35:52.628Z",
+  "group": "Inventory",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Inventory - Packaging Material",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb777",
+  "code": "1320",
+  "createdAt": "2026-12-28T10:35:52.630Z",
+  "group": "Inventory",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Inventory - Bulk Oil",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb779",
+  "code": "1330",
+  "createdAt": "2026-12-28T10:35:52.631Z",
+  "group": "Inventory",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Inventory - Mustard Cake",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb77b",
+  "code": "1340",
+  "createdAt": "2026-12-28T10:35:52.633Z",
+  "group": "Inventory",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Inventory - Finished Goods",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb77d",
+  "code": "1350",
+  "createdAt": "2026-12-28T10:35:52.635Z",
+  "group": "Inventory",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Work in Progress",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb77f",
+  "code": "1500",
+  "createdAt": "2026-12-28T10:35:52.637Z",
+  "group": "Fixed assets",
+  "isActive": true,
+  "name": "Plant & Machinery",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb781",
+  "code": "1510",
+  "createdAt": "2026-12-28T10:35:52.639Z",
+  "group": "Fixed assets",
+  "isActive": true,
+  "name": "Building",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb783",
+  "code": "1520",
+  "createdAt": "2026-12-28T10:35:52.641Z",
+  "group": "Fixed assets",
+  "isActive": true,
+  "name": "Vehicles",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb785",
+  "code": "1590",
+  "createdAt": "2026-12-28T10:35:52.644Z",
+  "group": "Fixed assets",
+  "isActive": true,
+  "name": "Accumulated Depreciation",
+  "type": "asset"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb787",
+  "code": "2000",
+  "createdAt": "2026-12-28T10:35:52.646Z",
+  "group": "Payables",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Accounts Payable",
+  "type": "liability"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb789",
+  "code": "2010",
+  "createdAt": "2026-12-28T10:35:52.648Z",
+  "group": "Payables",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Goods Received Not Invoiced",
+  "type": "liability"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb78b",
+  "code": "2100",
+  "createdAt": "2026-12-28T10:35:52.649Z",
+  "group": "Tax",
+  "isActive": true,
+  "isSystem": true,
+  "name": "VAT Payable (Output)",
+  "type": "liability"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb78d",
+  "code": "2110",
+  "createdAt": "2026-12-28T10:35:52.653Z",
+  "group": "Tax",
+  "isActive": true,
+  "isSystem": true,
+  "name": "TDS Payable",
+  "type": "liability"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb78f",
+  "code": "2120",
+  "createdAt": "2026-12-28T10:35:52.656Z",
+  "group": "Payroll",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Salaries Payable",
+  "type": "liability"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb791",
+  "code": "2130",
+  "createdAt": "2026-12-28T10:35:52.658Z",
+  "group": "Payroll",
+  "isActive": true,
+  "isSystem": true,
+  "name": "SSF Payable",
+  "type": "liability"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb793",
+  "code": "2200",
+  "createdAt": "2026-12-28T10:35:52.661Z",
+  "group": "Loans",
+  "isActive": true,
+  "name": "Bank Loan",
+  "type": "liability"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb795",
+  "code": "3000",
+  "createdAt": "2026-12-28T10:35:52.662Z",
+  "group": "Capital",
+  "isActive": true,
+  "name": "Share Capital",
+  "type": "equity"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb797",
+  "code": "3100",
+  "createdAt": "2026-12-28T10:35:52.664Z",
+  "group": "Capital",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Retained Earnings",
+  "type": "equity"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb799",
+  "code": "4000",
+  "createdAt": "2026-12-28T10:35:52.666Z",
+  "group": "Sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Sales - Mustard Oil",
+  "type": "income"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb79b",
+  "code": "4010",
+  "createdAt": "2026-12-28T10:35:52.669Z",
+  "group": "Sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Sales - Mustard Cake",
+  "type": "income"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb79d",
+  "code": "4020",
+  "createdAt": "2026-12-28T10:35:52.671Z",
+  "group": "Sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Sales - Other",
+  "type": "income"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb79f",
+  "code": "4100",
+  "createdAt": "2026-12-28T10:35:52.672Z",
+  "group": "Other income",
+  "isActive": true,
+  "name": "Other Income",
+  "type": "income"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7a1",
+  "code": "5000",
+  "createdAt": "2026-12-28T10:35:52.674Z",
+  "group": "Cost of sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Cost of Sales - Mustard Oil",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7a3",
+  "code": "5010",
+  "createdAt": "2026-12-28T10:35:52.676Z",
+  "group": "Cost of sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Cost of Sales - Mustard Cake",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7a5",
+  "code": "5020",
+  "createdAt": "2026-12-28T10:35:52.679Z",
+  "group": "Cost of sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Cost of Sales - Other",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7a7",
+  "code": "5050",
+  "createdAt": "2026-12-28T10:35:52.681Z",
+  "group": "Cost of sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Purchase Price Variance",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7a9",
+  "code": "5060",
+  "createdAt": "2026-12-28T10:35:52.684Z",
+  "group": "Cost of sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Stock Adjustments",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7ab",
+  "code": "5090",
+  "createdAt": "2026-12-28T10:35:52.685Z",
+  "group": "Cost of sales",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Production Costs Absorbed",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7ad",
+  "code": "6000",
+  "createdAt": "2026-12-28T10:35:52.688Z",
+  "group": "Factory",
+  "isActive": true,
+  "name": "Electricity",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7af",
+  "code": "6010",
+  "createdAt": "2026-12-28T10:35:52.689Z",
+  "group": "Payroll",
+  "isActive": true,
+  "isSystem": true,
+  "name": "Salaries & Wages",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7b1",
+  "code": "6020",
+  "createdAt": "2026-12-28T10:35:52.692Z",
+  "group": "Payroll",
+  "isActive": true,
+  "isSystem": true,
+  "name": "SSF Employer Contribution",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7b3",
+  "code": "6100",
+  "createdAt": "2026-12-28T10:35:52.695Z",
+  "group": "Factory",
+  "isActive": true,
+  "name": "Repairs & Maintenance",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7b5",
+  "code": "6110",
+  "createdAt": "2026-12-28T10:35:52.697Z",
+  "group": "Distribution",
+  "isActive": true,
+  "name": "Fuel & Transport",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7b7",
+  "code": "6120",
+  "createdAt": "2026-12-28T10:35:52.699Z",
+  "group": "Administration",
+  "isActive": true,
+  "name": "Rent",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7b9",
+  "code": "6130",
+  "createdAt": "2026-12-28T10:35:52.700Z",
+  "group": "Marketing",
+  "isActive": true,
+  "name": "Marketing & Advertising",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7bb",
+  "code": "6140",
+  "createdAt": "2026-12-28T10:35:52.702Z",
+  "group": "Administration",
+  "isActive": true,
+  "name": "Office Supplies",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7bd",
+  "code": "6150",
+  "createdAt": "2026-12-28T10:35:52.704Z",
+  "group": "Administration",
+  "isActive": true,
+  "name": "Telephone & Internet",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7bf",
+  "code": "6160",
+  "createdAt": "2026-12-28T10:35:52.705Z",
+  "group": "Administration",
+  "isActive": true,
+  "name": "Professional Fees",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7c1",
+  "code": "6170",
+  "createdAt": "2026-12-28T10:35:52.707Z",
+  "group": "Finance cost",
+  "isActive": true,
+  "name": "Bank Charges & Interest",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7c3",
+  "code": "6180",
+  "createdAt": "2026-12-28T10:35:52.709Z",
+  "group": "Factory",
+  "isActive": true,
+  "name": "Depreciation",
+  "type": "expense"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7c5",
+  "code": "6900",
+  "createdAt": "2026-12-28T10:35:52.711Z",
+  "group": "Administration",
+  "isActive": true,
+  "name": "Miscellaneous",
+  "type": "expense"
+ }
+]

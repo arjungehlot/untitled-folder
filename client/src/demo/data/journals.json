@@ -1,0 +1,8382 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6bead",
+  "no": "JV-8384-00190",
+  "date": "2026-12-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00020 to Lalitpur Organic Store",
+  "refNo": "SI-8384-00020",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b93cfff897bd4c6bea3",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 177242.76,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afb1"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 20390.76
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 64240
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 92612
+   }
+  ],
+  "total": 177242.76,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.769Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be9f",
+  "no": "JV-8384-00189",
+  "date": "2026-12-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0020",
+  "refNo": "DC-8384-0020",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b93cfff897bd4c6be95",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 50522.15,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 50522.15
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 74250.24,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 74250.24
+   }
+  ],
+  "total": 124772.39,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.737Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be91",
+  "no": "JV-8384-00188",
+  "date": "2026-12-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0010",
+  "refNo": "MOB-8384-0010",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b93cfff897bd4c6be89",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 395277,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 395277
+   }
+  ],
+  "total": 395277,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.698Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be78",
+  "no": "JV-8384-00187",
+  "date": "2026-12-25T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0009 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0009",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b93cfff897bd4c6be5e",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 549830.85,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 122458.15,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 672289
+   }
+  ],
+  "total": 672289,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.617Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be77",
+  "no": "JV-8384-00186",
+  "date": "2026-12-25T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0009",
+  "refNo": "MOB-8384-0009",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b93cfff897bd4c6be5e",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 27412,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 27412
+   }
+  ],
+  "total": 27412,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.611Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be66",
+  "no": "JV-8384-00185",
+  "date": "2026-12-24T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0009",
+  "refNo": "MOB-8384-0009",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b93cfff897bd4c6be5e",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 644877,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 644877
+   }
+  ],
+  "total": 644877,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.569Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be5b",
+  "no": "JV-8384-00184",
+  "date": "2026-12-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00019 to Mahendranagar Suppliers",
+  "refNo": "SI-8384-00019",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b93cfff897bd4c6be51",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 221570.4,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa5"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 25490.4
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 154128
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 41952
+   }
+  ],
+  "total": 221570.4,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.537Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be4a",
+  "no": "JV-8384-00183",
+  "date": "2026-12-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0019",
+  "refNo": "DC-8384-0019",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b93cfff897bd4c6be40",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 123569.74,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 123569.74
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 33334.11,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 33334.11
+   }
+  ],
+  "total": 156903.85,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.504Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be21",
+  "no": "JV-8384-00182",
+  "date": "2026-12-18T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0018 against PO-8384-0018",
+  "refNo": "GRN-8384-0018",
+  "sourceType": "Grn",
+  "sourceId": "6b323b93cfff897bd4c6be0e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 28800,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 61200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 90000
+   }
+  ],
+  "total": 90000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.391Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be09",
+  "no": "JV-8384-00181",
+  "date": "2026-12-17T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00018 to Mithila Pashu Dana Udhyog",
+  "refNo": "SI-8384-00018",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b93cfff897bd4c6be03",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 316800,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa8"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb79b",
+     "code": "4010",
+     "name": "Sales - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 316800
+   }
+  ],
+  "total": 316800,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.345Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdfe",
+  "no": "JV-8384-00180",
+  "date": "2026-12-17T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0018",
+  "refNo": "DC-8384-0018",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b93cfff897bd4c6bdf7",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a3",
+     "code": "5010",
+     "name": "Cost of Sales - Mustard Cake"
+    },
+    "debit": 246186.72,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 246186.72
+   }
+  ],
+  "total": 246186.72,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.313Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdf4",
+  "no": "JV-8384-00179",
+  "date": "2026-12-17T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 002/6269 (PI-8384-0017)",
+  "refNo": "PI-8384-0017",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b93cfff897bd4c6bdee",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 523200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 523200,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af97"
+   }
+  ],
+  "total": 523200,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.280Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdd9",
+  "no": "JV-8384-00178",
+  "date": "2026-12-15T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0017 against PO-8384-0017",
+  "refNo": "GRN-8384-0017",
+  "sourceType": "Grn",
+  "sourceId": "6b323b93cfff897bd4c6bdcd",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 523200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 523200
+   }
+  ],
+  "total": 523200,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.204Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdbf",
+  "no": "JV-8384-00177",
+  "date": "2026-12-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Bank loan interest",
+  "refNo": "EXP-8384-0026",
+  "sourceType": "Expense",
+  "sourceId": "6b323b93cfff897bd4c6bdba",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7c1",
+     "code": "6170",
+     "name": "Bank Charges & Interest"
+    },
+    "debit": 38873,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 38873
+   }
+  ],
+  "total": 38873,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.142Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdb7",
+  "no": "JV-8384-00176",
+  "date": "2026-12-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00017 to Biratnagar Traders",
+  "refNo": "SI-8384-00017",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b93cfff897bd4c6bdad",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 438508.26,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa3"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 50447.86
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 241805.2
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 146255.2
+   }
+  ],
+  "total": 438508.26,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.111Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bda6",
+  "no": "JV-8384-00175",
+  "date": "2026-12-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0017",
+  "refNo": "DC-8384-0017",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b93cfff897bd4c6bd9a",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 198366.96,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 198366.96
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 119969.12,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 119969.12
+   }
+  ],
+  "total": 318336.08,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.079Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bd8e",
+  "no": "JV-8384-00174",
+  "date": "2026-12-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Social media campaign spend",
+  "refNo": "EXP-8384-0025",
+  "sourceType": "Expense",
+  "sourceId": "6b323b92cfff897bd4c6bd8c",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b9",
+     "code": "6130",
+     "name": "Marketing & Advertising"
+    },
+    "debit": 9178,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 9178
+   }
+  ],
+  "total": 9178,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.002Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd8a",
+  "no": "JV-8384-00173",
+  "date": "2026-12-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 829 x 500 ML from MOB-8384-0008",
+  "refNo": "PKG-8384-0028",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b92cfff897bd4c6bd79",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 118914.54,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 107349.74
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 10649.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 915.2
+   }
+  ],
+  "total": 118914.54,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.981Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd71",
+  "no": "JV-8384-00172",
+  "date": "2026-12-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1662 x 250 ML from MOB-8384-0008",
+  "refNo": "PKG-8384-0027",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b92cfff897bd4c6bd5f",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 125949.16,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 107301.16
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 17149.5
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1498.5
+   }
+  ],
+  "total": 125949.16,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.917Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd57",
+  "no": "JV-8384-00171",
+  "date": "2026-12-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 413 x 2 Litre from MOB-8384-0008",
+  "refNo": "PKG-8384-0026",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b92cfff897bd4c6bd46",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 230055.55,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 214247.55
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 14892.8
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 915.2
+   }
+  ],
+  "total": 230055.55,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.840Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd3e",
+  "no": "JV-8384-00170",
+  "date": "2026-12-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1108 x 1 Litre from MOB-8384-0008",
+  "refNo": "PKG-8384-0025",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b92cfff897bd4c6bd2d",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 306704.25,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 285392.25
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 19758
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1554
+   }
+  ],
+  "total": 306704.25,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.772Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd20",
+  "no": "JV-8384-00169",
+  "date": "2026-12-05T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0014 (RC963529)",
+  "refNo": "RV-8384-0014",
+  "sourceType": "Payment",
+  "sourceId": "6b323b92cfff897bd4c6bd1c",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 457458.08,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 457458.08,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa0"
+   }
+  ],
+  "total": 457458.08,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.692Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd17",
+  "no": "JV-8384-00168",
+  "date": "2026-12-05T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0008 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0008",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b92cfff897bd4c6bd03",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 759153.55,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 172014.45,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 931168
+   }
+  ],
+  "total": 931168,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.664Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd16",
+  "no": "JV-8384-00167",
+  "date": "2026-12-05T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0008",
+  "refNo": "MOB-8384-0008",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b92cfff897bd4c6bd03",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 39514,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 39514
+   }
+  ],
+  "total": 39514,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.659Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd0d",
+  "no": "JV-8384-00166",
+  "date": "2026-12-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0008",
+  "refNo": "MOB-8384-0008",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b92cfff897bd4c6bd03",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 891654,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 891654
+   }
+  ],
+  "total": 891654,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.636Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd01",
+  "no": "JV-8384-00165",
+  "date": "2026-12-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 005/4030 (PI-8384-0016)",
+  "refNo": "PI-8384-0016",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b92cfff897bd4c6bcfb",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 941622,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 941622,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9a"
+   }
+  ],
+  "total": 941622,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.601Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcf8",
+  "no": "JV-8384-00164",
+  "date": "2026-12-03T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Delivery vehicle diesel",
+  "refNo": "EXP-8384-0024",
+  "sourceType": "Expense",
+  "sourceId": "6b323b92cfff897bd4c6bcf6",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b5",
+     "code": "6110",
+     "name": "Fuel & Transport"
+    },
+    "debit": 8948,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 8948
+   }
+  ],
+  "total": 8948,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.577Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcf3",
+  "no": "JV-8384-00163",
+  "date": "2026-12-03T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00016 to Rajbiraj Traders",
+  "refNo": "SI-8384-00016",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b92cfff897bd4c6bce9",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 242977.17,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afb0"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 27953.13
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 135570.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 79453.44
+   }
+  ],
+  "total": 242977.17,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.553Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bce2",
+  "no": "JV-8384-00162",
+  "date": "2026-12-03T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0016",
+  "refNo": "DC-8384-0016",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b92cfff897bd4c6bcd6",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 110418.51,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 110418.51
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 62679.53,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 62679.53
+   }
+  ],
+  "total": 173098.04,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.518Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcc0",
+  "no": "JV-8384-00161",
+  "date": "2026-12-02T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0016 against PO-8384-0016",
+  "refNo": "GRN-8384-0016",
+  "sourceType": "Grn",
+  "sourceId": "6b323b92cfff897bd4c6bcb4",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 941622,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 941622
+   }
+  ],
+  "total": 941622,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.413Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcb1",
+  "no": "JV-8384-00160",
+  "date": "2026-11-30T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Salaries paid for 2026-11",
+  "refNo": "PAY-8384-0002",
+  "sourceType": "PayrollRun",
+  "sourceId": "6b323b92cfff897bd4c6bca9",
+  "event": "pay",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78f",
+     "code": "2120",
+     "name": "Salaries Payable"
+    },
+    "debit": 362440,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 362440
+   }
+  ],
+  "total": 362440,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.372Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcae",
+  "no": "JV-8384-00159",
+  "date": "2026-11-30T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payroll for 2026-11",
+  "refNo": "PAY-8384-0002",
+  "sourceType": "PayrollRun",
+  "sourceId": "6b323b92cfff897bd4c6bca9",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7af",
+     "code": "6010",
+     "name": "Salaries & Wages"
+    },
+    "debit": 402070,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b1",
+     "code": "6020",
+     "name": "SSF Employer Contribution"
+    },
+    "debit": 69600,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78f",
+     "code": "2120",
+     "name": "Salaries Payable"
+    },
+    "debit": 0,
+    "credit": 362440
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78d",
+     "code": "2110",
+     "name": "TDS Payable"
+    },
+    "debit": 0,
+    "credit": 1350
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb791",
+     "code": "2130",
+     "name": "SSF Payable"
+    },
+    "debit": 0,
+    "credit": 107880
+   }
+  ],
+  "total": 471670,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.359Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bca7",
+  "no": "JV-8384-00158",
+  "date": "2026-11-30T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Internet and telephone",
+  "refNo": "EXP-8384-0023",
+  "sourceType": "Expense",
+  "sourceId": "6b323b92cfff897bd4c6bca5",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7bd",
+     "code": "6150",
+     "name": "Telephone & Internet"
+    },
+    "debit": 3200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 416,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 3616
+   }
+  ],
+  "total": 3616,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.324Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc98",
+  "no": "JV-8384-00157",
+  "date": "2026-11-30T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0014 (FT926786)",
+  "refNo": "PV-8384-0014",
+  "sourceType": "Payment",
+  "sourceId": "6b323b92cfff897bd4c6bc92",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 432000,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af96"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 432000
+   }
+  ],
+  "total": 432000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.274Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc90",
+  "no": "JV-8384-00156",
+  "date": "2026-11-28T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Stock adjustment ADJ-8384-0001: Water-damaged labels",
+  "refNo": "ADJ-8384-0001",
+  "sourceType": "StockAdjustment",
+  "sourceId": "6b323b92cfff897bd4c6bc8d",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 132
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a9",
+     "code": "5060",
+     "name": "Stock Adjustments"
+    },
+    "debit": 132,
+    "credit": 0
+   }
+  ],
+  "total": 132,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.238Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc89",
+  "no": "JV-8384-00155",
+  "date": "2026-11-28T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Factory electricity bill",
+  "refNo": "EXP-8384-0022",
+  "sourceType": "Expense",
+  "sourceId": "6b323b92cfff897bd4c6bc84",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ad",
+     "code": "6000",
+     "name": "Electricity"
+    },
+    "debit": 23218,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 23218
+   }
+  ],
+  "total": 23218,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.203Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc81",
+  "no": "JV-8384-00154",
+  "date": "2026-11-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00015 to Bardibas Trade House",
+  "refNo": "SI-8384-00015",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b92cfff897bd4c6bc77",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 229679.28,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afaa"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 26423.28
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 169676
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 33580
+   }
+  ],
+  "total": 229679.28,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.170Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc70",
+  "no": "JV-8384-00153",
+  "date": "2026-11-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0015",
+  "refNo": "DC-8384-0015",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b92cfff897bd4c6bc66",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 136590.95,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 136590.95
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 26681.91,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 26681.91
+   }
+  ],
+  "total": 163272.86,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.139Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc62",
+  "no": "JV-8384-00152",
+  "date": "2026-11-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0013 (RC526179)",
+  "refNo": "RV-8384-0013",
+  "sourceType": "Payment",
+  "sourceId": "6b323b92cfff897bd4c6bc5d",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76b",
+     "code": "1030",
+     "name": "Bank - Collection Account"
+    },
+    "debit": 201931,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 201931,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afae"
+   }
+  ],
+  "total": 201931,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.102Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc51",
+  "no": "JV-8384-00151",
+  "date": "2026-11-22T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 007/7932 (PI-8384-0015)",
+  "refNo": "PI-8384-0015",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b92cfff897bd4c6bc47",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 57000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 7410,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 64410,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9c"
+   }
+  ],
+  "total": 64410,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.048Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc41",
+  "no": "JV-8384-00150",
+  "date": "2026-11-20T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0015 against PO-8384-0015",
+  "refNo": "GRN-8384-0015",
+  "sourceType": "Grn",
+  "sourceId": "6b323b91cfff897bd4c6bc2e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 24000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 33000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 57000
+   }
+  ],
+  "total": 57000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.020Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bc2a",
+  "no": "JV-8384-00149",
+  "date": "2026-11-20T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 001/5483 (PI-8384-0014)",
+  "refNo": "PI-8384-0014",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b91cfff897bd4c6bc24",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 864000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 864000,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af96"
+   }
+  ],
+  "total": 864000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.966Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bc20",
+  "no": "JV-8384-00148",
+  "date": "2026-11-18T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00014 to Janaki Kirana Distributors",
+  "refNo": "SI-8384-00014",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b91cfff897bd4c6bc16",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 457458.08,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa0"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 52627.92
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 286853.84
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 117976.32
+   }
+  ],
+  "total": 457458.08,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.945Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bc0f",
+  "no": "JV-8384-00147",
+  "date": "2026-11-18T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0014",
+  "refNo": "DC-8384-0014",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b91cfff897bd4c6bc04",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 234618.27,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 234618.27
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 93427.24,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 93427.24
+   }
+  ],
+  "total": 328045.51,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.912Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbf7",
+  "no": "JV-8384-00146",
+  "date": "2026-11-18T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0014 against PO-8384-0014",
+  "refNo": "GRN-8384-0014",
+  "sourceType": "Grn",
+  "sourceId": "6b323b91cfff897bd4c6bbeb",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 864000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 864000
+   }
+  ],
+  "total": 864000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.848Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbe1",
+  "no": "JV-8384-00145",
+  "date": "2026-11-16T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0012 (RC433550)",
+  "refNo": "RV-8384-0012",
+  "sourceType": "Payment",
+  "sourceId": "6b323b91cfff897bd4c6bbde",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 136800,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 136800,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa9"
+   }
+  ],
+  "total": 136800,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.785Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbd0",
+  "no": "JV-8384-00144",
+  "date": "2026-11-16T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0013 (FT879522)",
+  "refNo": "PV-8384-0013",
+  "sourceType": "Payment",
+  "sourceId": "6b323b91cfff897bd4c6bbca",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 717000,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af99"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 717000
+   }
+  ],
+  "total": 717000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.738Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbc8",
+  "no": "JV-8384-00143",
+  "date": "2026-11-13T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 146 x 5 Litre from MOB-8384-0007",
+  "refNo": "PKG-8384-0024",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b91cfff897bd4c6bbb7",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 195734.4,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 184591.8
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 10554.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 588
+   }
+  ],
+  "total": 195734.4,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.704Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbaf",
+  "no": "JV-8384-00142",
+  "date": "2026-11-13T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1470 x 500 ML from MOB-8384-0007",
+  "refNo": "PKG-8384-0023",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b91cfff897bd4c6bb9e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 205692.25,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 185203.65
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 18867.2
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1621.4
+   }
+  ],
+  "total": 205692.25,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.643Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb96",
+  "no": "JV-8384-00141",
+  "date": "2026-11-13T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1470 x 1 Litre from MOB-8384-0007",
+  "refNo": "PKG-8384-0022",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b91cfff897bd4c6bb85",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 398349.81,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 370049.01
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 26237.2
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 2063.6
+   }
+  ],
+  "total": 398349.81,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.581Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb7d",
+  "no": "JV-8384-00140",
+  "date": "2026-11-12T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0011 (RC986079)",
+  "refNo": "RV-8384-0011",
+  "sourceType": "Payment",
+  "sourceId": "6b323b91cfff897bd4c6bb78",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76b",
+     "code": "1030",
+     "name": "Bank - Collection Account"
+    },
+    "debit": 664929.33,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 664929.33,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa1"
+   }
+  ],
+  "total": 664929.33,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.511Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb6d",
+  "no": "JV-8384-00139",
+  "date": "2026-11-11T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0007 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0007",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b91cfff897bd4c6bb50",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 786687.64,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 174612.36,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 961300
+   }
+  ],
+  "total": 961300,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.470Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb6c",
+  "no": "JV-8384-00138",
+  "date": "2026-11-11T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0007",
+  "refNo": "MOB-8384-0007",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b91cfff897bd4c6bb50",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 40900,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 40900
+   }
+  ],
+  "total": 40900,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.465Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb61",
+  "no": "JV-8384-00137",
+  "date": "2026-11-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Bank loan interest",
+  "refNo": "EXP-8384-0021",
+  "sourceType": "Expense",
+  "sourceId": "6b323b91cfff897bd4c6bb5c",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7c1",
+     "code": "6170",
+     "name": "Bank Charges & Interest"
+    },
+    "debit": 36574,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 36574
+   }
+  ],
+  "total": 36574,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.436Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb5a",
+  "no": "JV-8384-00136",
+  "date": "2026-11-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0007",
+  "refNo": "MOB-8384-0007",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b91cfff897bd4c6bb50",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 920400,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 920400
+   }
+  ],
+  "total": 920400,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.404Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb4d",
+  "no": "JV-8384-00135",
+  "date": "2026-11-09T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00013 to Nepalgunj Agencies",
+  "refNo": "SI-8384-00013",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b91cfff897bd4c6bb3f",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 403862.14,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afae"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 46462.02
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 181188.28
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 102280.64
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 73931.2
+   }
+  ],
+  "total": 403862.14,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.372Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb36",
+  "no": "JV-8384-00134",
+  "date": "2026-11-09T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0013",
+  "refNo": "DC-8384-0013",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b91cfff897bd4c6bb28",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 147979.91,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 147979.91
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 80997.59,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 80997.59
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 59907.42,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 59907.42
+   }
+  ],
+  "total": 288884.92,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.339Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb0c",
+  "no": "JV-8384-00133",
+  "date": "2026-11-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Social media campaign spend",
+  "refNo": "EXP-8384-0020",
+  "sourceType": "Expense",
+  "sourceId": "6b323b91cfff897bd4c6bb07",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b9",
+     "code": "6130",
+     "name": "Marketing & Advertising"
+    },
+    "debit": 10726,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 10726
+   }
+  ],
+  "total": 10726,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.234Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb05",
+  "no": "JV-8384-00132",
+  "date": "2026-11-06T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 004/5920 (PI-8384-0013)",
+  "refNo": "PI-8384-0013",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b91cfff897bd4c6baff",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 717000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 717000,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af99"
+   }
+  ],
+  "total": 717000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.199Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bafa",
+  "no": "JV-8384-00131",
+  "date": "2026-11-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0013 against PO-8384-0013",
+  "refNo": "GRN-8384-0013",
+  "sourceType": "Grn",
+  "sourceId": "6b323b91cfff897bd4c6baee",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 717000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 717000
+   }
+  ],
+  "total": 717000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.173Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6baeb",
+  "no": "JV-8384-00130",
+  "date": "2026-11-03T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Delivery vehicle diesel",
+  "refNo": "EXP-8384-0019",
+  "sourceType": "Expense",
+  "sourceId": "6b323b91cfff897bd4c6bae9",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b5",
+     "code": "6110",
+     "name": "Fuel & Transport"
+    },
+    "debit": 9695,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 9695
+   }
+  ],
+  "total": 9695,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.132Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6badc",
+  "no": "JV-8384-00129",
+  "date": "2026-11-02T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0012 (FT368760)",
+  "refNo": "PV-8384-0012",
+  "sourceType": "Payment",
+  "sourceId": "6b323b91cfff897bd4c6bad6",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 446250,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af98"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 446250
+   }
+  ],
+  "total": 446250,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.080Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bad3",
+  "no": "JV-8384-00128",
+  "date": "2026-10-31T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Salaries paid for 2026-10",
+  "refNo": "PAY-8384-0001",
+  "sourceType": "PayrollRun",
+  "sourceId": "6b323b90cfff897bd4c6bacb",
+  "event": "pay",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78f",
+     "code": "2120",
+     "name": "Salaries Payable"
+    },
+    "debit": 366080,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 366080
+   }
+  ],
+  "total": 366080,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.036Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bad0",
+  "no": "JV-8384-00127",
+  "date": "2026-10-31T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payroll for 2026-10",
+  "refNo": "PAY-8384-0001",
+  "sourceType": "PayrollRun",
+  "sourceId": "6b323b90cfff897bd4c6bacb",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7af",
+     "code": "6010",
+     "name": "Salaries & Wages"
+    },
+    "debit": 405710,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b1",
+     "code": "6020",
+     "name": "SSF Employer Contribution"
+    },
+    "debit": 69600,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78f",
+     "code": "2120",
+     "name": "Salaries Payable"
+    },
+    "debit": 0,
+    "credit": 366080
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78d",
+     "code": "2110",
+     "name": "TDS Payable"
+    },
+    "debit": 0,
+    "credit": 1350
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb791",
+     "code": "2130",
+     "name": "SSF Payable"
+    },
+    "debit": 0,
+    "credit": 107880
+   }
+  ],
+  "total": 475310,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.022Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6bac9",
+  "no": "JV-8384-00126",
+  "date": "2026-10-31T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Internet and telephone",
+  "refNo": "EXP-8384-0018",
+  "sourceType": "Expense",
+  "sourceId": "6b323b90cfff897bd4c6bac7",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7bd",
+     "code": "6150",
+     "name": "Telephone & Internet"
+    },
+    "debit": 3200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 416,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 3616
+   }
+  ],
+  "total": 3616,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.980Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6bac5",
+  "no": "JV-8384-00125",
+  "date": "2026-10-31T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0010 (RC948269)",
+  "refNo": "RV-8384-0010",
+  "sourceType": "Payment",
+  "sourceId": "6b323b90cfff897bd4c6bac1",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 178135.46,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 178135.46,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa7"
+   }
+  ],
+  "total": 178135.46,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.959Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6babc",
+  "no": "JV-8384-00124",
+  "date": "2026-10-30T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00012 to Sunsari Dairy Cooperative",
+  "refNo": "SI-8384-00012",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b90cfff897bd4c6bab6",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 273600,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa9"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb79b",
+     "code": "4010",
+     "name": "Sales - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 273600
+   }
+  ],
+  "total": 273600,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.933Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6bab1",
+  "no": "JV-8384-00123",
+  "date": "2026-10-30T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0012",
+  "refNo": "DC-8384-0012",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b90cfff897bd4c6baa9",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a3",
+     "code": "5010",
+     "name": "Cost of Sales - Mustard Cake"
+    },
+    "debit": 208996.23,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 208996.23
+   }
+  ],
+  "total": 208996.23,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.902Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6baa3",
+  "no": "JV-8384-00122",
+  "date": "2026-10-29T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Factory electricity bill",
+  "refNo": "EXP-8384-0017",
+  "sourceType": "Expense",
+  "sourceId": "6b323b90cfff897bd4c6ba9e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ad",
+     "code": "6000",
+     "name": "Electricity"
+    },
+    "debit": 24455,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 24455
+   }
+  ],
+  "total": 24455,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.861Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba95",
+  "no": "JV-8384-00121",
+  "date": "2026-10-28T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0011 (FT571549)",
+  "refNo": "PV-8384-0011",
+  "sourceType": "Payment",
+  "sourceId": "6b323b90cfff897bd4c6ba8e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 164415,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9b"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 161949
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78d",
+     "code": "2110",
+     "name": "TDS Payable"
+    },
+    "debit": 0,
+    "credit": 2466
+   }
+  ],
+  "total": 164415,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.804Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba8c",
+  "no": "JV-8384-00120",
+  "date": "2026-10-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0009 (RC587008)",
+  "refNo": "RV-8384-0009",
+  "sourceType": "Payment",
+  "sourceId": "6b323b90cfff897bd4c6ba88",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76b",
+     "code": "1030",
+     "name": "Bank - Collection Account"
+    },
+    "debit": 568889.05,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 568889.05,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afb2"
+   }
+  ],
+  "total": 568889.05,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.767Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba83",
+  "no": "JV-8384-00119",
+  "date": "2026-10-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00011 to Kathmandu Valley Foods",
+  "refNo": "SI-8384-00011",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b90cfff897bd4c6ba75",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 664929.33,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa1"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 76496.29
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 299008.32
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 191796.16
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 97628.56
+   }
+  ],
+  "total": 664929.33,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.742Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba6c",
+  "no": "JV-8384-00118",
+  "date": "2026-10-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0011",
+  "refNo": "DC-8384-0011",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b90cfff897bd4c6ba5c",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 244392,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 244392
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 158281.39,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 158281.39
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 80181.24,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 80181.24
+   }
+  ],
+  "total": 482854.63,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.708Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba4b",
+  "no": "JV-8384-00117",
+  "date": "2026-10-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Expeller worm shaft re-metalling",
+  "refNo": "EXP-8384-0016",
+  "sourceType": "Expense",
+  "sourceId": "6b323b90cfff897bd4c6ba46",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b3",
+     "code": "6100",
+     "name": "Repairs & Maintenance"
+    },
+    "debit": 18500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 2405,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 20905
+   }
+  ],
+  "total": 20905,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.618Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba44",
+  "no": "JV-8384-00116",
+  "date": "2026-10-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 003/6974 (PI-8384-0012)",
+  "refNo": "PI-8384-0012",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b90cfff897bd4c6ba3e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 892500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 892500,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af98"
+   }
+  ],
+  "total": 892500,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.580Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba39",
+  "no": "JV-8384-00115",
+  "date": "2026-10-21T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0012 against PO-8384-0012",
+  "refNo": "GRN-8384-0012",
+  "sourceType": "Grn",
+  "sourceId": "6b323b90cfff897bd4c6ba2d",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 892500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 892500
+   }
+  ],
+  "total": 892500,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.554Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba2a",
+  "no": "JV-8384-00114",
+  "date": "2026-10-20T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 911 x 500 ML from MOB-8384-0006",
+  "refNo": "PKG-8384-0021",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b90cfff897bd4c6ba19",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 127828.62,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 115151.82
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 11673.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1003.2
+   }
+  ],
+  "total": 127828.62,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.515Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba11",
+  "no": "JV-8384-00113",
+  "date": "2026-10-20T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1823 x 250 ML from MOB-8384-0006",
+  "refNo": "PKG-8384-0020",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b90cfff897bd4c6ba00",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 135746.81,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 115318.01
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 18787.2
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1641.6
+   }
+  ],
+  "total": 135746.81,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.451Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9f8",
+  "no": "JV-8384-00112",
+  "date": "2026-10-20T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 456 x 2 Litre from MOB-8384-0006",
+  "refNo": "PKG-8384-0019",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b90cfff897bd4c6b9e7",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 247271.59,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 229943.59
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 16324.8
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1003.2
+   }
+  ],
+  "total": 247271.59,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.388Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9df",
+  "no": "JV-8384-00111",
+  "date": "2026-10-20T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1213 x 1 Litre from MOB-8384-0006",
+  "refNo": "PKG-8384-0018",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b90cfff897bd4c6b9ce",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 330049.44,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 306702.24
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 21644.8
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1702.4
+   }
+  ],
+  "total": 330049.44,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.318Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9b6",
+  "no": "JV-8384-00110",
+  "date": "2026-10-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0010 (FT593840)",
+  "refNo": "PV-8384-0010",
+  "sourceType": "Payment",
+  "sourceId": "6b323b90cfff897bd4c6b9b0",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 920400,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af97"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 920400
+   }
+  ],
+  "total": 920400,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.214Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9ad",
+  "no": "JV-8384-00109",
+  "date": "2026-10-18T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0006 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0006",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b90cfff897bd4c6b98b",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 815296.85,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 181963.15,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 997260
+   }
+  ],
+  "total": 997260,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.174Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9ac",
+  "no": "JV-8384-00108",
+  "date": "2026-10-18T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0006",
+  "refNo": "MOB-8384-0006",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b90cfff897bd4c6b98b",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 42606,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 42606
+   }
+  ],
+  "total": 42606,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.168Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9a3",
+  "no": "JV-8384-00107",
+  "date": "2026-10-18T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 006/7246 (PI-8384-0011)",
+  "refNo": "PI-8384-0011",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b90cfff897bd4c6b999",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 145500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 18915,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 164415,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9b"
+   }
+  ],
+  "total": 164415,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.140Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b995",
+  "no": "JV-8384-00106",
+  "date": "2026-10-17T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0006",
+  "refNo": "MOB-8384-0006",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b90cfff897bd4c6b98b",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 954654,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 954654
+   }
+  ],
+  "total": 954654,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.116Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b987",
+  "no": "JV-8384-00105",
+  "date": "2026-10-16T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0011 against PO-8384-0011",
+  "refNo": "GRN-8384-0011",
+  "sourceType": "Grn",
+  "sourceId": "6b323b90cfff897bd4c6b974",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 40500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 105000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 145500
+   }
+  ],
+  "total": 145500,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.078Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b96f",
+  "no": "JV-8384-00104",
+  "date": "2026-10-14T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00010 to Butwal Super Store",
+  "refNo": "SI-8384-00010",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b90cfff897bd4c6b965",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 178135.46,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa7"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 20493.46
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 88352
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 69290
+   }
+  ],
+  "total": 178135.46,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.024Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b95e",
+  "no": "JV-8384-00103",
+  "date": "2026-10-14T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0010",
+  "refNo": "DC-8384-0010",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8fcfff897bd4c6b953",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 69581.54,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 69581.54
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 54722.24,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 54722.24
+   }
+  ],
+  "total": 124303.78,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.985Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b934",
+  "no": "JV-8384-00102",
+  "date": "2026-10-13T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0008 (RC350747)",
+  "refNo": "RV-8384-0008",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8fcfff897bd4c6b931",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 259200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 259200,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa8"
+   }
+  ],
+  "total": 259200,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.860Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b92c",
+  "no": "JV-8384-00101",
+  "date": "2026-10-11T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Bank loan interest",
+  "refNo": "EXP-8384-0015",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8fcfff897bd4c6b927",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7c1",
+     "code": "6170",
+     "name": "Bank Charges & Interest"
+    },
+    "debit": 38900,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 38900
+   }
+  ],
+  "total": 38900,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.832Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b924",
+  "no": "JV-8384-00100",
+  "date": "2026-10-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00009 to Birgunj Wholesale Hub",
+  "refNo": "SI-8384-00009",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8fcfff897bd4c6b91a",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 568889.05,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afb2"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 65447.41
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 358678.84
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 144762.8
+   }
+  ],
+  "total": 568889.05,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.800Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b913",
+  "no": "JV-8384-00099",
+  "date": "2026-10-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0009",
+  "refNo": "DC-8384-0009",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8fcfff897bd4c6b907",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 290684.16,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 290684.16
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 118979.02,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 118979.02
+   }
+  ],
+  "total": 409663.18,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.765Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b903",
+  "no": "JV-8384-00098",
+  "date": "2026-10-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0007 (RC192243)",
+  "refNo": "RV-8384-0007",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8fcfff897bd4c6b8fe",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76b",
+     "code": "1030",
+     "name": "Bank - Collection Account"
+    },
+    "debit": 606744.46,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 606744.46,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa2"
+   }
+  ],
+  "total": 606744.46,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.726Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8f2",
+  "no": "JV-8384-00097",
+  "date": "2026-10-09T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 002/2732 (PI-8384-0010)",
+  "refNo": "PI-8384-0010",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8fcfff897bd4c6b8ec",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 920400,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 920400,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af97"
+   }
+  ],
+  "total": 920400,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.673Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8e7",
+  "no": "JV-8384-00096",
+  "date": "2026-10-08T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Social media campaign spend",
+  "refNo": "EXP-8384-0014",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8fcfff897bd4c6b8e2",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b9",
+     "code": "6130",
+     "name": "Marketing & Advertising"
+    },
+    "debit": 14227,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 14227
+   }
+  ],
+  "total": 14227,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.648Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8de",
+  "no": "JV-8384-00095",
+  "date": "2026-10-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0010 against PO-8384-0010",
+  "refNo": "GRN-8384-0010",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8fcfff897bd4c6b8d2",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 920400,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 920400
+   }
+  ],
+  "total": 920400,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.607Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8c4",
+  "no": "JV-8384-00094",
+  "date": "2026-10-05T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0009 (FT591948)",
+  "refNo": "PV-8384-0009",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8fcfff897bd4c6b8be",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 920400,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9a"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 920400
+   }
+  ],
+  "total": 920400,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.537Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8bc",
+  "no": "JV-8384-00093",
+  "date": "2026-10-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Delivery vehicle diesel",
+  "refNo": "EXP-8384-0013",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8fcfff897bd4c6b8ba",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b5",
+     "code": "6110",
+     "name": "Fuel & Transport"
+    },
+    "debit": 8170,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 8170
+   }
+  ],
+  "total": 8170,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.499Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8b8",
+  "no": "JV-8384-00092",
+  "date": "2026-10-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 146 x 5 Litre from MOB-8384-0005",
+  "refNo": "PKG-8384-0017",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8fcfff897bd4c6b8a7",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 194394.26,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 183327.46
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 10482.8
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 584
+   }
+  ],
+  "total": 194394.26,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.474Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b89f",
+  "no": "JV-8384-00091",
+  "date": "2026-10-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1460 x 500 ML from MOB-8384-0005",
+  "refNo": "PKG-8384-0016",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8fcfff897bd4c6b88e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 203817.24,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 183495.44
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 18713.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1608.2
+   }
+  ],
+  "total": 203817.24,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.409Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b886",
+  "no": "JV-8384-00090",
+  "date": "2026-10-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1459 x 1 Litre from MOB-8384-0005",
+  "refNo": "PKG-8384-0015",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8fcfff897bd4c6b875",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 394703.28,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 366632.88
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 26023.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 2046.8
+   }
+  ],
+  "total": 394703.28,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.340Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b867",
+  "no": "JV-8384-00089",
+  "date": "2026-10-02T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0005 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0005",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8fcfff897bd4c6b847",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 779740.66,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 173723.34,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 953464
+   }
+  ],
+  "total": 953464,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.257Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b866",
+  "no": "JV-8384-00088",
+  "date": "2026-10-02T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0005",
+  "refNo": "MOB-8384-0005",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8fcfff897bd4c6b847",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 41988,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 41988
+   }
+  ],
+  "total": 41988,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.252Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b85d",
+  "no": "JV-8384-00087",
+  "date": "2026-10-01T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Internet and telephone",
+  "refNo": "EXP-8384-0012",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8fcfff897bd4c6b85b",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7bd",
+     "code": "6150",
+     "name": "Telephone & Internet"
+    },
+    "debit": 3200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 416,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 3616
+   }
+  ],
+  "total": 3616,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.226Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b859",
+  "no": "JV-8384-00086",
+  "date": "2026-10-01T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0006 (RC413981)",
+  "refNo": "RV-8384-0006",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8fcfff897bd4c6b855",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 106066.32,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 106066.32,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa4"
+   }
+  ],
+  "total": 106066.32,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.204Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b851",
+  "no": "JV-8384-00085",
+  "date": "2026-10-01T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0005",
+  "refNo": "MOB-8384-0005",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8fcfff897bd4c6b847",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 911476,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 911476
+   }
+  ],
+  "total": 911476,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.180Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b843",
+  "no": "JV-8384-00084",
+  "date": "2026-09-29T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Factory electricity bill",
+  "refNo": "EXP-8384-0011",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8fcfff897bd4c6b83e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ad",
+     "code": "6000",
+     "name": "Electricity"
+    },
+    "debit": 23137,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 23137
+   }
+  ],
+  "total": 23137,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.148Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b83c",
+  "no": "JV-8384-00083",
+  "date": "2026-09-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0005 (RC502183)",
+  "refNo": "RV-8384-0005",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8fcfff897bd4c6b837",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76b",
+     "code": "1030",
+     "name": "Bank - Collection Account"
+    },
+    "debit": 627466.84,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 627466.84,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa3"
+   }
+  ],
+  "total": 627466.84,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.118Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b831",
+  "no": "JV-8384-00082",
+  "date": "2026-09-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00008 to Mithila Pashu Dana Udhyog",
+  "refNo": "SI-8384-00008",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8fcfff897bd4c6b82b",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 259200,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa8"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb79b",
+     "code": "4010",
+     "name": "Sales - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 259200
+   }
+  ],
+  "total": 259200,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.093Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b826",
+  "no": "JV-8384-00081",
+  "date": "2026-09-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0008",
+  "refNo": "DC-8384-0008",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8fcfff897bd4c6b81f",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a3",
+     "code": "5010",
+     "name": "Cost of Sales - Mustard Cake"
+    },
+    "debit": 197228.09,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 197228.09
+   }
+  ],
+  "total": 197228.09,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.061Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b817",
+  "no": "JV-8384-00080",
+  "date": "2026-09-25T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 005/4434 (PI-8384-0009)",
+  "refNo": "PI-8384-0009",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8ecfff897bd4c6b811",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 920400,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 920400,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9a"
+   }
+  ],
+  "total": 920400,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.998Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b80d",
+  "no": "JV-8384-00079",
+  "date": "2026-09-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00007 to Pokhara Grocery Wholesale",
+  "refNo": "SI-8384-00007",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8ecfff897bd4c6b7ff",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 606744.46,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa2"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 69802.46
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 286853.84
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 179371.36
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 70716.8
+   }
+  ],
+  "total": 606744.46,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.972Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7f6",
+  "no": "JV-8384-00078",
+  "date": "2026-09-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0007",
+  "refNo": "DC-8384-0007",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8ecfff897bd4c6b7e6",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 229745.07,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 229745.07
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 146750.19,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 146750.19
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 56885.92,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 56885.92
+   }
+  ],
+  "total": 433381.18,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.934Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7df",
+  "no": "JV-8384-00077",
+  "date": "2026-09-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0009 against PO-8384-0009",
+  "refNo": "GRN-8384-0009",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8ecfff897bd4c6b7d3",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 920400,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 920400
+   }
+  ],
+  "total": 920400,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.873Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7b0",
+  "no": "JV-8384-00076",
+  "date": "2026-09-21T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0008 (FT163115)",
+  "refNo": "PV-8384-0008",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8ecfff897bd4c6b7aa",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 980928,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af96"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 980928
+   }
+  ],
+  "total": 980928,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.743Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7a8",
+  "no": "JV-8384-00075",
+  "date": "2026-09-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 908 x 500 ML from MOB-8384-0004",
+  "refNo": "PKG-8384-0014",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ecfff897bd4c6b797",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 125682.5,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 113005.7
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 11673.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1003.2
+   }
+  ],
+  "total": 125682.5,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.705Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b78f",
+  "no": "JV-8384-00074",
+  "date": "2026-09-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1822 x 250 ML from MOB-8384-0004",
+  "refNo": "PKG-8384-0013",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ecfff897bd4c6b77e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 133190.23,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 112761.43
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 18787.2
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1641.6
+   }
+  ],
+  "total": 133190.23,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.623Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b776",
+  "no": "JV-8384-00073",
+  "date": "2026-09-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 454 x 2 Litre from MOB-8384-0004",
+  "refNo": "PKG-8384-0012",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ecfff897bd4c6b764",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 242769.43,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 225441.43
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 16324.8
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1003.2
+   }
+  ],
+  "total": 242769.43,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.556Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b75c",
+  "no": "JV-8384-00072",
+  "date": "2026-09-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1214 x 1 Litre from MOB-8384-0004",
+  "refNo": "PKG-8384-0011",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ecfff897bd4c6b74b",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 324062.44,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 300715.24
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 21644.8
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1702.4
+   }
+  ],
+  "total": 324062.44,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.481Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b73d",
+  "no": "JV-8384-00071",
+  "date": "2026-09-17T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0004 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0004",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ecfff897bd4c6b729",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 798948.89,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 177514.11,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 976463
+   }
+  ],
+  "total": 976463,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.386Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b73c",
+  "no": "JV-8384-00070",
+  "date": "2026-09-17T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0004",
+  "refNo": "MOB-8384-0004",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ecfff897bd4c6b729",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 41870,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 41870
+   }
+  ],
+  "total": 41870,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.380Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b733",
+  "no": "JV-8384-00069",
+  "date": "2026-09-16T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0004",
+  "refNo": "MOB-8384-0004",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ecfff897bd4c6b729",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 934593,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 934593
+   }
+  ],
+  "total": 934593,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.348Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b726",
+  "no": "JV-8384-00068",
+  "date": "2026-09-14T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00006 to Narayani Mart",
+  "refNo": "SI-8384-00006",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8ecfff897bd4c6b71c",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 106066.32,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa4"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 12202.32
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 56144
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 37720
+   }
+  ],
+  "total": 106066.32,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.314Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b715",
+  "no": "JV-8384-00067",
+  "date": "2026-09-14T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0006",
+  "refNo": "DC-8384-0006",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8ecfff897bd4c6b70a",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 43391.35,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 43391.35
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 30142.53,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 30142.53
+   }
+  ],
+  "total": 73533.88,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.272Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b6ff",
+  "no": "JV-8384-00066",
+  "date": "2026-09-13T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0004 (RC221349)",
+  "refNo": "RV-8384-0004",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8ecfff897bd4c6b6fc",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 216000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 216000,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa9"
+   }
+  ],
+  "total": 216000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.174Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b6f7",
+  "no": "JV-8384-00065",
+  "date": "2026-09-11T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Bank loan interest",
+  "refNo": "EXP-8384-0010",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8ecfff897bd4c6b6f2",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7c1",
+     "code": "6170",
+     "name": "Bank Charges & Interest"
+    },
+    "debit": 37505,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 37505
+   }
+  ],
+  "total": 37505,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.141Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b6f0",
+  "no": "JV-8384-00064",
+  "date": "2026-09-11T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 001/1567 (PI-8384-0008)",
+  "refNo": "PI-8384-0008",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8ecfff897bd4c6b6ea",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 980928,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 980928,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af96"
+   }
+  ],
+  "total": 980928,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.104Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b6e6",
+  "no": "JV-8384-00063",
+  "date": "2026-09-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00005 to Biratnagar Traders",
+  "refNo": "SI-8384-00005",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8ecfff897bd4c6b6d8",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 627466.84,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa3"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 72186.46
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 328843.58
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 124625.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 101811.2
+   }
+  ],
+  "total": 627466.84,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.075Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b6cf",
+  "no": "JV-8384-00062",
+  "date": "2026-09-10T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0005",
+  "refNo": "DC-8384-0005",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8dcfff897bd4c6b6c1",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 268959.25,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 268959.25
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 98909.68,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 98909.68
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 84647.61,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 84647.61
+   }
+  ],
+  "total": 452516.54,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.034Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b6b3",
+  "no": "JV-8384-00061",
+  "date": "2026-09-09T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0003 (RC422859)",
+  "refNo": "RV-8384-0003",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8dcfff897bd4c6b6ae",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76b",
+     "code": "1030",
+     "name": "Bank - Collection Account"
+    },
+    "debit": 685693.85,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 685693.85,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa1"
+   }
+  ],
+  "total": 685693.85,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.923Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b6a7",
+  "no": "JV-8384-00060",
+  "date": "2026-09-09T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0008 against PO-8384-0008",
+  "refNo": "GRN-8384-0008",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8dcfff897bd4c6b69b",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 980928,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 980928
+   }
+  ],
+  "total": 980928,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.884Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b698",
+  "no": "JV-8384-00059",
+  "date": "2026-09-08T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Social media campaign spend",
+  "refNo": "EXP-8384-0009",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8dcfff897bd4c6b696",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b9",
+     "code": "6130",
+     "name": "Marketing & Advertising"
+    },
+    "debit": 9576,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 9576
+   }
+  ],
+  "total": 9576,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.809Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b689",
+  "no": "JV-8384-00058",
+  "date": "2026-09-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0007 (FT424200)",
+  "refNo": "PV-8384-0007",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8dcfff897bd4c6b683",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 759000,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af99"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 759000
+   }
+  ],
+  "total": 759000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.731Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b681",
+  "no": "JV-8384-00057",
+  "date": "2026-09-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Delivery vehicle diesel",
+  "refNo": "EXP-8384-0008",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8dcfff897bd4c6b67f",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b5",
+     "code": "6110",
+     "name": "Fuel & Transport"
+    },
+    "debit": 7683,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 7683
+   }
+  ],
+  "total": 7683,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.693Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b67d",
+  "no": "JV-8384-00056",
+  "date": "2026-09-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 155 x 5 Litre from MOB-8384-0003",
+  "refNo": "PKG-8384-0010",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8dcfff897bd4c6b66c",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 201861.95,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 190112.95
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 11129
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 620
+   }
+  ],
+  "total": 201861.95,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.669Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b664",
+  "no": "JV-8384-00055",
+  "date": "2026-09-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1549 x 500 ML from MOB-8384-0003",
+  "refNo": "PKG-8384-0009",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8dcfff897bd4c6b653",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 211577.18,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 190032.18
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 19840
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1705
+   }
+  ],
+  "total": 211577.18,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.590Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b64b",
+  "no": "JV-8384-00054",
+  "date": "2026-09-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1546 x 1 Litre from MOB-8384-0003",
+  "refNo": "PKG-8384-0008",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8dcfff897bd4c6b63a",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 409851.28,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 380091.28
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 27590
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 2170
+   }
+  ],
+  "total": 409851.28,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.518Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b62c",
+  "no": "JV-8384-00053",
+  "date": "2026-09-02T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0003 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0003",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8dcfff897bd4c6b614",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 808482.91,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 176766.09,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 985249
+   }
+  ],
+  "total": 985249,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.423Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b62b",
+  "no": "JV-8384-00052",
+  "date": "2026-09-02T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0003",
+  "refNo": "MOB-8384-0003",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8dcfff897bd4c6b614",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 43342,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 43342
+   }
+  ],
+  "total": 43342,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.417Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b622",
+  "no": "JV-8384-00051",
+  "date": "2026-09-01T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Internet and telephone",
+  "refNo": "EXP-8384-0007",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8dcfff897bd4c6b620",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7bd",
+     "code": "6150",
+     "name": "Telephone & Internet"
+    },
+    "debit": 3200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 416,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 3616
+   }
+  ],
+  "total": 3616,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.389Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b61e",
+  "no": "JV-8384-00050",
+  "date": "2026-09-01T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0003",
+  "refNo": "MOB-8384-0003",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8dcfff897bd4c6b614",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 941907,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 941907
+   }
+  ],
+  "total": 941907,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.360Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b610",
+  "no": "JV-8384-00049",
+  "date": "2026-08-30T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Factory electricity bill",
+  "refNo": "EXP-8384-0006",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8dcfff897bd4c6b60b",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ad",
+     "code": "6000",
+     "name": "Electricity"
+    },
+    "debit": 22018,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 22018
+   }
+  ],
+  "total": 22018,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.326Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b609",
+  "no": "JV-8384-00048",
+  "date": "2026-08-28T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 004/2993 (PI-8384-0007)",
+  "refNo": "PI-8384-0007",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8dcfff897bd4c6b603",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 759000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 759000,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af99"
+   }
+  ],
+  "total": 759000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.284Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5ff",
+  "no": "JV-8384-00047",
+  "date": "2026-08-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00004 to Sunsari Dairy Cooperative",
+  "refNo": "SI-8384-00004",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8dcfff897bd4c6b5f9",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 216000,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa9"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb79b",
+     "code": "4010",
+     "name": "Sales - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 216000
+   }
+  ],
+  "total": 216000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.257Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5f4",
+  "no": "JV-8384-00046",
+  "date": "2026-08-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0004",
+  "refNo": "DC-8384-0004",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8dcfff897bd4c6b5ed",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a3",
+     "code": "5010",
+     "name": "Cost of Sales - Mustard Cake"
+    },
+    "debit": 165282.23,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 165282.23
+   }
+  ],
+  "total": 165282.23,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.214Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5df",
+  "no": "JV-8384-00045",
+  "date": "2026-08-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0002 (RC994125)",
+  "refNo": "RV-8384-0002",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8dcfff897bd4c6b5dc",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 201600,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 201600,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa8"
+   }
+  ],
+  "total": 201600,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.129Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5d7",
+  "no": "JV-8384-00044",
+  "date": "2026-08-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0007 against PO-8384-0007",
+  "refNo": "GRN-8384-0007",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8dcfff897bd4c6b5cb",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 759000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 759000
+   }
+  ],
+  "total": 759000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.099Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5c8",
+  "no": "JV-8384-00043",
+  "date": "2026-08-24T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Receipt from customer RV-8384-0001 (RC333247)",
+  "refNo": "RV-8384-0001",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8dcfff897bd4c6b5c3",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76b",
+     "code": "1030",
+     "name": "Bank - Collection Account"
+    },
+    "debit": 495096.39,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 0,
+    "credit": 495096.39,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa0"
+   }
+  ],
+  "total": 495096.39,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.057Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b5b3",
+  "no": "JV-8384-00042",
+  "date": "2026-08-24T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0006 (FT105270)",
+  "refNo": "PV-8384-0006",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8ccfff897bd4c6b5ad",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 1048500,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af98"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 1048500
+   }
+  ],
+  "total": 1048500,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.993Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b5aa",
+  "no": "JV-8384-00041",
+  "date": "2026-08-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00003 to Kathmandu Valley Foods",
+  "refNo": "SI-8384-00003",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8ccfff897bd4c6b59c",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 685693.85,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa1"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 78885.13
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 358678.84
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 162637.96
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 85491.92
+   }
+  ],
+  "total": 685693.85,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.955Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b593",
+  "no": "JV-8384-00040",
+  "date": "2026-08-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0003",
+  "refNo": "DC-8384-0003",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8ccfff897bd4c6b584",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 287952.62,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 287952.62
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 134490.31,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 134490.31
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 70430.59,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 70430.59
+   }
+  ],
+  "total": 492873.52,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.917Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b576",
+  "no": "JV-8384-00039",
+  "date": "2026-08-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 932 x 500 ML from MOB-8384-0002",
+  "refNo": "PKG-8384-0007",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ccfff897bd4c6b565",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 129311.4,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 116314.9
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 11968
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1028.5
+   }
+  ],
+  "total": 129311.4,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.822Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b55d",
+  "no": "JV-8384-00038",
+  "date": "2026-08-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1868 x 250 ML from MOB-8384-0002",
+  "refNo": "PKG-8384-0006",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ccfff897bd4c6b54c",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 137332.3,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 116377.1
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 19271.3
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1683.9
+   }
+  ],
+  "total": 137332.3,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.752Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b544",
+  "no": "JV-8384-00037",
+  "date": "2026-08-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 466 x 2 Litre from MOB-8384-0002",
+  "refNo": "PKG-8384-0005",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ccfff897bd4c6b533",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 249691.17,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 231945.17
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 16718.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1027.4
+   }
+  ],
+  "total": 249691.17,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.682Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b52b",
+  "no": "JV-8384-00036",
+  "date": "2026-08-19T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1245 x 1 Litre from MOB-8384-0002",
+  "refNo": "PKG-8384-0004",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ccfff897bd4c6b51a",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 333852.71,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 309910.31
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 22196.6
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1745.8
+   }
+  ],
+  "total": 333852.71,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.612Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b50c",
+  "no": "JV-8384-00035",
+  "date": "2026-08-17T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0002 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0002",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ccfff897bd4c6b4f8",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 823733.47,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 185677.53,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 1009411
+   }
+  ],
+  "total": 1009411,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.512Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b50b",
+  "no": "JV-8384-00034",
+  "date": "2026-08-17T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0002",
+  "refNo": "MOB-8384-0002",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ccfff897bd4c6b4f8",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 44600,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 44600
+   }
+  ],
+  "total": 44600,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.506Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b502",
+  "no": "JV-8384-00033",
+  "date": "2026-08-16T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0002",
+  "refNo": "MOB-8384-0002",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ccfff897bd4c6b4f8",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 964811,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 964811
+   }
+  ],
+  "total": 964811,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.477Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4f6",
+  "no": "JV-8384-00032",
+  "date": "2026-08-14T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 003/8280 (PI-8384-0006)",
+  "refNo": "PI-8384-0006",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8ccfff897bd4c6b4f0",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 1048500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 1048500,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af98"
+   }
+  ],
+  "total": 1048500,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.436Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4eb",
+  "no": "JV-8384-00031",
+  "date": "2026-08-12T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Bank loan interest",
+  "refNo": "EXP-8384-0005",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8ccfff897bd4c6b4e6",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7c1",
+     "code": "6170",
+     "name": "Bank Charges & Interest"
+    },
+    "debit": 36386,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 36386
+   }
+  ],
+  "total": 36386,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.385Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4e2",
+  "no": "JV-8384-00030",
+  "date": "2026-08-12T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0006 against PO-8384-0006",
+  "refNo": "GRN-8384-0006",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8ccfff897bd4c6b4d6",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 1048500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 1048500
+   }
+  ],
+  "total": 1048500,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.345Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4d1",
+  "no": "JV-8384-00029",
+  "date": "2026-08-12T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0005 (FT985554)",
+  "refNo": "PV-8384-0005",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8ccfff897bd4c6b4cb",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 962895,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af97"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 962895
+   }
+  ],
+  "total": 962895,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.289Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4be",
+  "no": "JV-8384-00028",
+  "date": "2026-08-09T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Social media campaign spend",
+  "refNo": "EXP-8384-0004",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8ccfff897bd4c6b4b9",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b9",
+     "code": "6130",
+     "name": "Marketing & Advertising"
+    },
+    "debit": 13835,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 13835
+   }
+  ],
+  "total": 13835,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.218Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4b6",
+  "no": "JV-8384-00027",
+  "date": "2026-08-09T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00002 to Mithila Pashu Dana Udhyog",
+  "refNo": "SI-8384-00002",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8ccfff897bd4c6b4b0",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 201600,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa8"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb79b",
+     "code": "4010",
+     "name": "Sales - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 201600
+   }
+  ],
+  "total": 201600,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.178Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4ab",
+  "no": "JV-8384-00026",
+  "date": "2026-08-09T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0002",
+  "refNo": "DC-8384-0002",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8ccfff897bd4c6b4a5",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a3",
+     "code": "5010",
+     "name": "Cost of Sales - Mustard Cake"
+    },
+    "debit": 151274.91,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 0,
+    "credit": 151274.91
+   }
+  ],
+  "total": 151274.91,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.139Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b49b",
+  "no": "JV-8384-00025",
+  "date": "2026-08-08T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0004 (FT178400)",
+  "refNo": "PV-8384-0004",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8ccfff897bd4c6b494",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 180348,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9c"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 180348
+   }
+  ],
+  "total": 180348,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.075Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b491",
+  "no": "JV-8384-00024",
+  "date": "2026-08-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Sales invoice SI-8384-00001 to Janaki Kirana Distributors",
+  "refNo": "SI-8384-00001",
+  "sourceType": "SalesInvoice",
+  "sourceId": "6b323b8ccfff897bd4c6b483",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76d",
+     "code": "1100",
+     "name": "Accounts Receivable"
+    },
+    "debit": 495096.39,
+    "credit": 0,
+    "partyType": "customer",
+    "party": "6b323b8acfff897bd4c6afa0"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78b",
+     "code": "2100",
+     "name": "VAT Payable (Output)"
+    },
+    "debit": 0,
+    "credit": 56957.99
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 226568.16
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 102280.64
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb799",
+     "code": "4000",
+     "name": "Sales - Mustard Oil"
+    },
+    "debit": 0,
+    "credit": 109289.6
+   }
+  ],
+  "total": 495096.39,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.032Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b47a",
+  "no": "JV-8384-00023",
+  "date": "2026-08-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Cost of goods dispatched on DC-8384-0001",
+  "refNo": "DC-8384-0001",
+  "sourceType": "Dispatch",
+  "sourceId": "6b323b8bcfff897bd4c6b46c",
+  "event": "cogs-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 179334.48,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 179334.48
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 80347.18,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 80347.18
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7a1",
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil"
+    },
+    "debit": 89938.09,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 0,
+    "credit": 89938.09
+   }
+  ],
+  "total": 349619.75,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.987Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b465",
+  "no": "JV-8384-00022",
+  "date": "2026-08-07T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0003 (FT408000)",
+  "refNo": "PV-8384-0003",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8bcfff897bd4c6b45e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 314592,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9d"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 314592
+   }
+  ],
+  "total": 314592,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.927Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b445",
+  "no": "JV-8384-00021",
+  "date": "2026-08-06T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0002 (FT334452)",
+  "refNo": "PV-8384-0002",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8bcfff897bd4c6b43d",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 510195,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9b"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 502542
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb78d",
+     "code": "2110",
+     "name": "TDS Payable"
+    },
+    "debit": 0,
+    "credit": 7653
+   }
+  ],
+  "total": 510195,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.799Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b43b",
+  "no": "JV-8384-00020",
+  "date": "2026-08-05T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Delivery vehicle diesel",
+  "refNo": "EXP-8384-0003",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8bcfff897bd4c6b439",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7b5",
+     "code": "6110",
+     "name": "Fuel & Transport"
+    },
+    "debit": 7282,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 7282
+   }
+  ],
+  "total": 7282,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.756Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b435",
+  "no": "JV-8384-00019",
+  "date": "2026-08-04T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Payment to supplier PV-8384-0001 (FT922785)",
+  "refNo": "PV-8384-0001",
+  "sourceType": "Payment",
+  "sourceId": "6b323b8bcfff897bd4c6b42f",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 1093146,
+    "credit": 0,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af96"
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 1093146
+   }
+  ],
+  "total": 1093146,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.730Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b42d",
+  "no": "JV-8384-00018",
+  "date": "2026-08-03T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 155 x 5 Litre from MOB-8384-0001",
+  "refNo": "PKG-8384-0003",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8bcfff897bd4c6b41b",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 205005.93,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 192953.73
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 11416.2
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 636
+   }
+  ],
+  "total": 205005.93,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.688Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b413",
+  "no": "JV-8384-00017",
+  "date": "2026-08-03T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1590 x 500 ML from MOB-8384-0001",
+  "refNo": "PKG-8384-0002",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8bcfff897bd4c6b402",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 215433.41,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 193290.71
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 20390.4
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 1752.3
+   }
+  ],
+  "total": 215433.41,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.614Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3fa",
+  "no": "JV-8384-00016",
+  "date": "2026-08-03T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Packed 1590 x 1 Litre from MOB-8384-0001",
+  "refNo": "PKG-8384-0001",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8bcfff897bd4c6b3e9",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77b",
+     "code": "1340",
+     "name": "Inventory - Finished Goods"
+    },
+    "debit": 416874,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 0,
+    "credit": 386288.4
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 0,
+    "credit": 28355.4
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 2230.2
+   }
+  ],
+  "total": 416874,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.536Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3e1",
+  "no": "JV-8384-00015",
+  "date": "2026-08-02T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Internet and telephone",
+  "refNo": "EXP-8384-0002",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8bcfff897bd4c6b3df",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7bd",
+     "code": "6150",
+     "name": "Telephone & Internet"
+    },
+    "debit": 3200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 416,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 0,
+    "credit": 3616
+   }
+  ],
+  "total": 3616,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.445Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3d8",
+  "no": "JV-8384-00014",
+  "date": "2026-08-02T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 002/9598 (PI-8384-0005)",
+  "refNo": "PI-8384-0005",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8bcfff897bd4c6b3d2",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 962895,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 962895,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af97"
+   }
+  ],
+  "total": 962895,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.398Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3ce",
+  "no": "JV-8384-00013",
+  "date": "2026-08-01T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Batch MOB-8384-0001 completed: joint cost split between oil and cake",
+  "refNo": "MOB-8384-0001",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8bcfff897bd4c6b3b2",
+  "event": "complete",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb777",
+     "code": "1320",
+     "name": "Inventory - Bulk Oil"
+    },
+    "debit": 821969.33,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb779",
+     "code": "1330",
+     "name": "Inventory - Mustard Cake"
+    },
+    "debit": 179782.67,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 0,
+    "credit": 1001752
+   }
+  ],
+  "total": 1001752,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.366Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3cd",
+  "no": "JV-8384-00012",
+  "date": "2026-08-01T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Conversion cost absorbed by batch MOB-8384-0001",
+  "refNo": "MOB-8384-0001",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8bcfff897bd4c6b3b2",
+  "event": "convert",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 44152,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ab",
+     "code": "5090",
+     "name": "Production Costs Absorbed"
+    },
+    "debit": 0,
+    "credit": 44152
+   }
+  ],
+  "total": 44152,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.359Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3c2",
+  "no": "JV-8384-00011",
+  "date": "2026-07-31T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Factory electricity bill",
+  "refNo": "EXP-8384-0001",
+  "sourceType": "Expense",
+  "sourceId": "6b323b8bcfff897bd4c6b3bd",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb7ad",
+     "code": "6000",
+     "name": "Electricity"
+    },
+    "debit": 21379,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 0,
+    "credit": 21379
+   }
+  ],
+  "total": 21379,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.323Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3bb",
+  "no": "JV-8384-00010",
+  "date": "2026-07-31T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Seed issued to batch MOB-8384-0001",
+  "refNo": "MOB-8384-0001",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8bcfff897bd4c6b3b2",
+  "event": "issue-0",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77d",
+     "code": "1350",
+     "name": "Work in Progress"
+    },
+    "debit": 957600,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 0,
+    "credit": 957600
+   }
+  ],
+  "total": 957600,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.284Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3ae",
+  "no": "JV-8384-00009",
+  "date": "2026-07-31T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0005 against PO-8384-0005",
+  "refNo": "GRN-8384-0005",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8bcfff897bd4c6b3a2",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 962895,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 962895
+   }
+  ],
+  "total": 962895,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.243Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b39f",
+  "no": "JV-8384-00008",
+  "date": "2026-07-29T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 007/5934 (PI-8384-0004)",
+  "refNo": "PI-8384-0004",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8bcfff897bd4c6b395",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 159600,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 20748,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 180348,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9c"
+   }
+  ],
+  "total": 180348,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.199Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b388",
+  "no": "JV-8384-00007",
+  "date": "2026-07-28T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 008/1841 (PI-8384-0003)",
+  "refNo": "PI-8384-0003",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8bcfff897bd4c6b37e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 278400,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 36192,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 314592,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9d"
+   }
+  ],
+  "total": 314592,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.137Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b378",
+  "no": "JV-8384-00006",
+  "date": "2026-07-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0004 against PO-8384-0004",
+  "refNo": "GRN-8384-0004",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8bcfff897bd4c6b365",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 67200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 92400,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 159600
+   }
+  ],
+  "total": 159600,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.107Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b361",
+  "no": "JV-8384-00005",
+  "date": "2026-07-27T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 006/7476 (PI-8384-0002)",
+  "refNo": "PI-8384-0002",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8bcfff897bd4c6b353",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 451500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76f",
+     "code": "1200",
+     "name": "VAT Receivable (Input)"
+    },
+    "debit": 58695,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 510195,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af9b"
+   }
+  ],
+  "total": 510195,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.051Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b34c",
+  "no": "JV-8384-00004",
+  "date": "2026-07-26T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0003 against PO-8384-0003",
+  "refNo": "GRN-8384-0003",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b339",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 115200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 163200,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 278400
+   }
+  ],
+  "total": 278400,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.021Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b328",
+  "no": "JV-8384-00003",
+  "date": "2026-07-25T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0002 against PO-8384-0002",
+  "refNo": "GRN-8384-0002",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b30e",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 78000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 121500,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb775",
+     "code": "1310",
+     "name": "Inventory - Packaging Material"
+    },
+    "debit": 252000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 451500
+   }
+  ],
+  "total": 451500,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:54.935Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b309",
+  "no": "JV-8384-00002",
+  "date": "2026-07-25T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Purchase invoice 001/1033 (PI-8384-0001)",
+  "refNo": "PI-8384-0001",
+  "sourceType": "PurchaseInvoice",
+  "sourceId": "6b323b8acfff897bd4c6b303",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 1093146,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb787",
+     "code": "2000",
+     "name": "Accounts Payable"
+    },
+    "debit": 0,
+    "credit": 1093146,
+    "partyType": "supplier",
+    "party": "6b323b8acfff897bd4c6af96"
+   }
+  ],
+  "total": 1093146,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:54.870Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2e6",
+  "no": "JV-8384-00001",
+  "date": "2026-07-23T00:00:00.000Z",
+  "fiscalYear": "2083/84",
+  "narration": "Goods received GRN-8384-0001 against PO-8384-0001",
+  "refNo": "GRN-8384-0001",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b2da",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb773",
+     "code": "1300",
+     "name": "Inventory - Raw Material"
+    },
+    "debit": 1093146,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb789",
+     "code": "2010",
+     "name": "Goods Received Not Invoiced"
+    },
+    "debit": 0,
+    "credit": 1093146
+   }
+  ],
+  "total": 1093146,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:54.772Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af71",
+  "no": "JV-8283-00001",
+  "date": "2026-07-16T00:00:00.000Z",
+  "fiscalYear": "2082/83",
+  "narration": "Opening balances",
+  "refNo": "OPENING",
+  "sourceType": "opening",
+  "event": "post",
+  "lines": [
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb767",
+     "code": "1000",
+     "name": "Cash in Hand"
+    },
+    "debit": 450000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb769",
+     "code": "1020",
+     "name": "Bank - Current Account"
+    },
+    "debit": 12200000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb76b",
+     "code": "1030",
+     "name": "Bank - Collection Account"
+    },
+    "debit": 850000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb77f",
+     "code": "1500",
+     "name": "Plant & Machinery"
+    },
+    "debit": 6800000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb781",
+     "code": "1510",
+     "name": "Building"
+    },
+    "debit": 4500000,
+    "credit": 0
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb793",
+     "code": "2200",
+     "name": "Bank Loan"
+    },
+    "debit": 0,
+    "credit": 4800000
+   },
+   {
+    "account": {
+     "_id": "6b323b88aeac81d34d3eb795",
+     "code": "3000",
+     "name": "Share Capital"
+    },
+    "debit": 0,
+    "credit": 20000000
+   }
+  ],
+  "total": 24800000,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:54.339Z",
+  "createdByName": "Ramesh Kumar Sah"
+ }
+]

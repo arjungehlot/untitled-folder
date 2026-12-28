@@ -1,0 +1,18 @@
+[
+ {
+  "_id": "6b323b88aeac81d34d3eb7c9",
+  "code": "WH-MAIN",
+  "createdAt": "2026-12-28T10:35:52.715Z",
+  "isActive": true,
+  "location": "Janakpur factory",
+  "name": "Main Factory Store"
+ },
+ {
+  "_id": "6b323b88aeac81d34d3eb7c7",
+  "code": "WH-RAW",
+  "createdAt": "2026-12-28T10:35:52.713Z",
+  "isActive": true,
+  "location": "Janakpur factory, gate side",
+  "name": "Raw Material Store"
+ }
+]

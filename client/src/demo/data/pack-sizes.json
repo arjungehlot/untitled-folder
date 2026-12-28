@@ -1,0 +1,227 @@
+[
+ {
+  "_id": "6b323b8acfff897bd4c6af7e",
+  "name": "250 ML",
+  "volumeMl": 250,
+  "finishedItem": {
+   "_id": "6b323b8acfff897bd4c6af7d",
+   "code": "FG-250",
+   "name": "Himalaya Pure Mustard Oil 250 ML"
+  },
+  "materials": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af74",
+     "code": "PK-250",
+     "name": "PET Bottle 250 ML",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af7f"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af80"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af81"
+   }
+  ],
+  "labourPerUnit": 0.9,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.374Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af83",
+  "name": "500 ML",
+  "volumeMl": 500,
+  "finishedItem": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML"
+  },
+  "materials": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af75",
+     "code": "PK-500",
+     "name": "PET Bottle 500 ML",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af84"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af85"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af86"
+   }
+  ],
+  "labourPerUnit": 1.1,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.383Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af88",
+  "name": "1 Litre",
+  "volumeMl": 1000,
+  "finishedItem": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre"
+  },
+  "materials": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af76",
+     "code": "PK-1000",
+     "name": "PET Bottle 1 Litre",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af89"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af8a"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af8b"
+   }
+  ],
+  "labourPerUnit": 1.4,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.387Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af8d",
+  "name": "2 Litre",
+  "volumeMl": 2000,
+  "finishedItem": {
+   "_id": "6b323b8acfff897bd4c6af8c",
+   "code": "FG-2000",
+   "name": "Himalaya Pure Mustard Oil 2 Litre"
+  },
+  "materials": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af77",
+     "code": "PK-2000",
+     "name": "HDPE Jar 2 Litre",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af8e"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af8f"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af90"
+   }
+  ],
+  "labourPerUnit": 2.2,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.391Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af92",
+  "name": "5 Litre",
+  "volumeMl": 5000,
+  "finishedItem": {
+   "_id": "6b323b8acfff897bd4c6af91",
+   "code": "FG-5000",
+   "name": "Himalaya Pure Mustard Oil 5 Litre"
+  },
+  "materials": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af78",
+     "code": "PK-5000",
+     "name": "HDPE Jar 5 Litre",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af93"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af94"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qtyPerUnit": 1,
+    "_id": "6b323b8acfff897bd4c6af95"
+   }
+  ],
+  "labourPerUnit": 4,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.395Z"
+ }
+]

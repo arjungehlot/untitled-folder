@@ -1,0 +1,38 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6bed6",
+  "no": "PR-8384-0001",
+  "date": "2026-12-28T00:00:00.000Z",
+  "requiredBy": "2027-01-11T00:00:00.000Z",
+  "department": "Packaging",
+  "purpose": "Caps and labels for the next production cycle",
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qty": 6000,
+    "rate": 1.6,
+    "_id": "6b323b93cfff897bd4c6bed7"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qty": 6000,
+    "rate": 2.2,
+    "_id": "6b323b93cfff897bd4c6bed8"
+   }
+  ],
+  "total": 22800,
+  "status": "pending",
+  "createdAt": "2026-12-28T10:36:03.880Z",
+  "createdByName": "Sunil Yadav"
+ }
+]

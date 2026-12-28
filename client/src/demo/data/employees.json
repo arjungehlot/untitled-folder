@@ -1,0 +1,230 @@
+[
+ {
+  "_id": "6b323b8acfff897bd4c6afb5",
+  "code": "EMP-001",
+  "name": "Sunil Yadav",
+  "department": "production",
+  "designation": "Factory Manager",
+  "phone": "+977 9802000100",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-11-23T00:00:00.000Z",
+  "basicSalary": 52000,
+  "allowance": 10400,
+  "monthlyTds": 450,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.465Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afb6",
+  "code": "EMP-002",
+  "name": "Anita Jha",
+  "department": "accounts",
+  "designation": "Accountant",
+  "phone": "+977 9802000101",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-10-31T00:00:00.000Z",
+  "basicSalary": 42000,
+  "allowance": 8400,
+  "monthlyTds": 450,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.468Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afb7",
+  "code": "EMP-003",
+  "name": "Bikash Mandal",
+  "department": "sales",
+  "designation": "Sales Executive",
+  "phone": "+977 9802000102",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-10-08T00:00:00.000Z",
+  "basicSalary": 34000,
+  "allowance": 6800,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.470Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afb8",
+  "code": "EMP-004",
+  "name": "Priya Karna",
+  "department": "marketing",
+  "designation": "Digital Marketing Manager",
+  "phone": "+977 9802000103",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-09-15T00:00:00.000Z",
+  "basicSalary": 40000,
+  "allowance": 8000,
+  "monthlyTds": 450,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.472Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afb9",
+  "code": "EMP-005",
+  "name": "Rajesh Mahara",
+  "department": "production",
+  "designation": "Expeller Operator",
+  "phone": "+977 9802000104",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-08-23T00:00:00.000Z",
+  "basicSalary": 22000,
+  "allowance": 4400,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.474Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afba",
+  "code": "EMP-006",
+  "name": "Suresh Paswan",
+  "department": "production",
+  "designation": "Expeller Operator",
+  "phone": "+977 9802000105",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-07-31T00:00:00.000Z",
+  "basicSalary": 22000,
+  "allowance": 4400,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.476Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afbb",
+  "code": "EMP-007",
+  "name": "Kamal Das",
+  "department": "production",
+  "designation": "Expeller Operator",
+  "phone": "+977 9802000106",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-07-08T00:00:00.000Z",
+  "basicSalary": 21500,
+  "allowance": 4300,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.478Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afbc",
+  "code": "EMP-008",
+  "name": "Sabita Chaudhary",
+  "department": "quality",
+  "designation": "Lab Technician",
+  "phone": "+977 9802000107",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-06-15T00:00:00.000Z",
+  "basicSalary": 28000,
+  "allowance": 5600,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.481Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afbd",
+  "code": "EMP-009",
+  "name": "Gita Devi Sah",
+  "department": "packaging",
+  "designation": "Packaging Supervisor",
+  "phone": "+977 9802000108",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-05-23T00:00:00.000Z",
+  "basicSalary": 24000,
+  "allowance": 4800,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.482Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afbe",
+  "code": "EMP-010",
+  "name": "Mina Kumari Ram",
+  "department": "packaging",
+  "designation": "Packaging Worker",
+  "phone": "+977 9802000109",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-04-30T00:00:00.000Z",
+  "basicSalary": 18500,
+  "allowance": 3700,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.484Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afbf",
+  "code": "EMP-011",
+  "name": "Hari Narayan Thakur",
+  "department": "store",
+  "designation": "Store Keeper",
+  "phone": "+977 9802000110",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-04-07T00:00:00.000Z",
+  "basicSalary": 23000,
+  "allowance": 4600,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.485Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afc0",
+  "code": "EMP-012",
+  "name": "Raju Khatwe",
+  "department": "store",
+  "designation": "Driver",
+  "phone": "+977 9802000111",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "joinedOn": "2025-03-15T00:00:00.000Z",
+  "basicSalary": 21000,
+  "allowance": 4200,
+  "monthlyTds": 0,
+  "ssfEnrolled": true,
+  "status": "active",
+  "createdAt": "2026-12-28T10:35:54.487Z"
+ }
+]

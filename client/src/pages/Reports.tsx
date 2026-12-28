@@ -1,0 +1,26 @@
+import { ChevronLeft, Download, FileSpreadsheet, Printer } from 'lucide-react';
+import { Link, useParams, useSearchParams } from 'react-router';
+import { toast } from 'sonner';
+import { Cell, isNumeric } from '@/components/Cell';
+import { LookupSelect } from '@/components/LookupSelect';
+import { Button, Card, Empty, ErrorBox, Field, Input, Loading, Menu, MenuItem, PageHeader } from '@/components/ui';
+import { download } from '@/lib/api';
+import { cn, useFetch } from '@/lib/utils';
+import { can } from '@/store/auth';
+
+export function Reports() {
+  const { data, error, reload } = useFetch<any[]>('/reports'); if (error) return <ErrorBox message={error} retry={reload} />; if (!data) return <Loading />;
+  return <><PageHeader title="Reports" sub="Every figure is calculated from posted transactions." /><div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">{[...new Set(data.map((r) => r.group))].map((g) => <Card key={g} title={g}><ul className="p-1.5">{data.filter((r) => r.group === g).map((r) => <li key={r.key}><Link to={`/reports/${r.key}`} className="block rounded px-2.5 py-1.5 font-medium text-primary hover:bg-primary-soft">{r.title}</Link></li>)}</ul></Card>)}</div></>;
+}
+export function ReportTable({ data }: { data: any }) {
+  return <div className="overflow-auto print:overflow-visible"><table className="w-full"><thead><tr>{data.columns.map((c: any) => <th key={c.key} scope="col" className={cn('sticky top-0 whitespace-nowrap border-b bg-surface px-3 py-2 text-left text-xs font-semibold text-slate-600', isNumeric(c.type) && 'text-right')}>{c.label}</th>)}</tr></thead><tbody>{data.rows.map((r: any, i: number) => <tr key={i} className={cn(r._style === 'total' && 'border-y bg-surface font-semibold', r._style === 'group' && 'font-semibold text-primary')}>{data.columns.map((c: any) => { const blank = r[c.key] === undefined || r[c.key] === null || (c.type === 'money' && r[c.key] === 0 && /^(debit|credit|closingDr|closingCr|opening)$/.test(c.key)); return <td key={c.key} className={cn('border-b border-slate-100 px-3 py-1.5', isNumeric(c.type) ? 'whitespace-nowrap text-right' : /^(narration|item|party|name)$/.test(c.key) ? 'min-w-44' : 'whitespace-nowrap')}>{blank ? '' : <Cell row={r} name={c.key} type={c.type === 'status' ? (c.key === 'status' ? 'status' : 'title') : c.type} />}</td>; })}</tr>)}</tbody></table>{!data.rows.length && <Empty title="Nothing to report for this period" />}</div>;
+}
+export function ReportView() {
+  const { key } = useParams(); const [sp, setSp] = useSearchParams(); const { data: list } = useFetch<any[]>('/reports'); const { data: cal } = useFetch('/calendar'); const def = list?.find((r) => r.key === key); const p = Object.fromEntries(sp); const field = def?.needs === 'account' ? 'account' : 'party'; const ready = def && (!def.needs || p[field]); const from = p.from ?? cal?.fyStart ?? ''; const to = p.to ?? cal?.ad ?? '';
+  const { data, error, loading, reload } = useFetch(ready && cal ? `/reports/${key}` : null, { ...p, from, to }); const set = (k: string, v: string) => setSp((x) => { const n = new URLSearchParams(x); if (v) n.set(k, v); else n.delete(k); return n; }, { replace: true });
+  const exp = (format: string) => { toast.promise(download(`/reports/${key}`, { ...p, from, to, format }, `${key}.${format}`), { loading: 'Preparing file', success: 'File downloaded', error: (e: Error) => e.message }); };
+  if (list && !def) return <ErrorBox message="This report does not exist or you do not have access to it." />;
+  return <div id="report"><Link to="/reports" className="mb-2 inline-flex items-center gap-1 text-muted hover:text-ink print:hidden"><ChevronLeft className="size-3.5" />Reports</Link><PageHeader title={data?.title ?? def?.title ?? 'Report'} sub={data?.period}><div className="flex gap-2 print:hidden">{can('reports:export') && data && <Menu trigger={<Button variant="outline"><Download />Export</Button>}><MenuItem onSelect={() => exp('xlsx')}><FileSpreadsheet />Excel (.xlsx)</MenuItem><MenuItem onSelect={() => exp('csv')}><Download />CSV</MenuItem></Menu>}{data && <Button variant="outline" onClick={() => window.print()}><Printer />Print</Button>}</div></PageHeader>
+    <div className="mb-3 flex flex-wrap items-end gap-3 print:hidden"><Field label="From" htmlFor="r-from"><Input id="r-from" type="date" className="w-40" value={from} onChange={(e) => set('from', e.target.value)} /></Field><Field label="To" htmlFor="r-to"><Input id="r-to" type="date" className="w-40" value={to} onChange={(e) => set('to', e.target.value)} /></Field>{def?.needs && <Field label={def.needs === 'account' ? 'Account' : def.needs === 'customer' ? 'Customer' : 'Supplier'} className="w-72"><LookupSelect ariaLabel={def.needs} type={`${def.needs}s`} value={p[field]} onChange={(v) => set(field, v)} /></Field>}</div>
+    {error ? <ErrorBox message={error} retry={reload} /> : !ready && def ? <div className="rounded-xl border bg-white"><Empty title={`Choose ${def.needs === 'account' ? 'an account' : `a ${def.needs}`} to see its ledger`} /></div> : !data ? <Loading /> : <div className={cn('overflow-hidden rounded-xl border bg-white', loading && 'opacity-60')}><ReportTable data={data} /></div>}{data?.note && <p className="mt-2 text-muted">{data.note}</p>}</div>;
+}

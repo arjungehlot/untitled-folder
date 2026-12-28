@@ -1,0 +1,901 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6becd",
+  "no": "PV-8384-0015",
+  "kind": "supplier_payment",
+  "date": "2026-12-28T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9a",
+   "code": "SUP-005",
+   "name": "Dang Valley Oilseeds"
+  },
+  "method": "cheque",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "CHQ-000451",
+  "amount": 941622,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b92cfff897bd4c6bcfb",
+    "invoiceNo": "PI-8384-0016",
+    "amount": 941622
+   }
+  ],
+  "unallocated": 0,
+  "status": "pending",
+  "createdAt": "2026-12-28T10:36:03.857Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd1c",
+  "no": "RV-8384-0014",
+  "kind": "customer_receipt",
+  "date": "2026-12-05T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa0",
+   "code": "CUS-0001",
+   "name": "Janaki Kirana Distributors"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "RC963529",
+  "amount": 457458.08,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b91cfff897bd4c6bc16",
+    "invoiceNo": "SI-8384-00014",
+    "amount": 457458.08
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.679Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc92",
+  "no": "PV-8384-0014",
+  "kind": "supplier_payment",
+  "date": "2026-11-30T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT926786",
+  "amount": 432000,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b91cfff897bd4c6bc24",
+    "invoiceNo": "PI-8384-0014",
+    "amount": 432000
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.248Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc5d",
+  "no": "RV-8384-0013",
+  "kind": "customer_receipt",
+  "date": "2026-11-26T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afae",
+   "code": "CUS-0015",
+   "name": "Nepalgunj Agencies"
+  },
+  "method": "cheque",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb76b",
+   "code": "1030",
+   "name": "Bank - Collection Account"
+  },
+  "reference": "RC526179",
+  "amount": 201931,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b91cfff897bd4c6bb3f",
+    "invoiceNo": "SI-8384-00013",
+    "amount": 201931
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.090Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbde",
+  "no": "RV-8384-0012",
+  "kind": "customer_receipt",
+  "date": "2026-11-16T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa9",
+   "code": "CUS-0010",
+   "name": "Sunsari Dairy Cooperative"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "RC433550",
+  "amount": 136800,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b90cfff897bd4c6bab6",
+    "invoiceNo": "SI-8384-00012",
+    "amount": 136800
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.772Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbca",
+  "no": "PV-8384-0013",
+  "kind": "supplier_payment",
+  "date": "2026-11-16T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af99",
+   "code": "SUP-004",
+   "name": "Siraha Kisan Sahakari"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT879522",
+  "amount": 717000,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b91cfff897bd4c6baff",
+    "invoiceNo": "PI-8384-0013",
+    "amount": 717000
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.715Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb78",
+  "no": "RV-8384-0011",
+  "kind": "customer_receipt",
+  "date": "2026-11-12T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa1",
+   "code": "CUS-0002",
+   "name": "Kathmandu Valley Foods"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb76b",
+   "code": "1030",
+   "name": "Bank - Collection Account"
+  },
+  "reference": "RC986079",
+  "amount": 664929.33,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b90cfff897bd4c6ba75",
+    "invoiceNo": "SI-8384-00011",
+    "amount": 664929.33
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.499Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bad6",
+  "no": "PV-8384-0012",
+  "kind": "supplier_payment",
+  "date": "2026-11-02T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT368760",
+  "amount": 446250,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b90cfff897bd4c6ba3e",
+    "invoiceNo": "PI-8384-0012",
+    "amount": 446250
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:01.054Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6bac1",
+  "no": "RV-8384-0010",
+  "kind": "customer_receipt",
+  "date": "2026-10-31T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa7",
+   "code": "CUS-0008",
+   "name": "Butwal Super Store"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "RC948269",
+  "amount": 178135.46,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b90cfff897bd4c6b965",
+    "invoiceNo": "SI-8384-00010",
+    "amount": 178135.46
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.945Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba8e",
+  "no": "PV-8384-0011",
+  "kind": "supplier_payment",
+  "date": "2026-10-28T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9b",
+   "code": "SUP-006",
+   "name": "Birgunj Polymers"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT571549",
+  "amount": 161949,
+  "tdsAmount": 2466,
+  "allocations": [
+   {
+    "invoice": "6b323b90cfff897bd4c6b999",
+    "invoiceNo": "PI-8384-0011",
+    "amount": 164415
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.778Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba88",
+  "no": "RV-8384-0009",
+  "kind": "customer_receipt",
+  "date": "2026-10-27T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afb2",
+   "code": "CUS-0019",
+   "name": "Birgunj Wholesale Hub"
+  },
+  "method": "cheque",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb76b",
+   "code": "1030",
+   "name": "Bank - Collection Account"
+  },
+  "reference": "RC587008",
+  "amount": 568889.05,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8fcfff897bd4c6b91a",
+    "invoiceNo": "SI-8384-00009",
+    "amount": 568889.05
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.754Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9b0",
+  "no": "PV-8384-0010",
+  "kind": "supplier_payment",
+  "date": "2026-10-19T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT593840",
+  "amount": 920400,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8fcfff897bd4c6b8ec",
+    "invoiceNo": "PI-8384-0010",
+    "amount": 920400
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:00.189Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b931",
+  "no": "RV-8384-0008",
+  "kind": "customer_receipt",
+  "date": "2026-10-13T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa8",
+   "code": "CUS-0009",
+   "name": "Mithila Pashu Dana Udhyog"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "RC350747",
+  "amount": 259200,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8fcfff897bd4c6b82b",
+    "invoiceNo": "SI-8384-00008",
+    "amount": 259200
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.844Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8fe",
+  "no": "RV-8384-0007",
+  "kind": "customer_receipt",
+  "date": "2026-10-10T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa2",
+   "code": "CUS-0003",
+   "name": "Pokhara Grocery Wholesale"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb76b",
+   "code": "1030",
+   "name": "Bank - Collection Account"
+  },
+  "reference": "RC192243",
+  "amount": 606744.46,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ecfff897bd4c6b7ff",
+    "invoiceNo": "SI-8384-00007",
+    "amount": 606744.46
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.713Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8be",
+  "no": "PV-8384-0009",
+  "kind": "supplier_payment",
+  "date": "2026-10-05T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9a",
+   "code": "SUP-005",
+   "name": "Dang Valley Oilseeds"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT591948",
+  "amount": 920400,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ecfff897bd4c6b811",
+    "invoiceNo": "PI-8384-0009",
+    "amount": 920400
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.509Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b855",
+  "no": "RV-8384-0006",
+  "kind": "customer_receipt",
+  "date": "2026-10-01T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa4",
+   "code": "CUS-0005",
+   "name": "Narayani Mart"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "RC413981",
+  "amount": 106066.32,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ecfff897bd4c6b71c",
+    "invoiceNo": "SI-8384-00006",
+    "amount": 106066.32
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.189Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b837",
+  "no": "RV-8384-0005",
+  "kind": "customer_receipt",
+  "date": "2026-09-27T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa3",
+   "code": "CUS-0004",
+   "name": "Biratnagar Traders"
+  },
+  "method": "cheque",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb76b",
+   "code": "1030",
+   "name": "Bank - Collection Account"
+  },
+  "reference": "RC502183",
+  "amount": 627466.84,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ecfff897bd4c6b6d8",
+    "invoiceNo": "SI-8384-00005",
+    "amount": 627466.84
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:59.105Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7aa",
+  "no": "PV-8384-0008",
+  "kind": "supplier_payment",
+  "date": "2026-09-21T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT163115",
+  "amount": 980928,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ecfff897bd4c6b6ea",
+    "invoiceNo": "PI-8384-0008",
+    "amount": 980928
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.716Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b6fc",
+  "no": "RV-8384-0004",
+  "kind": "customer_receipt",
+  "date": "2026-09-13T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa9",
+   "code": "CUS-0010",
+   "name": "Sunsari Dairy Cooperative"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "RC221349",
+  "amount": 216000,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8dcfff897bd4c6b5f9",
+    "invoiceNo": "SI-8384-00004",
+    "amount": 216000
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:58.156Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b6ae",
+  "no": "RV-8384-0003",
+  "kind": "customer_receipt",
+  "date": "2026-09-09T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa1",
+   "code": "CUS-0002",
+   "name": "Kathmandu Valley Foods"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb76b",
+   "code": "1030",
+   "name": "Bank - Collection Account"
+  },
+  "reference": "RC422859",
+  "amount": 685693.85,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ccfff897bd4c6b59c",
+    "invoiceNo": "SI-8384-00003",
+    "amount": 685693.85
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.901Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b683",
+  "no": "PV-8384-0007",
+  "kind": "supplier_payment",
+  "date": "2026-09-07T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af99",
+   "code": "SUP-004",
+   "name": "Siraha Kisan Sahakari"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT424200",
+  "amount": 759000,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8dcfff897bd4c6b603",
+    "invoiceNo": "PI-8384-0007",
+    "amount": 759000
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.704Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5dc",
+  "no": "RV-8384-0002",
+  "kind": "customer_receipt",
+  "date": "2026-08-26T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa8",
+   "code": "CUS-0009",
+   "name": "Mithila Pashu Dana Udhyog"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "RC994125",
+  "amount": 201600,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ccfff897bd4c6b4b0",
+    "invoiceNo": "SI-8384-00002",
+    "amount": 201600
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.113Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5c3",
+  "no": "RV-8384-0001",
+  "kind": "customer_receipt",
+  "date": "2026-08-24T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa0",
+   "code": "CUS-0001",
+   "name": "Janaki Kirana Distributors"
+  },
+  "method": "cheque",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb76b",
+   "code": "1030",
+   "name": "Bank - Collection Account"
+  },
+  "reference": "RC333247",
+  "amount": 495096.39,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ccfff897bd4c6b483",
+    "invoiceNo": "SI-8384-00001",
+    "amount": 495096.39
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:57.041Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b5ad",
+  "no": "PV-8384-0006",
+  "kind": "supplier_payment",
+  "date": "2026-08-24T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT105270",
+  "amount": 1048500,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8ccfff897bd4c6b4f0",
+    "invoiceNo": "PI-8384-0006",
+    "amount": 1048500
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.968Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4cb",
+  "no": "PV-8384-0005",
+  "kind": "supplier_payment",
+  "date": "2026-08-12T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT985554",
+  "amount": 962895,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8bcfff897bd4c6b3d2",
+    "invoiceNo": "PI-8384-0005",
+    "amount": 962895
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.259Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b494",
+  "no": "PV-8384-0004",
+  "kind": "supplier_payment",
+  "date": "2026-08-08T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9c",
+   "code": "SUP-007",
+   "name": "Terai Print & Pack"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT178400",
+  "amount": 180348,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8bcfff897bd4c6b395",
+    "invoiceNo": "PI-8384-0004",
+    "amount": 180348
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:56.045Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b45e",
+  "no": "PV-8384-0003",
+  "kind": "supplier_payment",
+  "date": "2026-08-07T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9d",
+   "code": "SUP-008",
+   "name": "Hetauda Plastic Udhyog"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT408000",
+  "amount": 314592,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8bcfff897bd4c6b37e",
+    "invoiceNo": "PI-8384-0003",
+    "amount": 314592
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.893Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b43d",
+  "no": "PV-8384-0002",
+  "kind": "supplier_payment",
+  "date": "2026-08-06T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9b",
+   "code": "SUP-006",
+   "name": "Birgunj Polymers"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT334452",
+  "amount": 502542,
+  "tdsAmount": 7653,
+  "allocations": [
+   {
+    "invoice": "6b323b8bcfff897bd4c6b353",
+    "invoiceNo": "PI-8384-0002",
+    "amount": 510195
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.770Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b42f",
+  "no": "PV-8384-0001",
+  "kind": "supplier_payment",
+  "date": "2026-08-04T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "method": "bank_transfer",
+  "account": {
+   "_id": "6b323b88aeac81d34d3eb769",
+   "code": "1020",
+   "name": "Bank - Current Account"
+  },
+  "reference": "FT922785",
+  "amount": 1093146,
+  "tdsAmount": 0,
+  "allocations": [
+   {
+    "invoice": "6b323b8acfff897bd4c6b303",
+    "invoiceNo": "PI-8384-0001",
+    "amount": 1093146
+   }
+  ],
+  "unallocated": 0,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:35:55.701Z",
+  "createdByName": "Anita Jha"
+ }
+]

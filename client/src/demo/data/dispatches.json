@@ -1,0 +1,1594 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6be95",
+  "no": "DC-8384-0020",
+  "date": "2026-12-27T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b93cfff897bd4c6be7b",
+   "no": "SO-8384-0020"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afb1",
+   "code": "CUS-0018",
+   "name": "Lalitpur Organic Store",
+   "phone": "+977 9801000117"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 8680",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Patan, Lalitpur",
+  "lines": [
+   {
+    "soLine": "6b323b93cfff897bd4c6be7c",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 365,
+    "cost": 50522.15,
+    "_id": "6b323b93cfff897bd4c6be96",
+    "lots": [
+     {
+      "layer": "6b323b8ecfff897bd4c6b7a6",
+      "batchNo": "MOB-8384-0004",
+      "qty": 365,
+      "value": 50522.15
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b93cfff897bd4c6be7d",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 274,
+    "cost": 74250.24,
+    "_id": "6b323b93cfff897bd4c6be97",
+    "lots": [
+     {
+      "layer": "6b323b91cfff897bd4c6bb94",
+      "batchNo": "MOB-8384-0007",
+      "qty": 274,
+      "value": 74250.24
+     }
+    ]
+   }
+  ],
+  "cost": 124772.39,
+  "status": "dispatched",
+  "createdAt": "2026-12-28T10:36:03.708Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be40",
+  "no": "DC-8384-0019",
+  "date": "2026-12-23T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b93cfff897bd4c6be2e",
+   "no": "SO-8384-0019"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa5",
+   "code": "CUS-0006",
+   "name": "Mahendranagar Suppliers",
+   "phone": "+977 9801000105"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 9111",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Mahendranagar, Kanchanpur",
+  "lines": [
+   {
+    "soLine": "6b323b93cfff897bd4c6be2f",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 456,
+    "cost": 123569.74,
+    "_id": "6b323b93cfff897bd4c6be41",
+    "lots": [
+     {
+      "layer": "6b323b91cfff897bd4c6bb94",
+      "batchNo": "MOB-8384-0007",
+      "qty": 456,
+      "value": 123569.74
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b93cfff897bd4c6be30",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7d",
+     "code": "FG-250",
+     "name": "Himalaya Pure Mustard Oil 250 ML",
+     "uom": "PCS"
+    },
+    "qty": 456,
+    "cost": 33334.11,
+    "_id": "6b323b93cfff897bd4c6be42",
+    "lots": [
+     {
+      "layer": "6b323b8ecfff897bd4c6b78d",
+      "batchNo": "MOB-8384-0004",
+      "qty": 456,
+      "value": 33334.11
+     }
+    ]
+   }
+  ],
+  "cost": 156903.85,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:03.475Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-12-24T00:00:00.000Z",
+  "receivedBy": "Bishnu Bhatta"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdf7",
+  "no": "DC-8384-0018",
+  "date": "2026-12-17T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b93cfff897bd4c6bde8",
+   "no": "SO-8384-0018"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa8",
+   "code": "CUS-0009",
+   "name": "Mithila Pashu Dana Udhyog",
+   "phone": "+977 9801000108"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 7678",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Janakpur, Dhanusha",
+  "lines": [
+   {
+    "soLine": "6b323b93cfff897bd4c6bde9",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7c",
+     "code": "CK-001",
+     "name": "Mustard Cake",
+     "uom": "KG"
+    },
+    "qty": 6600,
+    "cost": 246186.72,
+    "_id": "6b323b93cfff897bd4c6bdf8",
+    "lots": [
+     {
+      "layer": "6b323b8fcfff897bd4c6b864",
+      "batchNo": "MOB-8384-0005",
+      "qty": 4583.81,
+      "value": 170682.28
+     },
+     {
+      "layer": "6b323b90cfff897bd4c6b9aa",
+      "batchNo": "MOB-8384-0006",
+      "qty": 2016.19,
+      "value": 75504.44
+     }
+    ]
+   }
+  ],
+  "cost": 246186.72,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:03.291Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-12-18T00:00:00.000Z",
+  "receivedBy": "Ram Dev Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bd9a",
+  "no": "DC-8384-0017",
+  "date": "2026-12-10T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b93cfff897bd4c6bd91",
+   "no": "SO-8384-0017"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa3",
+   "code": "CUS-0004",
+   "name": "Biratnagar Traders",
+   "phone": "+977 9801000103"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 1599",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Biratnagar, Morang",
+  "lines": [
+   {
+    "soLine": "6b323b93cfff897bd4c6bd92",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 730,
+    "cost": 198366.96,
+    "_id": "6b323b93cfff897bd4c6bd9b",
+    "lots": [
+     {
+      "layer": "6b323b90cfff897bd4c6b9dd",
+      "batchNo": "MOB-8384-0006",
+      "qty": 494,
+      "value": 134414.2
+     },
+     {
+      "layer": "6b323b91cfff897bd4c6bb94",
+      "batchNo": "MOB-8384-0007",
+      "qty": 236,
+      "value": 63952.76
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b93cfff897bd4c6bd93",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af91",
+     "code": "FG-5000",
+     "name": "Himalaya Pure Mustard Oil 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 91,
+    "cost": 119969.12,
+    "_id": "6b323b93cfff897bd4c6bd9c",
+    "lots": [
+     {
+      "layer": "6b323b8dcfff897bd4c6b67b",
+      "batchNo": "MOB-8384-0003",
+      "qty": 41,
+      "value": 53395.74
+     },
+     {
+      "layer": "6b323b8fcfff897bd4c6b8b6",
+      "batchNo": "MOB-8384-0005",
+      "qty": 50,
+      "value": 66573.38
+     }
+    ]
+   }
+  ],
+  "cost": 318336.08,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:03.046Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-12-11T00:00:00.000Z",
+  "receivedBy": "Vivek Rathi"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcd6",
+  "no": "DC-8384-0016",
+  "date": "2026-12-03T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b92cfff897bd4c6bccd",
+   "no": "SO-8384-0016"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afb0",
+   "code": "CUS-0017",
+   "name": "Rajbiraj Traders",
+   "phone": "+977 9801000116"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 2864",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Rajbiraj, Saptari",
+  "lines": [
+   {
+    "soLine": "6b323b92cfff897bd4c6bcce",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af8c",
+     "code": "FG-2000",
+     "name": "Himalaya Pure Mustard Oil 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 205,
+    "cost": 110418.51,
+    "_id": "6b323b92cfff897bd4c6bcd7",
+    "lots": [
+     {
+      "layer": "6b323b8ecfff897bd4c6b774",
+      "batchNo": "MOB-8384-0004",
+      "qty": 99,
+      "value": 52938.71
+     },
+     {
+      "layer": "6b323b90cfff897bd4c6b9f6",
+      "batchNo": "MOB-8384-0006",
+      "qty": 106,
+      "value": 57479.8
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b92cfff897bd4c6bccf",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 456,
+    "cost": 62679.53,
+    "_id": "6b323b92cfff897bd4c6bcd8",
+    "lots": [
+     {
+      "layer": "6b323b8dcfff897bd4c6b662",
+      "batchNo": "MOB-8384-0003",
+      "qty": 240,
+      "value": 32781.49
+     },
+     {
+      "layer": "6b323b8ecfff897bd4c6b7a6",
+      "batchNo": "MOB-8384-0004",
+      "qty": 216,
+      "value": 29898.04
+     }
+    ]
+   }
+  ],
+  "cost": 173098.04,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:02.478Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-12-04T00:00:00.000Z",
+  "receivedBy": "Umesh Chaudhary"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc66",
+  "no": "DC-8384-0015",
+  "date": "2026-11-26T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b92cfff897bd4c6bc53",
+   "no": "SO-8384-0015"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afaa",
+   "code": "CUS-0011",
+   "name": "Bardibas Trade House",
+   "phone": "+977 9801000110"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 7664",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Bardibas, Mahottari",
+  "lines": [
+   {
+    "soLine": "6b323b92cfff897bd4c6bc54",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 502,
+    "cost": 136590.95,
+    "_id": "6b323b92cfff897bd4c6bc67",
+    "lots": [
+     {
+      "layer": "6b323b90cfff897bd4c6b9dd",
+      "batchNo": "MOB-8384-0006",
+      "qty": 502,
+      "value": 136590.95
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b92cfff897bd4c6bc55",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7d",
+     "code": "FG-250",
+     "name": "Himalaya Pure Mustard Oil 250 ML",
+     "uom": "PCS"
+    },
+    "qty": 365,
+    "cost": 26681.91,
+    "_id": "6b323b92cfff897bd4c6bc68",
+    "lots": [
+     {
+      "layer": "6b323b8ecfff897bd4c6b78d",
+      "batchNo": "MOB-8384-0004",
+      "qty": 365,
+      "value": 26681.91
+     }
+    ]
+   }
+  ],
+  "cost": 163272.86,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:02.111Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-11-27T00:00:00.000Z",
+  "receivedBy": "Krishna Karki"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bc04",
+  "no": "DC-8384-0014",
+  "date": "2026-11-18T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b91cfff897bd4c6bbe3",
+   "no": "SO-8384-0014"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa0",
+   "code": "CUS-0001",
+   "name": "Janaki Kirana Distributors",
+   "phone": "+977 9801000100"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 3009",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Janakpur, Dhanusha",
+  "lines": [
+   {
+    "soLine": "6b323b91cfff897bd4c6bbe4",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 866,
+    "cost": 234618.27,
+    "_id": "6b323b91cfff897bd4c6bc05",
+    "lots": [
+     {
+      "layer": "6b323b8fcfff897bd4c6b884",
+      "batchNo": "MOB-8384-0005",
+      "qty": 649,
+      "value": 175573.98
+     },
+     {
+      "layer": "6b323b90cfff897bd4c6b9dd",
+      "batchNo": "MOB-8384-0006",
+      "qty": 217,
+      "value": 59044.29
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b91cfff897bd4c6bbe5",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 684,
+    "cost": 93427.24,
+    "_id": "6b323b91cfff897bd4c6bc06",
+    "lots": [
+     {
+      "layer": "6b323b8dcfff897bd4c6b662",
+      "batchNo": "MOB-8384-0003",
+      "qty": 684,
+      "value": 93427.24
+     }
+    ]
+   }
+  ],
+  "cost": 328045.51,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:01.878Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-11-19T00:00:00.000Z",
+  "receivedBy": "Mahesh Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb28",
+  "no": "DC-8384-0013",
+  "date": "2026-11-09T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b91cfff897bd4c6bb1c",
+   "no": "SO-8384-0013"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afae",
+   "code": "CUS-0015",
+   "name": "Nepalgunj Agencies",
+   "phone": "+977 9801000114"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 3086",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Nepalgunj, Banke",
+  "lines": [
+   {
+    "soLine": "6b323b91cfff897bd4c6bb1d",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 547,
+    "cost": 147979.91,
+    "_id": "6b323b91cfff897bd4c6bb29",
+    "lots": [
+     {
+      "layer": "6b323b8fcfff897bd4c6b884",
+      "batchNo": "MOB-8384-0005",
+      "qty": 547,
+      "value": 147979.91
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b91cfff897bd4c6bb1e",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 593,
+    "cost": 80997.59,
+    "_id": "6b323b91cfff897bd4c6bb2a",
+    "lots": [
+     {
+      "layer": "6b323b8dcfff897bd4c6b662",
+      "batchNo": "MOB-8384-0003",
+      "qty": 593,
+      "value": 80997.59
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b91cfff897bd4c6bb1f",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af91",
+     "code": "FG-5000",
+     "name": "Himalaya Pure Mustard Oil 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 46,
+    "cost": 59907.42,
+    "_id": "6b323b91cfff897bd4c6bb2b",
+    "lots": [
+     {
+      "layer": "6b323b8dcfff897bd4c6b67b",
+      "batchNo": "MOB-8384-0003",
+      "qty": 46,
+      "value": 59907.42
+     }
+    ]
+   }
+  ],
+  "cost": 288884.92,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:01.301Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-11-10T00:00:00.000Z",
+  "receivedBy": "Imran Khan"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6baa9",
+  "no": "DC-8384-0012",
+  "date": "2026-10-30T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b90cfff897bd4c6ba99",
+   "no": "SO-8384-0012"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa9",
+   "code": "CUS-0010",
+   "name": "Sunsari Dairy Cooperative",
+   "phone": "+977 9801000109"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 6732",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Itahari, Sunsari",
+  "lines": [
+   {
+    "soLine": "6b323b90cfff897bd4c6ba9a",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7c",
+     "code": "CK-001",
+     "name": "Mustard Cake",
+     "uom": "KG"
+    },
+    "qty": 5700,
+    "cost": 208996.23,
+    "_id": "6b323b90cfff897bd4c6baaa",
+    "lots": [
+     {
+      "layer": "6b323b8dcfff897bd4c6b629",
+      "batchNo": "MOB-8384-0003",
+      "qty": 781.19,
+      "value": 28441.06
+     },
+     {
+      "layer": "6b323b8ecfff897bd4c6b73a",
+      "batchNo": "MOB-8384-0004",
+      "qty": 4837.14,
+      "value": 177514.11
+     },
+     {
+      "layer": "6b323b8fcfff897bd4c6b864",
+      "batchNo": "MOB-8384-0005",
+      "qty": 81.67,
+      "value": 3041.06
+     }
+    ]
+   }
+  ],
+  "cost": 208996.23,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:00.877Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-10-31T00:00:00.000Z",
+  "receivedBy": "Hari Rai"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba5c",
+  "no": "DC-8384-0011",
+  "date": "2026-10-26T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b90cfff897bd4c6ba50",
+   "no": "SO-8384-0011"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa1",
+   "code": "CUS-0002",
+   "name": "Kathmandu Valley Foods",
+   "phone": "+977 9801000101"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 8132",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Kalimati, Kathmandu",
+  "lines": [
+   {
+    "soLine": "6b323b90cfff897bd4c6ba51",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 912,
+    "cost": 244392,
+    "_id": "6b323b90cfff897bd4c6ba5d",
+    "lots": [
+     {
+      "layer": "6b323b8ecfff897bd4c6b75a",
+      "batchNo": "MOB-8384-0004",
+      "qty": 649,
+      "value": 173242.61
+     },
+     {
+      "layer": "6b323b8fcfff897bd4c6b884",
+      "batchNo": "MOB-8384-0005",
+      "qty": 263,
+      "value": 71149.39
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b90cfff897bd4c6ba52",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af8c",
+     "code": "FG-2000",
+     "name": "Himalaya Pure Mustard Oil 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 296,
+    "cost": 158281.39,
+    "_id": "6b323b90cfff897bd4c6ba5e",
+    "lots": [
+     {
+      "layer": "6b323b8ecfff897bd4c6b774",
+      "batchNo": "MOB-8384-0004",
+      "qty": 296,
+      "value": 158281.39
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b90cfff897bd4c6ba53",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7d",
+     "code": "FG-250",
+     "name": "Himalaya Pure Mustard Oil 250 ML",
+     "uom": "PCS"
+    },
+    "qty": 1094,
+    "cost": 80181.24,
+    "_id": "6b323b90cfff897bd4c6ba5f",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b55b",
+      "batchNo": "MOB-8384-0002",
+      "qty": 500,
+      "value": 36759.18
+     },
+     {
+      "layer": "6b323b8ecfff897bd4c6b78d",
+      "batchNo": "MOB-8384-0004",
+      "qty": 594,
+      "value": 43422.06
+     }
+    ]
+   }
+  ],
+  "cost": 482854.63,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:36:00.666Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-10-27T00:00:00.000Z",
+  "receivedBy": "Rabin Shrestha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b953",
+  "no": "DC-8384-0010",
+  "date": "2026-10-14T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8fcfff897bd4c6b93f",
+   "no": "SO-8384-0010"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa7",
+   "code": "CUS-0008",
+   "name": "Butwal Super Store",
+   "phone": "+977 9801000107"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 9709",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Butwal, Rupandehi",
+  "lines": [
+   {
+    "soLine": "6b323b8fcfff897bd4c6b940",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 502,
+    "cost": 69581.54,
+    "_id": "6b323b8fcfff897bd4c6b954",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b574",
+      "batchNo": "MOB-8384-0002",
+      "qty": 470,
+      "value": 65210.68
+     },
+     {
+      "layer": "6b323b8dcfff897bd4c6b662",
+      "batchNo": "MOB-8384-0003",
+      "qty": 32,
+      "value": 4370.86
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8fcfff897bd4c6b941",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 205,
+    "cost": 54722.24,
+    "_id": "6b323b8fcfff897bd4c6b955",
+    "lots": [
+     {
+      "layer": "6b323b8ecfff897bd4c6b75a",
+      "batchNo": "MOB-8384-0004",
+      "qty": 205,
+      "value": 54722.24
+     }
+    ]
+   }
+  ],
+  "cost": 124303.78,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:59.950Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-10-15T00:00:00.000Z",
+  "receivedBy": "Nabin Pandey"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b907",
+  "no": "DC-8384-0009",
+  "date": "2026-10-10T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8fcfff897bd4c6b8f4",
+   "no": "SO-8384-0009"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afb2",
+   "code": "CUS-0019",
+   "name": "Birgunj Wholesale Hub",
+   "phone": "+977 9801000118"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 8328",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Birgunj, Parsa",
+  "lines": [
+   {
+    "soLine": "6b323b8fcfff897bd4c6b8f5",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 1094,
+    "cost": 290684.16,
+    "_id": "6b323b8fcfff897bd4c6b908",
+    "lots": [
+     {
+      "layer": "6b323b8dcfff897bd4c6b649",
+      "batchNo": "MOB-8384-0003",
+      "qty": 734,
+      "value": 194586.57
+     },
+     {
+      "layer": "6b323b8ecfff897bd4c6b75a",
+      "batchNo": "MOB-8384-0004",
+      "qty": 360,
+      "value": 96097.59
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8fcfff897bd4c6b8f6",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af91",
+     "code": "FG-5000",
+     "name": "Himalaya Pure Mustard Oil 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 91,
+    "cost": 118979.02,
+    "_id": "6b323b8fcfff897bd4c6b909",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b42b",
+      "batchNo": "MOB-8384-0001",
+      "qty": 23,
+      "value": 30420.23
+     },
+     {
+      "layer": "6b323b8dcfff897bd4c6b67b",
+      "batchNo": "MOB-8384-0003",
+      "qty": 68,
+      "value": 88558.79
+     }
+    ]
+   }
+  ],
+  "cost": 409663.18,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:59.736Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-10-11T00:00:00.000Z",
+  "receivedBy": "Deepak Kalwar"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b81f",
+  "no": "DC-8384-0008",
+  "date": "2026-09-26T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8fcfff897bd4c6b819",
+   "no": "SO-8384-0008"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa8",
+   "code": "CUS-0009",
+   "name": "Mithila Pashu Dana Udhyog",
+   "phone": "+977 9801000108"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 6145",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Janakpur, Dhanusha",
+  "lines": [
+   {
+    "soLine": "6b323b8fcfff897bd4c6b81a",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7c",
+     "code": "CK-001",
+     "name": "Mustard Cake",
+     "uom": "KG"
+    },
+    "qty": 5400,
+    "cost": 197228.09,
+    "_id": "6b323b8fcfff897bd4c6b820",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b509",
+      "batchNo": "MOB-8384-0002",
+      "qty": 1325.96,
+      "value": 48903.06
+     },
+     {
+      "layer": "6b323b8dcfff897bd4c6b629",
+      "batchNo": "MOB-8384-0003",
+      "qty": 4074.04,
+      "value": 148325.03
+     }
+    ]
+   }
+  ],
+  "cost": 197228.09,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:59.038Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-09-27T00:00:00.000Z",
+  "receivedBy": "Ram Dev Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7e6",
+  "no": "DC-8384-0007",
+  "date": "2026-09-23T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8ecfff897bd4c6b7c9",
+   "no": "SO-8384-0007"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa2",
+   "code": "CUS-0003",
+   "name": "Pokhara Grocery Wholesale",
+   "phone": "+977 9801000102"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 8799",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Pokhara, Kaski",
+  "lines": [
+   {
+    "soLine": "6b323b8ecfff897bd4c6b7ca",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 866,
+    "cost": 229745.07,
+    "_id": "6b323b8ecfff897bd4c6b7e7",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b529",
+      "batchNo": "MOB-8384-0002",
+      "qty": 54,
+      "value": 14480.36
+     },
+     {
+      "layer": "6b323b8dcfff897bd4c6b649",
+      "batchNo": "MOB-8384-0003",
+      "qty": 812,
+      "value": 215264.71
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8ecfff897bd4c6b7cb",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af8c",
+     "code": "FG-2000",
+     "name": "Himalaya Pure Mustard Oil 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 274,
+    "cost": 146750.19,
+    "_id": "6b323b8ecfff897bd4c6b7e8",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b542",
+      "batchNo": "MOB-8384-0002",
+      "qty": 215,
+      "value": 115200.86
+     },
+     {
+      "layer": "6b323b8ecfff897bd4c6b774",
+      "batchNo": "MOB-8384-0004",
+      "qty": 59,
+      "value": 31549.33
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8ecfff897bd4c6b7cc",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 410,
+    "cost": 56885.92,
+    "_id": "6b323b8ecfff897bd4c6b7e9",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b574",
+      "batchNo": "MOB-8384-0002",
+      "qty": 410,
+      "value": 56885.92
+     }
+    ]
+   }
+  ],
+  "cost": 433381.18,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:58.887Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-09-24T00:00:00.000Z",
+  "receivedBy": "Suman Gurung"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b70a",
+  "no": "DC-8384-0006",
+  "date": "2026-09-14T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8ecfff897bd4c6b701",
+   "no": "SO-8384-0006"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa4",
+   "code": "CUS-0005",
+   "name": "Narayani Mart",
+   "phone": "+977 9801000104"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 8460",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Bharatpur, Chitwan",
+  "lines": [
+   {
+    "soLine": "6b323b8ecfff897bd4c6b702",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 319,
+    "cost": 43391.35,
+    "_id": "6b323b8ecfff897bd4c6b70b",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b411",
+      "batchNo": "MOB-8384-0001",
+      "qty": 267,
+      "value": 36176.55
+     },
+     {
+      "layer": "6b323b8ccfff897bd4c6b574",
+      "batchNo": "MOB-8384-0002",
+      "qty": 52,
+      "value": 7214.8
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8ecfff897bd4c6b703",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7d",
+     "code": "FG-250",
+     "name": "Himalaya Pure Mustard Oil 250 ML",
+     "uom": "PCS"
+    },
+    "qty": 410,
+    "cost": 30142.53,
+    "_id": "6b323b8ecfff897bd4c6b70c",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b55b",
+      "batchNo": "MOB-8384-0002",
+      "qty": 410,
+      "value": 30142.53
+     }
+    ]
+   }
+  ],
+  "cost": 73533.88,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:58.213Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-09-15T00:00:00.000Z",
+  "receivedBy": "Sita Poudel"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b6c1",
+  "no": "DC-8384-0005",
+  "date": "2026-09-10T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8dcfff897bd4c6b6b5",
+   "no": "SO-8384-0005"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa3",
+   "code": "CUS-0004",
+   "name": "Biratnagar Traders",
+   "phone": "+977 9801000103"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 8311",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Biratnagar, Morang",
+  "lines": [
+   {
+    "soLine": "6b323b8dcfff897bd4c6b6b6",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 1003,
+    "cost": 268959.25,
+    "_id": "6b323b8dcfff897bd4c6b6c2",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b529",
+      "batchNo": "MOB-8384-0002",
+      "qty": 1003,
+      "value": 268959.25
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8dcfff897bd4c6b6b7",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 730,
+    "cost": 98909.68,
+    "_id": "6b323b8dcfff897bd4c6b6c3",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b411",
+      "batchNo": "MOB-8384-0001",
+      "qty": 730,
+      "value": 98909.68
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8dcfff897bd4c6b6b8",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af91",
+     "code": "FG-5000",
+     "name": "Himalaya Pure Mustard Oil 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 64,
+    "cost": 84647.61,
+    "_id": "6b323b8dcfff897bd4c6b6c4",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b42b",
+      "batchNo": "MOB-8384-0001",
+      "qty": 64,
+      "value": 84647.61
+     }
+    ]
+   }
+  ],
+  "cost": 452516.54,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:57.988Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-09-11T00:00:00.000Z",
+  "receivedBy": "Vivek Rathi"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5ed",
+  "no": "DC-8384-0004",
+  "date": "2026-08-27T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8dcfff897bd4c6b5e7",
+   "no": "SO-8384-0004"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa9",
+   "code": "CUS-0010",
+   "name": "Sunsari Dairy Cooperative",
+   "phone": "+977 9801000109"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 1957",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Itahari, Sunsari",
+  "lines": [
+   {
+    "soLine": "6b323b8dcfff897bd4c6b5e8",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7c",
+     "code": "CK-001",
+     "name": "Mustard Cake",
+     "uom": "KG"
+    },
+    "qty": 4500,
+    "cost": 165282.23,
+    "_id": "6b323b8dcfff897bd4c6b5ee",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b3cb",
+      "batchNo": "MOB-8384-0001",
+      "qty": 791.49,
+      "value": 28507.76
+     },
+     {
+      "layer": "6b323b8ccfff897bd4c6b509",
+      "batchNo": "MOB-8384-0002",
+      "qty": 3708.51,
+      "value": 136774.47
+     }
+    ]
+   }
+  ],
+  "cost": 165282.23,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:57.188Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-08-28T00:00:00.000Z",
+  "receivedBy": "Hari Rai"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b584",
+  "no": "DC-8384-0003",
+  "date": "2026-08-23T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8ccfff897bd4c6b578",
+   "no": "SO-8384-0003"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa1",
+   "code": "CUS-0002",
+   "name": "Kathmandu Valley Foods",
+   "phone": "+977 9801000101"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 7318",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Kalimati, Kathmandu",
+  "lines": [
+   {
+    "soLine": "6b323b8ccfff897bd4c6b579",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 1094,
+    "cost": 287952.62,
+    "_id": "6b323b8ccfff897bd4c6b585",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b3f8",
+      "batchNo": "MOB-8384-0001",
+      "qty": 906,
+      "value": 237539.52
+     },
+     {
+      "layer": "6b323b8ccfff897bd4c6b529",
+      "batchNo": "MOB-8384-0002",
+      "qty": 188,
+      "value": 50413.1
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8ccfff897bd4c6b57a",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af8c",
+     "code": "FG-2000",
+     "name": "Himalaya Pure Mustard Oil 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 251,
+    "cost": 134490.31,
+    "_id": "6b323b8ccfff897bd4c6b586",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b542",
+      "batchNo": "MOB-8384-0002",
+      "qty": 251,
+      "value": 134490.31
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8ccfff897bd4c6b57b",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7d",
+     "code": "FG-250",
+     "name": "Himalaya Pure Mustard Oil 250 ML",
+     "uom": "PCS"
+    },
+    "qty": 958,
+    "cost": 70430.59,
+    "_id": "6b323b8ccfff897bd4c6b587",
+    "lots": [
+     {
+      "layer": "6b323b8ccfff897bd4c6b55b",
+      "batchNo": "MOB-8384-0002",
+      "qty": 958,
+      "value": 70430.59
+     }
+    ]
+   }
+  ],
+  "cost": 492873.52,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:56.872Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-08-24T00:00:00.000Z",
+  "receivedBy": "Rabin Shrestha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4a5",
+  "no": "DC-8384-0002",
+  "date": "2026-08-09T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8ccfff897bd4c6b49f",
+   "no": "SO-8384-0002"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa8",
+   "code": "CUS-0009",
+   "name": "Mithila Pashu Dana Udhyog",
+   "phone": "+977 9801000108"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 2002",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Janakpur, Dhanusha",
+  "lines": [
+   {
+    "soLine": "6b323b8ccfff897bd4c6b4a0",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7c",
+     "code": "CK-001",
+     "name": "Mustard Cake",
+     "uom": "KG"
+    },
+    "qty": 4200,
+    "cost": 151274.91,
+    "_id": "6b323b8ccfff897bd4c6b4a6",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b3cb",
+      "batchNo": "MOB-8384-0001",
+      "qty": 4200,
+      "value": 151274.91
+     }
+    ]
+   }
+  ],
+  "cost": 151274.91,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:56.114Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-08-10T00:00:00.000Z",
+  "receivedBy": "Ram Dev Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b46c",
+  "no": "DC-8384-0001",
+  "date": "2026-08-07T00:00:00.000Z",
+  "salesOrder": {
+   "_id": "6b323b8bcfff897bd4c6b455",
+   "no": "SO-8384-0001"
+  },
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa0",
+   "code": "CUS-0001",
+   "name": "Janaki Kirana Distributors",
+   "phone": "+977 9801000100"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Na 5 Kha 6351",
+  "driverName": "Raju Khatwe",
+  "driverPhone": "+977 9802000111",
+  "deliveryAddress": "Janakpur, Dhanusha",
+  "lines": [
+   {
+    "soLine": "6b323b8bcfff897bd4c6b456",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 684,
+    "cost": 179334.48,
+    "_id": "6b323b8bcfff897bd4c6b46d",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b3f8",
+      "batchNo": "MOB-8384-0001",
+      "qty": 684,
+      "value": 179334.48
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8bcfff897bd4c6b457",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 593,
+    "cost": 80347.18,
+    "_id": "6b323b8bcfff897bd4c6b46e",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b411",
+      "batchNo": "MOB-8384-0001",
+      "qty": 593,
+      "value": 80347.18
+     }
+    ]
+   },
+   {
+    "soLine": "6b323b8bcfff897bd4c6b458",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af91",
+     "code": "FG-5000",
+     "name": "Himalaya Pure Mustard Oil 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 68,
+    "cost": 89938.09,
+    "_id": "6b323b8bcfff897bd4c6b46f",
+    "lots": [
+     {
+      "layer": "6b323b8bcfff897bd4c6b42b",
+      "batchNo": "MOB-8384-0001",
+      "qty": 68,
+      "value": 89938.09
+     }
+    ]
+   }
+  ],
+  "cost": 349619.75,
+  "status": "delivered",
+  "createdAt": "2026-12-28T10:35:55.941Z",
+  "createdByName": "Bikash Mandal",
+  "stockDeducted": true,
+  "stockPolicy": "on_dispatch",
+  "deliveredOn": "2026-08-08T00:00:00.000Z",
+  "receivedBy": "Mahesh Sah"
+ }
+]

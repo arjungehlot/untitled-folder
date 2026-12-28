@@ -1,0 +1,342 @@
+[
+ {
+  "_id": "6b323b8acfff897bd4c6afa0",
+  "code": "CUS-0001",
+  "name": "Janaki Kirana Distributors",
+  "type": "distributor",
+  "contactPerson": "Mahesh Sah",
+  "phone": "+977 9801000100",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "creditLimit": 2700000,
+  "creditDays": 30,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.422Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa1",
+  "code": "CUS-0002",
+  "name": "Kathmandu Valley Foods",
+  "type": "distributor",
+  "contactPerson": "Rabin Shrestha",
+  "phone": "+977 9801000101",
+  "address": {
+   "city": "Kalimati",
+   "district": "Kathmandu"
+  },
+  "creditLimit": 3600000,
+  "creditDays": 30,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.424Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa2",
+  "code": "CUS-0003",
+  "name": "Pokhara Grocery Wholesale",
+  "type": "wholesaler",
+  "contactPerson": "Suman Gurung",
+  "phone": "+977 9801000102",
+  "address": {
+   "city": "Pokhara",
+   "district": "Kaski"
+  },
+  "creditLimit": 2100000,
+  "creditDays": 30,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.426Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa3",
+  "code": "CUS-0004",
+  "name": "Biratnagar Traders",
+  "type": "distributor",
+  "contactPerson": "Vivek Rathi",
+  "phone": "+977 9801000103",
+  "address": {
+   "city": "Biratnagar",
+   "district": "Morang"
+  },
+  "creditLimit": 2400000,
+  "creditDays": 30,
+  "outstanding": 438508.26,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.428Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa4",
+  "code": "CUS-0005",
+  "name": "Narayani Mart",
+  "type": "retailer",
+  "contactPerson": "Sita Poudel",
+  "phone": "+977 9801000104",
+  "address": {
+   "city": "Bharatpur",
+   "district": "Chitwan"
+  },
+  "creditLimit": 750000,
+  "creditDays": 15,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.430Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa5",
+  "code": "CUS-0006",
+  "name": "Mahendranagar Suppliers",
+  "type": "wholesaler",
+  "contactPerson": "Bishnu Bhatta",
+  "phone": "+977 9801000105",
+  "address": {
+   "city": "Mahendranagar",
+   "district": "Kanchanpur"
+  },
+  "creditLimit": 1200000,
+  "creditDays": 30,
+  "outstanding": 221570.4,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.431Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa6",
+  "code": "CUS-0007",
+  "name": "Lahan Khadya Bhandar",
+  "type": "wholesaler",
+  "contactPerson": "Arjun Yadav",
+  "phone": "+977 9801000106",
+  "address": {
+   "city": "Lahan",
+   "district": "Siraha"
+  },
+  "creditLimit": 1050000,
+  "creditDays": 30,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.434Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa7",
+  "code": "CUS-0008",
+  "name": "Butwal Super Store",
+  "type": "retailer",
+  "contactPerson": "Nabin Pandey",
+  "phone": "+977 9801000107",
+  "address": {
+   "city": "Butwal",
+   "district": "Rupandehi"
+  },
+  "creditLimit": 900000,
+  "creditDays": 15,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.437Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa8",
+  "code": "CUS-0009",
+  "name": "Mithila Pashu Dana Udhyog",
+  "type": "institution",
+  "contactPerson": "Ram Dev Yadav",
+  "phone": "+977 9801000108",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "creditLimit": 1500000,
+  "creditDays": 30,
+  "outstanding": 316800,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.439Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afa9",
+  "code": "CUS-0010",
+  "name": "Sunsari Dairy Cooperative",
+  "type": "institution",
+  "contactPerson": "Hari Rai",
+  "phone": "+977 9801000109",
+  "address": {
+   "city": "Itahari",
+   "district": "Sunsari"
+  },
+  "creditLimit": 1200000,
+  "creditDays": 30,
+  "outstanding": 136800,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.441Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afaa",
+  "code": "CUS-0011",
+  "name": "Bardibas Trade House",
+  "type": "wholesaler",
+  "contactPerson": "Krishna Karki",
+  "phone": "+977 9801000110",
+  "address": {
+   "city": "Bardibas",
+   "district": "Mahottari"
+  },
+  "creditLimit": 1050000,
+  "creditDays": 30,
+  "outstanding": 229679.28,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.443Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afab",
+  "code": "CUS-0012",
+  "name": "Jaleshwar General Store",
+  "type": "retailer",
+  "contactPerson": "Pappu Jha",
+  "phone": "+977 9801000111",
+  "address": {
+   "city": "Jaleshwar",
+   "district": "Mahottari"
+  },
+  "creditLimit": 450000,
+  "creditDays": 15,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.445Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afac",
+  "code": "CUS-0013",
+  "name": "Hotel Sita Palace",
+  "type": "institution",
+  "contactPerson": "Anil Mishra",
+  "phone": "+977 9801000112",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "creditLimit": 600000,
+  "creditDays": 30,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.447Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afad",
+  "code": "CUS-0014",
+  "name": "Dharan Kirana Pasal",
+  "type": "retailer",
+  "contactPerson": "Milan Limbu",
+  "phone": "+977 9801000113",
+  "address": {
+   "city": "Dharan",
+   "district": "Sunsari"
+  },
+  "creditLimit": 540000,
+  "creditDays": 15,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.449Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afae",
+  "code": "CUS-0015",
+  "name": "Nepalgunj Agencies",
+  "type": "distributor",
+  "contactPerson": "Imran Khan",
+  "phone": "+977 9801000114",
+  "address": {
+   "city": "Nepalgunj",
+   "district": "Banke"
+  },
+  "creditLimit": 1800000,
+  "creditDays": 30,
+  "outstanding": 201931.14,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.451Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afaf",
+  "code": "CUS-0016",
+  "name": "Hetauda Fresh Mart",
+  "type": "retailer",
+  "contactPerson": "Sarita Thapa",
+  "phone": "+977 9801000115",
+  "address": {
+   "city": "Hetauda",
+   "district": "Makwanpur"
+  },
+  "creditLimit": 600000,
+  "creditDays": 15,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.453Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afb0",
+  "code": "CUS-0017",
+  "name": "Rajbiraj Traders",
+  "type": "wholesaler",
+  "contactPerson": "Umesh Chaudhary",
+  "phone": "+977 9801000116",
+  "address": {
+   "city": "Rajbiraj",
+   "district": "Saptari"
+  },
+  "creditLimit": 900000,
+  "creditDays": 30,
+  "outstanding": 242977.17,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.455Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afb1",
+  "code": "CUS-0018",
+  "name": "Lalitpur Organic Store",
+  "type": "retailer",
+  "contactPerson": "Prerana Maharjan",
+  "phone": "+977 9801000117",
+  "address": {
+   "city": "Patan",
+   "district": "Lalitpur"
+  },
+  "creditLimit": 660000,
+  "creditDays": 15,
+  "outstanding": 177242.76,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.456Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afb2",
+  "code": "CUS-0019",
+  "name": "Birgunj Wholesale Hub",
+  "type": "distributor",
+  "contactPerson": "Deepak Kalwar",
+  "phone": "+977 9801000118",
+  "address": {
+   "city": "Birgunj",
+   "district": "Parsa"
+  },
+  "creditLimit": 2250000,
+  "creditDays": 30,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.459Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6afb3",
+  "code": "CUS-0020",
+  "name": "Gaushala Kirana Center",
+  "type": "retailer",
+  "contactPerson": "Sanjay Mahato",
+  "phone": "+977 9801000119",
+  "address": {
+   "city": "Gaushala",
+   "district": "Mahottari"
+  },
+  "creditLimit": 360000,
+  "creditDays": 15,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.460Z"
+ }
+]

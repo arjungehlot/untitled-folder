@@ -1,0 +1,966 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6bdee",
+  "no": "PI-8384-0017",
+  "supplierInvoiceNo": "002/6269",
+  "date": "2026-12-17T00:00:00.000Z",
+  "dueDate": "2027-01-01T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar"
+  },
+  "grn": {
+   "_id": "6b323b93cfff897bd4c6bdcd",
+   "no": "GRN-8384-0017"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af73",
+     "code": "RM-002",
+     "name": "Mustard Seed - Black",
+     "uom": "KG"
+    },
+    "qty": 4800,
+    "rate": 109,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 523200,
+    "discount": 0,
+    "amount": 523200,
+    "vat": 0,
+    "grnLine": "6b323b93cfff897bd4c6bdce",
+    "grnRate": 109,
+    "_id": "6b323b93cfff897bd4c6bdef"
+   }
+  ],
+  "subTotal": 523200,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 523200,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 523200,
+  "paid": 0,
+  "returned": 0,
+  "balance": 523200,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:03.267Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcfb",
+  "no": "PI-8384-0016",
+  "supplierInvoiceNo": "005/4030",
+  "date": "2026-12-04T00:00:00.000Z",
+  "dueDate": "2027-01-03T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9a",
+   "code": "SUP-005",
+   "name": "Dang Valley Oilseeds"
+  },
+  "grn": {
+   "_id": "6b323b92cfff897bd4c6bcb4",
+   "no": "GRN-8384-0016"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7782,
+    "rate": 121,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 941622,
+    "discount": 0,
+    "amount": 941622,
+    "vat": 0,
+    "grnLine": "6b323b92cfff897bd4c6bcb5",
+    "grnRate": 121,
+    "_id": "6b323b92cfff897bd4c6bcfc"
+   }
+  ],
+  "subTotal": 941622,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 941622,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 941622,
+  "paid": 0,
+  "returned": 0,
+  "balance": 941622,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.587Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc47",
+  "no": "PI-8384-0015",
+  "supplierInvoiceNo": "007/7932",
+  "date": "2026-11-22T00:00:00.000Z",
+  "dueDate": "2026-12-22T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9c",
+   "code": "SUP-007",
+   "name": "Terai Print & Pack"
+  },
+  "grn": {
+   "_id": "6b323b91cfff897bd4c6bc2e",
+   "no": "GRN-8384-0015"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qty": 15000,
+    "rate": 1.6,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 24000,
+    "discount": 0,
+    "amount": 24000,
+    "vat": 3120,
+    "grnLine": "6b323b91cfff897bd4c6bc2f",
+    "grnRate": 1.6,
+    "_id": "6b323b92cfff897bd4c6bc48"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qty": 15000,
+    "rate": 2.2,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 33000,
+    "discount": 0,
+    "amount": 33000,
+    "vat": 4290,
+    "grnLine": "6b323b91cfff897bd4c6bc30",
+    "grnRate": 2.2,
+    "_id": "6b323b92cfff897bd4c6bc49"
+   }
+  ],
+  "subTotal": 57000,
+  "discountTotal": 0,
+  "taxableAmount": 57000,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 7410,
+  "total": 64410,
+  "paid": 0,
+  "returned": 0,
+  "balance": 64410,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.035Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bc24",
+  "no": "PI-8384-0014",
+  "supplierInvoiceNo": "001/5483",
+  "date": "2026-11-20T00:00:00.000Z",
+  "dueDate": "2026-12-05T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "grn": {
+   "_id": "6b323b91cfff897bd4c6bbeb",
+   "no": "GRN-8384-0014"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7200,
+    "rate": 120,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 864000,
+    "discount": 0,
+    "amount": 864000,
+    "vat": 0,
+    "grnLine": "6b323b91cfff897bd4c6bbec",
+    "grnRate": 120,
+    "_id": "6b323b91cfff897bd4c6bc25"
+   }
+  ],
+  "subTotal": 864000,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 864000,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 864000,
+  "paid": 432000,
+  "returned": 0,
+  "balance": 432000,
+  "status": "partially_paid",
+  "createdAt": "2026-12-28T10:36:01.954Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6baff",
+  "no": "PI-8384-0013",
+  "supplierInvoiceNo": "004/5920",
+  "date": "2026-11-06T00:00:00.000Z",
+  "dueDate": "2026-11-13T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af99",
+   "code": "SUP-004",
+   "name": "Siraha Kisan Sahakari"
+  },
+  "grn": {
+   "_id": "6b323b91cfff897bd4c6baee",
+   "no": "GRN-8384-0013"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 6000,
+    "rate": 119.5,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 717000,
+    "discount": 0,
+    "amount": 717000,
+    "vat": 0,
+    "grnLine": "6b323b91cfff897bd4c6baef",
+    "grnRate": 119.5,
+    "_id": "6b323b91cfff897bd4c6bb00"
+   }
+  ],
+  "subTotal": 717000,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 717000,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 717000,
+  "paid": 717000,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:36:01.187Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba3e",
+  "no": "PI-8384-0012",
+  "supplierInvoiceNo": "003/6974",
+  "date": "2026-10-23T00:00:00.000Z",
+  "dueDate": "2026-11-22T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers"
+  },
+  "grn": {
+   "_id": "6b323b90cfff897bd4c6ba2d",
+   "no": "GRN-8384-0012"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7500,
+    "rate": 119,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 892500,
+    "discount": 0,
+    "amount": 892500,
+    "vat": 0,
+    "grnLine": "6b323b90cfff897bd4c6ba2e",
+    "grnRate": 119,
+    "_id": "6b323b90cfff897bd4c6ba3f"
+   }
+  ],
+  "subTotal": 892500,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 892500,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 892500,
+  "paid": 446250,
+  "returned": 0,
+  "balance": 446250,
+  "status": "partially_paid",
+  "createdAt": "2026-12-28T10:36:00.567Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b999",
+  "no": "PI-8384-0011",
+  "supplierInvoiceNo": "006/7246",
+  "date": "2026-10-18T00:00:00.000Z",
+  "dueDate": "2026-11-17T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9b",
+   "code": "SUP-006",
+   "name": "Birgunj Polymers"
+  },
+  "grn": {
+   "_id": "6b323b90cfff897bd4c6b974",
+   "no": "GRN-8384-0011"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af75",
+     "code": "PK-500",
+     "name": "PET Bottle 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 4500,
+    "rate": 9,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 40500,
+    "discount": 0,
+    "amount": 40500,
+    "vat": 5265,
+    "grnLine": "6b323b90cfff897bd4c6b975",
+    "grnRate": 9,
+    "_id": "6b323b90cfff897bd4c6b99a"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af76",
+     "code": "PK-1000",
+     "name": "PET Bottle 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 7500,
+    "rate": 14,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 105000,
+    "discount": 0,
+    "amount": 105000,
+    "vat": 13650,
+    "grnLine": "6b323b90cfff897bd4c6b976",
+    "grnRate": 14,
+    "_id": "6b323b90cfff897bd4c6b99b"
+   }
+  ],
+  "subTotal": 145500,
+  "discountTotal": 0,
+  "taxableAmount": 145500,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 18915,
+  "total": 164415,
+  "paid": 164415,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:36:00.126Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8ec",
+  "no": "PI-8384-0010",
+  "supplierInvoiceNo": "002/2732",
+  "date": "2026-10-09T00:00:00.000Z",
+  "dueDate": "2026-10-24T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar"
+  },
+  "grn": {
+   "_id": "6b323b8fcfff897bd4c6b8d2",
+   "no": "GRN-8384-0010"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7800,
+    "rate": 118,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 920400,
+    "discount": 0,
+    "amount": 920400,
+    "vat": 0,
+    "grnLine": "6b323b8fcfff897bd4c6b8d3",
+    "grnRate": 118,
+    "_id": "6b323b8fcfff897bd4c6b8ed"
+   }
+  ],
+  "subTotal": 920400,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 920400,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 920400,
+  "paid": 920400,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:59.660Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b811",
+  "no": "PI-8384-0009",
+  "supplierInvoiceNo": "005/4434",
+  "date": "2026-09-25T00:00:00.000Z",
+  "dueDate": "2026-10-25T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9a",
+   "code": "SUP-005",
+   "name": "Dang Valley Oilseeds"
+  },
+  "grn": {
+   "_id": "6b323b8ecfff897bd4c6b7d3",
+   "no": "GRN-8384-0009"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 7800,
+    "rate": 118,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 920400,
+    "discount": 0,
+    "amount": 920400,
+    "vat": 0,
+    "grnLine": "6b323b8ecfff897bd4c6b7d4",
+    "grnRate": 118,
+    "_id": "6b323b8ecfff897bd4c6b812"
+   }
+  ],
+  "subTotal": 920400,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 920400,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 920400,
+  "paid": 920400,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:58.985Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b6ea",
+  "no": "PI-8384-0008",
+  "supplierInvoiceNo": "001/1567",
+  "date": "2026-09-11T00:00:00.000Z",
+  "dueDate": "2026-09-26T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "grn": {
+   "_id": "6b323b8dcfff897bd4c6b69b",
+   "no": "GRN-8384-0008"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 8384,
+    "rate": 117,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 980928,
+    "discount": 0,
+    "amount": 980928,
+    "vat": 0,
+    "grnLine": "6b323b8dcfff897bd4c6b69c",
+    "grnRate": 117,
+    "_id": "6b323b8ecfff897bd4c6b6eb"
+   }
+  ],
+  "subTotal": 980928,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 980928,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 980928,
+  "paid": 980928,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:58.088Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b603",
+  "no": "PI-8384-0007",
+  "supplierInvoiceNo": "004/2993",
+  "date": "2026-08-28T00:00:00.000Z",
+  "dueDate": "2026-09-04T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af99",
+   "code": "SUP-004",
+   "name": "Siraha Kisan Sahakari"
+  },
+  "grn": {
+   "_id": "6b323b8dcfff897bd4c6b5cb",
+   "no": "GRN-8384-0007"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 6600,
+    "rate": 115,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 759000,
+    "discount": 0,
+    "amount": 759000,
+    "vat": 0,
+    "grnLine": "6b323b8dcfff897bd4c6b5cc",
+    "grnRate": 115,
+    "_id": "6b323b8dcfff897bd4c6b604"
+   }
+  ],
+  "subTotal": 759000,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 759000,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 759000,
+  "paid": 759000,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:57.269Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4f0",
+  "no": "PI-8384-0006",
+  "supplierInvoiceNo": "003/8280",
+  "date": "2026-08-14T00:00:00.000Z",
+  "dueDate": "2026-09-13T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers"
+  },
+  "grn": {
+   "_id": "6b323b8ccfff897bd4c6b4d6",
+   "no": "GRN-8384-0006"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 9000,
+    "rate": 116.5,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 1048500,
+    "discount": 0,
+    "amount": 1048500,
+    "vat": 0,
+    "grnLine": "6b323b8ccfff897bd4c6b4d7",
+    "grnRate": 116.5,
+    "_id": "6b323b8ccfff897bd4c6b4f1"
+   }
+  ],
+  "subTotal": 1048500,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 1048500,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 1048500,
+  "paid": 1048500,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:56.412Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3d2",
+  "no": "PI-8384-0005",
+  "supplierInvoiceNo": "002/9598",
+  "date": "2026-08-02T00:00:00.000Z",
+  "dueDate": "2026-08-17T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar"
+  },
+  "grn": {
+   "_id": "6b323b8bcfff897bd4c6b3a2",
+   "no": "GRN-8384-0005"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 8373,
+    "rate": 115,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 962895,
+    "discount": 0,
+    "amount": 962895,
+    "vat": 0,
+    "grnLine": "6b323b8bcfff897bd4c6b3a3",
+    "grnRate": 115,
+    "_id": "6b323b8bcfff897bd4c6b3d3"
+   }
+  ],
+  "subTotal": 962895,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 962895,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 962895,
+  "paid": 962895,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:55.384Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b395",
+  "no": "PI-8384-0004",
+  "supplierInvoiceNo": "007/5934",
+  "date": "2026-07-29T00:00:00.000Z",
+  "dueDate": "2026-08-28T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9c",
+   "code": "SUP-007",
+   "name": "Terai Print & Pack"
+  },
+  "grn": {
+   "_id": "6b323b8bcfff897bd4c6b365",
+   "no": "GRN-8384-0004"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "qty": 42000,
+    "rate": 1.6,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 67200,
+    "discount": 0,
+    "amount": 67200,
+    "vat": 8736,
+    "grnLine": "6b323b8bcfff897bd4c6b366",
+    "grnRate": 1.6,
+    "_id": "6b323b8bcfff897bd4c6b396"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "qty": 42000,
+    "rate": 2.2,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 92400,
+    "discount": 0,
+    "amount": 92400,
+    "vat": 12012,
+    "grnLine": "6b323b8bcfff897bd4c6b367",
+    "grnRate": 2.2,
+    "_id": "6b323b8bcfff897bd4c6b397"
+   }
+  ],
+  "subTotal": 159600,
+  "discountTotal": 0,
+  "taxableAmount": 159600,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 20748,
+  "total": 180348,
+  "paid": 180348,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:55.185Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b37e",
+  "no": "PI-8384-0003",
+  "supplierInvoiceNo": "008/1841",
+  "date": "2026-07-28T00:00:00.000Z",
+  "dueDate": "2026-08-18T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9d",
+   "code": "SUP-008",
+   "name": "Hetauda Plastic Udhyog"
+  },
+  "grn": {
+   "_id": "6b323b8acfff897bd4c6b339",
+   "no": "GRN-8384-0003"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af77",
+     "code": "PK-2000",
+     "name": "HDPE Jar 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 3600,
+    "rate": 32,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 115200,
+    "discount": 0,
+    "amount": 115200,
+    "vat": 14976,
+    "grnLine": "6b323b8acfff897bd4c6b33a",
+    "grnRate": 32,
+    "_id": "6b323b8bcfff897bd4c6b37f"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af78",
+     "code": "PK-5000",
+     "name": "HDPE Jar 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 2400,
+    "rate": 68,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 163200,
+    "discount": 0,
+    "amount": 163200,
+    "vat": 21216,
+    "grnLine": "6b323b8acfff897bd4c6b33b",
+    "grnRate": 68,
+    "_id": "6b323b8bcfff897bd4c6b380"
+   }
+  ],
+  "subTotal": 278400,
+  "discountTotal": 0,
+  "taxableAmount": 278400,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 36192,
+  "total": 314592,
+  "paid": 314592,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:55.121Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b353",
+  "no": "PI-8384-0002",
+  "supplierInvoiceNo": "006/7476",
+  "date": "2026-07-27T00:00:00.000Z",
+  "dueDate": "2026-08-26T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9b",
+   "code": "SUP-006",
+   "name": "Birgunj Polymers"
+  },
+  "grn": {
+   "_id": "6b323b8acfff897bd4c6b30e",
+   "no": "GRN-8384-0002"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af74",
+     "code": "PK-250",
+     "name": "PET Bottle 250 ML",
+     "uom": "PCS"
+    },
+    "qty": 12000,
+    "rate": 6.5,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 78000,
+    "discount": 0,
+    "amount": 78000,
+    "vat": 10140,
+    "grnLine": "6b323b8acfff897bd4c6b30f",
+    "grnRate": 6.5,
+    "_id": "6b323b8bcfff897bd4c6b354"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af75",
+     "code": "PK-500",
+     "name": "PET Bottle 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 13500,
+    "rate": 9,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 121500,
+    "discount": 0,
+    "amount": 121500,
+    "vat": 15795,
+    "grnLine": "6b323b8acfff897bd4c6b310",
+    "grnRate": 9,
+    "_id": "6b323b8bcfff897bd4c6b355"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af76",
+     "code": "PK-1000",
+     "name": "PET Bottle 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 18000,
+    "rate": 14,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 252000,
+    "discount": 0,
+    "amount": 252000,
+    "vat": 32760,
+    "grnLine": "6b323b8acfff897bd4c6b311",
+    "grnRate": 14,
+    "_id": "6b323b8bcfff897bd4c6b356"
+   }
+  ],
+  "subTotal": 451500,
+  "discountTotal": 0,
+  "taxableAmount": 451500,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 58695,
+  "total": 510195,
+  "paid": 510195,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:55.037Z",
+  "createdByName": "Anita Jha"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b303",
+  "no": "PI-8384-0001",
+  "supplierInvoiceNo": "001/1033",
+  "date": "2026-07-25T00:00:00.000Z",
+  "dueDate": "2026-08-09T00:00:00.000Z",
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "grn": {
+   "_id": "6b323b8acfff897bd4c6b2da",
+   "no": "GRN-8384-0001"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "qty": 9589,
+    "rate": 114,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 1093146,
+    "discount": 0,
+    "amount": 1093146,
+    "vat": 0,
+    "grnLine": "6b323b8acfff897bd4c6b2db",
+    "grnRate": 114,
+    "_id": "6b323b8acfff897bd4c6b304"
+   }
+  ],
+  "subTotal": 1093146,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 1093146,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 1093146,
+  "paid": 1093146,
+  "returned": 0,
+  "balance": 0,
+  "status": "paid",
+  "createdAt": "2026-12-28T10:35:54.854Z",
+  "createdByName": "Anita Jha"
+ }
+]

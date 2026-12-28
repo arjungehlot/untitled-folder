@@ -1,0 +1,25 @@
+[
+ {
+  "_id": "6b323b92cfff897bd4c6bc8d",
+  "no": "ADJ-8384-0001",
+  "date": "2026-11-28T00:00:00.000Z",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7a",
+   "code": "PK-LBL",
+   "name": "Printed Label Set",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "direction": "decrease",
+  "qty": 60,
+  "unitCost": 0,
+  "reason": "Water-damaged labels",
+  "value": 132,
+  "status": "posted",
+  "createdAt": "2026-12-28T10:36:02.213Z",
+  "createdByName": "Sunil Yadav"
+ }
+]

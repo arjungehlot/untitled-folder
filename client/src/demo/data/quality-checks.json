@@ -1,0 +1,418 @@
+[
+ {
+  "_id": "6b323b92cfff897bd4c6bd25",
+  "no": "QC-8384-0008",
+  "date": "2026-12-06T00:00:00.000Z",
+  "stage": "bulk_oil",
+  "refId": "6b323b92cfff897bd4c6bd03",
+  "refNo": "MOB-8384-0008",
+  "batchNo": "MOB-8384-0008",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "inspector": "Sabita Chaudhary",
+  "parameters": [
+   {
+    "name": "Acid value",
+    "value": 1.75,
+    "min": 0,
+    "max": 6,
+    "unit": "mg KOH/g",
+    "ok": true
+   },
+   {
+    "name": "Moisture",
+    "value": 0.08,
+    "min": 0,
+    "max": 0.25,
+    "unit": "%",
+    "ok": true
+   },
+   {
+    "name": "Refractive index at 40 C",
+    "value": 1.4656,
+    "min": 1.4646,
+    "max": 1.4662,
+    "unit": "",
+    "ok": true
+   },
+   {
+    "name": "Iodine value",
+    "value": 106.7,
+    "min": 96,
+    "max": 112,
+    "unit": "",
+    "ok": true
+   }
+  ],
+  "appearance": "Clear, golden, typical pungent aroma",
+  "result": "passed",
+  "createdAt": "2026-12-28T10:36:02.707Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb73",
+  "no": "QC-8384-0007",
+  "date": "2026-11-12T00:00:00.000Z",
+  "stage": "bulk_oil",
+  "refId": "6b323b91cfff897bd4c6bb50",
+  "refNo": "MOB-8384-0007",
+  "batchNo": "MOB-8384-0007",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "inspector": "Sabita Chaudhary",
+  "parameters": [
+   {
+    "name": "Acid value",
+    "value": 2.08,
+    "min": 0,
+    "max": 6,
+    "unit": "mg KOH/g",
+    "ok": true
+   },
+   {
+    "name": "Moisture",
+    "value": 0.13,
+    "min": 0,
+    "max": 0.25,
+    "unit": "%",
+    "ok": true
+   },
+   {
+    "name": "Refractive index at 40 C",
+    "value": 1.4652,
+    "min": 1.4646,
+    "max": 1.4662,
+    "unit": "",
+    "ok": true
+   },
+   {
+    "name": "Iodine value",
+    "value": 106.8,
+    "min": 96,
+    "max": 112,
+    "unit": "",
+    "ok": true
+   }
+  ],
+  "appearance": "Clear, golden, typical pungent aroma",
+  "result": "passed",
+  "createdAt": "2026-12-28T10:36:01.490Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9c6",
+  "no": "QC-8384-0006",
+  "date": "2026-10-19T00:00:00.000Z",
+  "stage": "bulk_oil",
+  "refId": "6b323b90cfff897bd4c6b98b",
+  "refNo": "MOB-8384-0006",
+  "batchNo": "MOB-8384-0006",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "inspector": "Sabita Chaudhary",
+  "parameters": [
+   {
+    "name": "Acid value",
+    "value": 3.05,
+    "min": 0,
+    "max": 6,
+    "unit": "mg KOH/g",
+    "ok": true
+   },
+   {
+    "name": "Moisture",
+    "value": 0.15,
+    "min": 0,
+    "max": 0.25,
+    "unit": "%",
+    "ok": true
+   },
+   {
+    "name": "Refractive index at 40 C",
+    "value": 1.4658,
+    "min": 1.4646,
+    "max": 1.4662,
+    "unit": "",
+    "ok": true
+   },
+   {
+    "name": "Iodine value",
+    "value": 102.2,
+    "min": 96,
+    "max": 112,
+    "unit": "",
+    "ok": true
+   }
+  ],
+  "appearance": "Clear, golden, typical pungent aroma",
+  "result": "passed",
+  "createdAt": "2026-12-28T10:36:00.256Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b86d",
+  "no": "QC-8384-0005",
+  "date": "2026-10-03T00:00:00.000Z",
+  "stage": "bulk_oil",
+  "refId": "6b323b8fcfff897bd4c6b847",
+  "refNo": "MOB-8384-0005",
+  "batchNo": "MOB-8384-0005",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "inspector": "Sabita Chaudhary",
+  "parameters": [
+   {
+    "name": "Acid value",
+    "value": 2.97,
+    "min": 0,
+    "max": 6,
+    "unit": "mg KOH/g",
+    "ok": true
+   },
+   {
+    "name": "Moisture",
+    "value": 0.16,
+    "min": 0,
+    "max": 0.25,
+    "unit": "%",
+    "ok": true
+   },
+   {
+    "name": "Refractive index at 40 C",
+    "value": 1.4652,
+    "min": 1.4646,
+    "max": 1.4662,
+    "unit": "",
+    "ok": true
+   },
+   {
+    "name": "Iodine value",
+    "value": 102.8,
+    "min": 96,
+    "max": 112,
+    "unit": "",
+    "ok": true
+   }
+  ],
+  "appearance": "Clear, golden, typical pungent aroma",
+  "result": "passed",
+  "createdAt": "2026-12-28T10:35:59.278Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b743",
+  "no": "QC-8384-0004",
+  "date": "2026-09-18T00:00:00.000Z",
+  "stage": "bulk_oil",
+  "refId": "6b323b8ecfff897bd4c6b729",
+  "refNo": "MOB-8384-0004",
+  "batchNo": "MOB-8384-0004",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "inspector": "Sabita Chaudhary",
+  "parameters": [
+   {
+    "name": "Acid value",
+    "value": 2.97,
+    "min": 0,
+    "max": 6,
+    "unit": "mg KOH/g",
+    "ok": true
+   },
+   {
+    "name": "Moisture",
+    "value": 0.16,
+    "min": 0,
+    "max": 0.25,
+    "unit": "%",
+    "ok": true
+   },
+   {
+    "name": "Refractive index at 40 C",
+    "value": 1.4655,
+    "min": 1.4646,
+    "max": 1.4662,
+    "unit": "",
+    "ok": true
+   },
+   {
+    "name": "Iodine value",
+    "value": 105,
+    "min": 96,
+    "max": 112,
+    "unit": "",
+    "ok": true
+   }
+  ],
+  "appearance": "Clear, golden, typical pungent aroma",
+  "result": "passed",
+  "createdAt": "2026-12-28T10:35:58.411Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b632",
+  "no": "QC-8384-0003",
+  "date": "2026-09-03T00:00:00.000Z",
+  "stage": "bulk_oil",
+  "refId": "6b323b8dcfff897bd4c6b614",
+  "refNo": "MOB-8384-0003",
+  "batchNo": "MOB-8384-0003",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "inspector": "Sabita Chaudhary",
+  "parameters": [
+   {
+    "name": "Acid value",
+    "value": 2.56,
+    "min": 0,
+    "max": 6,
+    "unit": "mg KOH/g",
+    "ok": true
+   },
+   {
+    "name": "Moisture",
+    "value": 0.07,
+    "min": 0,
+    "max": 0.25,
+    "unit": "%",
+    "ok": true
+   },
+   {
+    "name": "Refractive index at 40 C",
+    "value": 1.4652,
+    "min": 1.4646,
+    "max": 1.4662,
+    "unit": "",
+    "ok": true
+   },
+   {
+    "name": "Iodine value",
+    "value": 103.4,
+    "min": 96,
+    "max": 112,
+    "unit": "",
+    "ok": true
+   }
+  ],
+  "appearance": "Clear, golden, typical pungent aroma",
+  "result": "passed",
+  "createdAt": "2026-12-28T10:35:57.446Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b512",
+  "no": "QC-8384-0002",
+  "date": "2026-08-18T00:00:00.000Z",
+  "stage": "bulk_oil",
+  "refId": "6b323b8ccfff897bd4c6b4f8",
+  "refNo": "MOB-8384-0002",
+  "batchNo": "MOB-8384-0002",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "inspector": "Sabita Chaudhary",
+  "parameters": [
+   {
+    "name": "Acid value",
+    "value": 2.65,
+    "min": 0,
+    "max": 6,
+    "unit": "mg KOH/g",
+    "ok": true
+   },
+   {
+    "name": "Moisture",
+    "value": 0.1,
+    "min": 0,
+    "max": 0.25,
+    "unit": "%",
+    "ok": true
+   },
+   {
+    "name": "Refractive index at 40 C",
+    "value": 1.4655,
+    "min": 1.4646,
+    "max": 1.4662,
+    "unit": "",
+    "ok": true
+   },
+   {
+    "name": "Iodine value",
+    "value": 106.6,
+    "min": 96,
+    "max": 112,
+    "unit": "",
+    "ok": true
+   }
+  ],
+  "appearance": "Clear, golden, typical pungent aroma",
+  "result": "passed",
+  "createdAt": "2026-12-28T10:35:56.536Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3dd",
+  "no": "QC-8384-0001",
+  "date": "2026-08-02T00:00:00.000Z",
+  "stage": "bulk_oil",
+  "refId": "6b323b8bcfff897bd4c6b3b2",
+  "refNo": "MOB-8384-0001",
+  "batchNo": "MOB-8384-0001",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "inspector": "Sabita Chaudhary",
+  "parameters": [
+   {
+    "name": "Acid value",
+    "value": 1.3,
+    "min": 0,
+    "max": 6,
+    "unit": "mg KOH/g",
+    "ok": true
+   },
+   {
+    "name": "Moisture",
+    "value": 0.15,
+    "min": 0,
+    "max": 0.25,
+    "unit": "%",
+    "ok": true
+   },
+   {
+    "name": "Refractive index at 40 C",
+    "value": 1.4652,
+    "min": 1.4646,
+    "max": 1.4662,
+    "unit": "",
+    "ok": true
+   },
+   {
+    "name": "Iodine value",
+    "value": 102,
+    "min": 96,
+    "max": 112,
+    "unit": "",
+    "ok": true
+   }
+  ],
+  "appearance": "Clear, golden, typical pungent aroma",
+  "result": "passed",
+  "createdAt": "2026-12-28T10:35:55.419Z",
+  "createdByName": "Sunil Yadav"
+ }
+]

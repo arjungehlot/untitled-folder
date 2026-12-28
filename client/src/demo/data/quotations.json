@@ -1,0 +1,477 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6be25",
+  "no": "QT-8384-0007",
+  "date": "2026-12-19T00:00:00.000Z",
+  "validUntil": "2027-01-03T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa5",
+   "code": "CUS-0006",
+   "name": "Mahendranagar Suppliers",
+   "phone": "+977 9801000105"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 456,
+    "rate": 338,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 154128,
+    "discount": 0,
+    "amount": 154128,
+    "vat": 20036.64,
+    "_id": "6b323b93cfff897bd4c6be26"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7d",
+     "code": "FG-250",
+     "name": "Himalaya Pure Mustard Oil 250 ML",
+     "uom": "PCS"
+    },
+    "qty": 456,
+    "rate": 92,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 41952,
+    "discount": 0,
+    "amount": 41952,
+    "vat": 5453.76,
+    "_id": "6b323b93cfff897bd4c6be27"
+   }
+  ],
+  "subTotal": 196080,
+  "discountTotal": 0,
+  "taxableAmount": 196080,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 25490.4,
+  "total": 221570.4,
+  "terms": "Prices are ex-factory, Janakpur.",
+  "status": "converted",
+  "createdAt": "2026-12-28T10:36:03.406Z",
+  "createdByName": "Bikash Mandal",
+  "salesOrder": {
+   "_id": "6b323b93cfff897bd4c6be2e",
+   "no": "SO-8384-0019"
+  }
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcc4",
+  "no": "QT-8384-0006",
+  "date": "2026-11-29T00:00:00.000Z",
+  "validUntil": "2026-12-14T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afb0",
+   "code": "CUS-0017",
+   "name": "Rajbiraj Traders",
+   "phone": "+977 9801000116"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af8c",
+     "code": "FG-2000",
+     "name": "Himalaya Pure Mustard Oil 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 205,
+    "rate": 668,
+    "discountPct": 1,
+    "taxable": true,
+    "gross": 136940,
+    "discount": 1369.4,
+    "amount": 135570.6,
+    "vat": 17624.18,
+    "_id": "6b323b92cfff897bd4c6bcc5"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 456,
+    "rate": 176,
+    "discountPct": 1,
+    "taxable": true,
+    "gross": 80256,
+    "discount": 802.56,
+    "amount": 79453.44,
+    "vat": 10328.95,
+    "_id": "6b323b92cfff897bd4c6bcc6"
+   }
+  ],
+  "subTotal": 217196,
+  "discountTotal": 2171.96,
+  "taxableAmount": 215024.04,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 27953.13,
+  "total": 242977.17,
+  "terms": "Prices are ex-factory, Janakpur.",
+  "status": "converted",
+  "createdAt": "2026-12-28T10:36:02.433Z",
+  "createdByName": "Bikash Mandal",
+  "salesOrder": {
+   "_id": "6b323b92cfff897bd4c6bccd",
+   "no": "SO-8384-0016"
+  }
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb10",
+  "no": "QT-8384-0005",
+  "date": "2026-11-05T00:00:00.000Z",
+  "validUntil": "2026-11-20T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afae",
+   "code": "CUS-0015",
+   "name": "Nepalgunj Agencies",
+   "phone": "+977 9801000114"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 547,
+    "rate": 338,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 184886,
+    "discount": 3697.72,
+    "amount": 181188.28,
+    "vat": 23554.48,
+    "_id": "6b323b91cfff897bd4c6bb11"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 593,
+    "rate": 176,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 104368,
+    "discount": 2087.36,
+    "amount": 102280.64,
+    "vat": 13296.48,
+    "_id": "6b323b91cfff897bd4c6bb12"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af91",
+     "code": "FG-5000",
+     "name": "Himalaya Pure Mustard Oil 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 46,
+    "rate": 1640,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 75440,
+    "discount": 1508.8,
+    "amount": 73931.2,
+    "vat": 9611.06,
+    "_id": "6b323b91cfff897bd4c6bb13"
+   }
+  ],
+  "subTotal": 364694,
+  "discountTotal": 7293.88,
+  "taxableAmount": 357400.12,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 46462.02,
+  "total": 403862.14,
+  "terms": "Prices are ex-factory, Janakpur.",
+  "status": "converted",
+  "createdAt": "2026-12-28T10:36:01.249Z",
+  "createdByName": "Bikash Mandal",
+  "salesOrder": {
+   "_id": "6b323b91cfff897bd4c6bb1c",
+   "no": "SO-8384-0013"
+  }
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b936",
+  "no": "QT-8384-0004",
+  "date": "2026-10-10T00:00:00.000Z",
+  "validUntil": "2026-10-25T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa7",
+   "code": "CUS-0008",
+   "name": "Butwal Super Store",
+   "phone": "+977 9801000107"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 502,
+    "rate": 176,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 88352,
+    "discount": 0,
+    "amount": 88352,
+    "vat": 11485.76,
+    "_id": "6b323b8fcfff897bd4c6b937"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 205,
+    "rate": 338,
+    "discountPct": 0,
+    "taxable": true,
+    "gross": 69290,
+    "discount": 0,
+    "amount": 69290,
+    "vat": 9007.7,
+    "_id": "6b323b8fcfff897bd4c6b938"
+   }
+  ],
+  "subTotal": 157642,
+  "discountTotal": 0,
+  "taxableAmount": 157642,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 20493.46,
+  "total": 178135.46,
+  "terms": "Prices are ex-factory, Janakpur.",
+  "status": "converted",
+  "createdAt": "2026-12-28T10:35:59.873Z",
+  "createdByName": "Bikash Mandal",
+  "salesOrder": {
+   "_id": "6b323b8fcfff897bd4c6b93f",
+   "no": "SO-8384-0010"
+  }
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7bd",
+  "no": "QT-8384-0003",
+  "date": "2026-09-19T00:00:00.000Z",
+  "validUntil": "2026-10-04T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa2",
+   "code": "CUS-0003",
+   "name": "Pokhara Grocery Wholesale",
+   "phone": "+977 9801000102"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 866,
+    "rate": 338,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 292708,
+    "discount": 5854.16,
+    "amount": 286853.84,
+    "vat": 37291,
+    "_id": "6b323b8ecfff897bd4c6b7be"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af8c",
+     "code": "FG-2000",
+     "name": "Himalaya Pure Mustard Oil 2 Litre",
+     "uom": "PCS"
+    },
+    "qty": 274,
+    "rate": 668,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 183032,
+    "discount": 3660.64,
+    "amount": 179371.36,
+    "vat": 23318.28,
+    "_id": "6b323b8ecfff897bd4c6b7bf"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 410,
+    "rate": 176,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 72160,
+    "discount": 1443.2,
+    "amount": 70716.8,
+    "vat": 9193.18,
+    "_id": "6b323b8ecfff897bd4c6b7c0"
+   }
+  ],
+  "subTotal": 547900,
+  "discountTotal": 10958,
+  "taxableAmount": 536942,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 69802.46,
+  "total": 606744.46,
+  "terms": "Prices are ex-factory, Janakpur.",
+  "status": "converted",
+  "createdAt": "2026-12-28T10:35:58.787Z",
+  "createdByName": "Bikash Mandal",
+  "salesOrder": {
+   "_id": "6b323b8ecfff897bd4c6b7c9",
+   "no": "SO-8384-0007"
+  }
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5e1",
+  "no": "QT-8384-0002",
+  "date": "2026-08-23T00:00:00.000Z",
+  "validUntil": "2026-09-07T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa9",
+   "code": "CUS-0010",
+   "name": "Sunsari Dairy Cooperative",
+   "phone": "+977 9801000109"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7c",
+     "code": "CK-001",
+     "name": "Mustard Cake",
+     "uom": "KG"
+    },
+    "qty": 4500,
+    "rate": 48,
+    "discountPct": 0,
+    "taxable": false,
+    "gross": 216000,
+    "discount": 0,
+    "amount": 216000,
+    "vat": 0,
+    "_id": "6b323b8dcfff897bd4c6b5e2"
+   }
+  ],
+  "subTotal": 216000,
+  "discountTotal": 0,
+  "taxableAmount": 0,
+  "nonTaxableAmount": 216000,
+  "vatRate": 13,
+  "vatAmount": 0,
+  "total": 216000,
+  "terms": "Prices are ex-factory, Janakpur.",
+  "status": "converted",
+  "createdAt": "2026-12-28T10:35:57.143Z",
+  "createdByName": "Bikash Mandal",
+  "salesOrder": {
+   "_id": "6b323b8dcfff897bd4c6b5e7",
+   "no": "SO-8384-0004"
+  }
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b449",
+  "no": "QT-8384-0001",
+  "date": "2026-08-03T00:00:00.000Z",
+  "validUntil": "2026-08-18T00:00:00.000Z",
+  "customer": {
+   "_id": "6b323b8acfff897bd4c6afa0",
+   "code": "CUS-0001",
+   "name": "Janaki Kirana Distributors",
+   "phone": "+977 9801000100"
+  },
+  "lines": [
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af87",
+     "code": "FG-1000",
+     "name": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS"
+    },
+    "qty": 684,
+    "rate": 338,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 231192,
+    "discount": 4623.84,
+    "amount": 226568.16,
+    "vat": 29453.86,
+    "_id": "6b323b8bcfff897bd4c6b44a"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af82",
+     "code": "FG-500",
+     "name": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS"
+    },
+    "qty": 593,
+    "rate": 176,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 104368,
+    "discount": 2087.36,
+    "amount": 102280.64,
+    "vat": 13296.48,
+    "_id": "6b323b8bcfff897bd4c6b44b"
+   },
+   {
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af91",
+     "code": "FG-5000",
+     "name": "Himalaya Pure Mustard Oil 5 Litre",
+     "uom": "PCS"
+    },
+    "qty": 68,
+    "rate": 1640,
+    "discountPct": 2,
+    "taxable": true,
+    "gross": 111520,
+    "discount": 2230.4,
+    "amount": 109289.6,
+    "vat": 14207.65,
+    "_id": "6b323b8bcfff897bd4c6b44c"
+   }
+  ],
+  "subTotal": 447080,
+  "discountTotal": 8941.6,
+  "taxableAmount": 438138.4,
+  "nonTaxableAmount": 0,
+  "vatRate": 13,
+  "vatAmount": 56957.99,
+  "total": 495096.39,
+  "terms": "Prices are ex-factory, Janakpur.",
+  "status": "converted",
+  "createdAt": "2026-12-28T10:35:55.821Z",
+  "createdByName": "Bikash Mandal",
+  "salesOrder": {
+   "_id": "6b323b8bcfff897bd4c6b455",
+   "no": "SO-8384-0001"
+  }
+ }
+]

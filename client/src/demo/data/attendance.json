@@ -1,0 +1,3569 @@
+[
+ {
+  "_id": "6b323b8acfff897bd4c6b2cc",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2cb",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2ca",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c9",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c8",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c7",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c6",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c5",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c4",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c3",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c2",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c1",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-28T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.679Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2c0",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2bf",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2be",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2bd",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2bc",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2bb",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2ba",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b9",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b8",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b7",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b6",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b5",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-27T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.677Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b4",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.675Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b3",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.675Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b2",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.675Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b1",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.675Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2b0",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.675Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2af",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.674Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2ae",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.674Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2ad",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.674Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2ac",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.674Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2ab",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.674Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2aa",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.674Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a9",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-25T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.674Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a8",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a7",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a6",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a5",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a4",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a3",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a2",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a1",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2a0",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b29f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b29e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b29d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-24T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.670Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b29c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b29b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b29a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b299",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b298",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b297",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b296",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b295",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b294",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b293",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b292",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b291",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-23T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.666Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b290",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b28f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b28e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b28d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b28c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b28b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b28a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b289",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b288",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b287",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b286",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b285",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-22T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.664Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b284",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b283",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b282",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b281",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b280",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b27f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b27e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b27d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b27c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b27b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b27a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b279",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-21T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.661Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b278",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b277",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b276",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b275",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b274",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b273",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b272",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b271",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b270",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b26f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b26e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b26d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-20T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.658Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b26c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b26b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b26a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b269",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b268",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b267",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b266",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b265",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b264",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b263",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b262",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b261",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-18T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.655Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b260",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b25f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b25e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b25d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b25c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b25b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b25a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b259",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b258",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b257",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b256",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b255",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-17T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.652Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b254",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b253",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b252",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b251",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b250",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b24f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b24e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b24d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b24c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b24b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b24a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b249",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-16T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.650Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b248",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b247",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b246",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b245",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b244",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b243",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b242",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b241",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b240",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b23f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b23e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b23d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-15T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.647Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b23c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b23b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b23a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b239",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b238",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b237",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b236",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b235",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b234",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b233",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b232",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b231",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-14T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.642Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b230",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b22f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b22e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b22d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b22c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b22b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b22a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b229",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b228",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b227",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b226",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b225",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-13T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.640Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b224",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.638Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b223",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.638Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b222",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.638Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b221",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.638Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b220",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.638Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b21f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.638Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b21e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.637Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b21d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.637Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b21c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.637Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b21b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.637Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b21a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.637Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b219",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-11T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.637Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b218",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.635Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b217",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.635Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b216",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.635Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b215",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.635Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b214",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.635Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b213",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.635Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b212",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.635Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b211",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.634Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b210",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.634Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b20f",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.634Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b20e",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.634Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b20d",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-10T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.634Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b20c",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b20b",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b20a",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b209",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b208",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b207",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b206",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b205",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b204",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b203",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b202",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b201",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-09T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.632Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b200",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1ff",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1fe",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1fd",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1fc",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1fb",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1fa",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "absent",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f9",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f8",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f7",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f6",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f5",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.630Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f4",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f3",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f2",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f1",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1f0",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1ef",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1ee",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1ed",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1ec",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1eb",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1ea",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e9",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-07T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.627Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e8",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afc0",
+   "code": "EMP-012",
+   "name": "Raju Khatwe",
+   "department": "store"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e7",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbf",
+   "code": "EMP-011",
+   "name": "Hari Narayan Thakur",
+   "department": "store"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e6",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbe",
+   "code": "EMP-010",
+   "name": "Mina Kumari Ram",
+   "department": "packaging"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e5",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbd",
+   "code": "EMP-009",
+   "name": "Gita Devi Sah",
+   "department": "packaging"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e4",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbc",
+   "code": "EMP-008",
+   "name": "Sabita Chaudhary",
+   "department": "quality"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e3",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afbb",
+   "code": "EMP-007",
+   "name": "Kamal Das",
+   "department": "production"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e2",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan",
+   "department": "production"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e1",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb9",
+   "code": "EMP-005",
+   "name": "Rajesh Mahara",
+   "department": "production"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1e0",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb8",
+   "code": "EMP-004",
+   "name": "Priya Karna",
+   "department": "marketing"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1df",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb7",
+   "code": "EMP-003",
+   "name": "Bikash Mandal",
+   "department": "sales"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1de",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb6",
+   "code": "EMP-002",
+   "name": "Anita Jha",
+   "department": "accounts"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "present",
+  "checkIn": "08:00",
+  "checkOut": "17:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b1dd",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "code": "EMP-001",
+   "name": "Sunil Yadav",
+   "department": "production"
+  },
+  "date": "2026-12-06T00:00:00.000Z",
+  "status": "half_day",
+  "checkIn": "08:00",
+  "overtimeHours": 0,
+  "createdAt": "2026-12-28T10:35:54.624Z"
+ }
+]

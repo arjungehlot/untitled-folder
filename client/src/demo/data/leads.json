@@ -1,0 +1,114 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6bee8",
+  "no": "LD-8384-0006",
+  "name": "Md. Aslam",
+  "business": "Aslam Stores",
+  "phone": "+977 9803000100",
+  "city": "Rautahat",
+  "source": "field_visit",
+  "interest": "1 Litre and 5 Litre packs",
+  "expectedValue": 30000,
+  "followUpOn": "2026-12-18T00:00:00.000Z",
+  "assignedTo": "Bikash Mandal",
+  "status": "lost",
+  "createdAt": "2026-12-28T10:36:03.911Z",
+  "createdByName": "Priya Karna"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bee7",
+  "no": "LD-8384-0005",
+  "name": "Sushila Tamang",
+  "business": "Himal Cafe",
+  "phone": "+977 9803000100",
+  "city": "Dhulikhel",
+  "source": "referral",
+  "interest": "1 Litre and 5 Litre packs",
+  "expectedValue": 40000,
+  "followUpOn": "2026-12-31T00:00:00.000Z",
+  "assignedTo": "Bikash Mandal",
+  "status": "contacted",
+  "createdAt": "2026-12-28T10:36:03.909Z",
+  "createdByName": "Priya Karna"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bee6",
+  "no": "LD-8384-0004",
+  "name": "Ajay Singh",
+  "business": "Singh Traders",
+  "phone": "+977 9803000100",
+  "city": "Gaur",
+  "source": "event",
+  "campaign": {
+   "_id": "6b323b93cfff897bd4c6bee1",
+   "name": "Janakpur Haat Sampling"
+  },
+  "interest": "1 Litre and 5 Litre packs",
+  "expectedValue": 120000,
+  "followUpOn": "2026-12-28T00:00:00.000Z",
+  "assignedTo": "Bikash Mandal",
+  "status": "new",
+  "createdAt": "2026-12-28T10:36:03.907Z",
+  "createdByName": "Priya Karna"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bee5",
+  "no": "LD-8384-0003",
+  "name": "Tek Bahadur Magar",
+  "business": "Magar Store",
+  "phone": "+977 9803000100",
+  "city": "Tansen",
+  "source": "tiktok",
+  "campaign": {
+   "_id": "6b323b93cfff897bd4c6bedf",
+   "name": "Tihar Purity Reels"
+  },
+  "interest": "1 Litre and 5 Litre packs",
+  "expectedValue": 75000,
+  "followUpOn": "2026-12-30T00:00:00.000Z",
+  "assignedTo": "Bikash Mandal",
+  "status": "qualified",
+  "createdAt": "2026-12-28T10:36:03.906Z",
+  "createdByName": "Priya Karna"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bee4",
+  "no": "LD-8384-0002",
+  "name": "Rita Basnet",
+  "business": "Basnet Mart",
+  "phone": "+977 9803000100",
+  "city": "Bhaktapur",
+  "source": "instagram",
+  "campaign": {
+   "_id": "6b323b93cfff897bd4c6bee0",
+   "name": "Winter Kitchen Recipes"
+  },
+  "interest": "1 Litre and 5 Litre packs",
+  "expectedValue": 90000,
+  "followUpOn": "2026-12-28T00:00:00.000Z",
+  "assignedTo": "Bikash Mandal",
+  "status": "contacted",
+  "createdAt": "2026-12-28T10:36:03.904Z",
+  "createdByName": "Priya Karna"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bee3",
+  "no": "LD-8384-0001",
+  "name": "Ganesh Shah",
+  "business": "Shah Kirana",
+  "phone": "+977 9803000100",
+  "city": "Kalaiya",
+  "source": "facebook",
+  "campaign": {
+   "_id": "6b323b93cfff897bd4c6bee0",
+   "name": "Winter Kitchen Recipes"
+  },
+  "interest": "1 Litre and 5 Litre packs",
+  "expectedValue": 60000,
+  "followUpOn": "2026-12-29T00:00:00.000Z",
+  "assignedTo": "Bikash Mandal",
+  "status": "new",
+  "createdAt": "2026-12-28T10:36:03.901Z",
+  "createdByName": "Priya Karna"
+ }
+]

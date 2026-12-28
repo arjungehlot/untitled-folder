@@ -1,0 +1,1885 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6be75",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0009",
+  "receivedAt": "2026-12-25T00:00:00.000Z",
+  "qtyIn": 3205.71,
+  "qtyRemaining": 3205.71,
+  "valueIn": 122458.15,
+  "valueRemaining": 122458.15,
+  "unitCost": 38.2,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b93cfff897bd4c6be5e",
+  "refNo": "MOB-8384-0009",
+  "createdAt": "2026-12-28T10:36:03.602Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be73",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0009",
+  "receivedAt": "2026-12-25T00:00:00.000Z",
+  "expiryDate": "2027-12-25T00:00:00.000Z",
+  "qtyIn": 1946.16,
+  "qtyRemaining": 1946.16,
+  "valueIn": 549830.85,
+  "valueRemaining": 549830.85,
+  "unitCost": 282.5209,
+  "qcStatus": "pending",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b93cfff897bd4c6be5e",
+  "refNo": "MOB-8384-0009",
+  "createdAt": "2026-12-28T10:36:03.597Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be1f",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af78",
+   "code": "PK-5000",
+   "name": "HDPE Jar 5 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0018-B",
+  "receivedAt": "2026-12-18T00:00:00.000Z",
+  "qtyIn": 900,
+  "qtyRemaining": 900,
+  "valueIn": 61200,
+  "valueRemaining": 61200,
+  "unitCost": 68,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b93cfff897bd4c6be0e",
+  "refNo": "GRN-8384-0018",
+  "createdAt": "2026-12-28T10:36:03.383Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be1d",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af77",
+   "code": "PK-2000",
+   "name": "HDPE Jar 2 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0018-A",
+  "receivedAt": "2026-12-18T00:00:00.000Z",
+  "qtyIn": 900,
+  "qtyRemaining": 900,
+  "valueIn": 28800,
+  "valueRemaining": 28800,
+  "unitCost": 32,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b93cfff897bd4c6be0e",
+  "refNo": "GRN-8384-0018",
+  "createdAt": "2026-12-28T10:36:03.378Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdd7",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af73",
+   "code": "RM-002",
+   "name": "Mustard Seed - Black",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0017-A",
+  "receivedAt": "2026-12-15T00:00:00.000Z",
+  "qtyIn": 4800,
+  "qtyRemaining": 4800,
+  "valueIn": 523200,
+  "valueRemaining": 523200,
+  "unitCost": 109,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b93cfff897bd4c6bdcd",
+  "refNo": "GRN-8384-0017",
+  "createdAt": "2026-12-28T10:36:03.196Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd88",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0008",
+  "receivedAt": "2026-12-07T00:00:00.000Z",
+  "expiryDate": "2027-12-05T00:00:00.000Z",
+  "qtyIn": 829,
+  "qtyRemaining": 829,
+  "valueIn": 118914.54,
+  "valueRemaining": 118914.54,
+  "unitCost": 143.4434,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b92cfff897bd4c6bd79",
+  "refNo": "PKG-8384-0028",
+  "createdAt": "2026-12-28T10:36:02.970Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd6f",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7d",
+   "code": "FG-250",
+   "name": "Himalaya Pure Mustard Oil 250 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0008",
+  "receivedAt": "2026-12-07T00:00:00.000Z",
+  "expiryDate": "2027-12-05T00:00:00.000Z",
+  "qtyIn": 1662,
+  "qtyRemaining": 1662,
+  "valueIn": 125949.16,
+  "valueRemaining": 125949.16,
+  "unitCost": 75.7817,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b92cfff897bd4c6bd5f",
+  "refNo": "PKG-8384-0027",
+  "createdAt": "2026-12-28T10:36:02.907Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd55",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af8c",
+   "code": "FG-2000",
+   "name": "Himalaya Pure Mustard Oil 2 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0008",
+  "receivedAt": "2026-12-07T00:00:00.000Z",
+  "expiryDate": "2027-12-05T00:00:00.000Z",
+  "qtyIn": 413,
+  "qtyRemaining": 413,
+  "valueIn": 230055.55,
+  "valueRemaining": 230055.55,
+  "unitCost": 557.0352,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b92cfff897bd4c6bd46",
+  "refNo": "PKG-8384-0026",
+  "createdAt": "2026-12-28T10:36:02.831Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd3c",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0008",
+  "receivedAt": "2026-12-07T00:00:00.000Z",
+  "expiryDate": "2027-12-05T00:00:00.000Z",
+  "qtyIn": 1108,
+  "qtyRemaining": 1108,
+  "valueIn": 306704.25,
+  "valueRemaining": 306704.25,
+  "unitCost": 276.8089,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b92cfff897bd4c6bd2d",
+  "refNo": "PKG-8384-0025",
+  "createdAt": "2026-12-28T10:36:02.763Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd14",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0008",
+  "receivedAt": "2026-12-05T00:00:00.000Z",
+  "qtyIn": 4504.05,
+  "qtyRemaining": 4504.05,
+  "valueIn": 172014.45,
+  "valueRemaining": 172014.45,
+  "unitCost": 38.1911,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b92cfff897bd4c6bd03",
+  "refNo": "MOB-8384-0008",
+  "createdAt": "2026-12-28T10:36:02.652Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd12",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0008",
+  "receivedAt": "2026-12-05T00:00:00.000Z",
+  "expiryDate": "2027-12-05T00:00:00.000Z",
+  "qtyIn": 2687.7,
+  "qtyRemaining": 158.832,
+  "valueIn": 759153.55,
+  "valueRemaining": 44862.85,
+  "unitCost": 282.4547,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b92cfff897bd4c6bd03",
+  "refNo": "MOB-8384-0008",
+  "createdAt": "2026-12-28T10:36:02.647Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcbe",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0016-A",
+  "receivedAt": "2026-12-02T00:00:00.000Z",
+  "qtyIn": 7782,
+  "qtyRemaining": 7782,
+  "valueIn": 941622,
+  "valueRemaining": 941622,
+  "unitCost": 121,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b92cfff897bd4c6bcb4",
+  "refNo": "GRN-8384-0016",
+  "createdAt": "2026-12-28T10:36:02.405Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc3f",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7a",
+   "code": "PK-LBL",
+   "name": "Printed Label Set",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0015-B",
+  "receivedAt": "2026-11-20T00:00:00.000Z",
+  "qtyIn": 15000,
+  "qtyRemaining": 15000,
+  "valueIn": 33000,
+  "valueRemaining": 33000,
+  "unitCost": 2.2,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b91cfff897bd4c6bc2e",
+  "refNo": "GRN-8384-0015",
+  "createdAt": "2026-12-28T10:36:02.011Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bc3d",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af79",
+   "code": "PK-CAP",
+   "name": "Tamper-proof Cap",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0015-A",
+  "receivedAt": "2026-11-20T00:00:00.000Z",
+  "qtyIn": 15000,
+  "qtyRemaining": 15000,
+  "valueIn": 24000,
+  "valueRemaining": 24000,
+  "unitCost": 1.6,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b91cfff897bd4c6bc2e",
+  "refNo": "GRN-8384-0015",
+  "createdAt": "2026-12-28T10:36:02.006Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbf5",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0014-A",
+  "receivedAt": "2026-11-18T00:00:00.000Z",
+  "qtyIn": 7200,
+  "qtyRemaining": 5346,
+  "valueIn": 864000,
+  "valueRemaining": 641520,
+  "unitCost": 120,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b91cfff897bd4c6bbeb",
+  "refNo": "GRN-8384-0014",
+  "createdAt": "2026-12-28T10:36:01.839Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbc6",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af91",
+   "code": "FG-5000",
+   "name": "Himalaya Pure Mustard Oil 5 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0007",
+  "receivedAt": "2026-11-13T00:00:00.000Z",
+  "expiryDate": "2027-11-11T00:00:00.000Z",
+  "qtyIn": 146,
+  "qtyRemaining": 146,
+  "valueIn": 195734.4,
+  "valueRemaining": 195734.4,
+  "unitCost": 1340.6466,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b91cfff897bd4c6bbb7",
+  "refNo": "PKG-8384-0024",
+  "createdAt": "2026-12-28T10:36:01.695Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbad",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0007",
+  "receivedAt": "2026-11-13T00:00:00.000Z",
+  "expiryDate": "2027-11-11T00:00:00.000Z",
+  "qtyIn": 1470,
+  "qtyRemaining": 1470,
+  "valueIn": 205692.25,
+  "valueRemaining": 205692.25,
+  "unitCost": 139.9267,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b91cfff897bd4c6bb9e",
+  "refNo": "PKG-8384-0023",
+  "createdAt": "2026-12-28T10:36:01.636Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb94",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0007",
+  "receivedAt": "2026-11-13T00:00:00.000Z",
+  "expiryDate": "2027-11-11T00:00:00.000Z",
+  "qtyIn": 1470,
+  "qtyRemaining": 504,
+  "valueIn": 398349.81,
+  "valueRemaining": 136577.07,
+  "unitCost": 270.9863,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b91cfff897bd4c6bb85",
+  "refNo": "PKG-8384-0022",
+  "createdAt": "2026-12-28T10:36:01.573Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb6a",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0007",
+  "receivedAt": "2026-11-11T00:00:00.000Z",
+  "qtyIn": 4685.57,
+  "qtyRemaining": 4685.57,
+  "valueIn": 174612.36,
+  "valueRemaining": 174612.36,
+  "unitCost": 37.266,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b91cfff897bd4c6bb50",
+  "refNo": "MOB-8384-0007",
+  "createdAt": "2026-12-28T10:36:01.457Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb68",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0007",
+  "receivedAt": "2026-11-11T00:00:00.000Z",
+  "expiryDate": "2027-11-11T00:00:00.000Z",
+  "qtyIn": 2854.32,
+  "qtyRemaining": 169.96,
+  "valueIn": 786687.64,
+  "valueRemaining": 46843.18,
+  "unitCost": 275.613,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b91cfff897bd4c6bb50",
+  "refNo": "MOB-8384-0007",
+  "createdAt": "2026-12-28T10:36:01.451Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6baf8",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0013-A",
+  "receivedAt": "2026-11-04T00:00:00.000Z",
+  "qtyIn": 6000,
+  "qtyRemaining": 0,
+  "valueIn": 717000,
+  "valueRemaining": 0,
+  "unitCost": 119.5,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b91cfff897bd4c6baee",
+  "refNo": "GRN-8384-0013",
+  "createdAt": "2026-12-28T10:36:01.163Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba37",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0012-A",
+  "receivedAt": "2026-10-21T00:00:00.000Z",
+  "qtyIn": 7500,
+  "qtyRemaining": 0,
+  "valueIn": 892500,
+  "valueRemaining": 0,
+  "unitCost": 119,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b90cfff897bd4c6ba2d",
+  "refNo": "GRN-8384-0012",
+  "createdAt": "2026-12-28T10:36:00.547Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba28",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0006",
+  "receivedAt": "2026-10-20T00:00:00.000Z",
+  "expiryDate": "2027-10-18T00:00:00.000Z",
+  "qtyIn": 911,
+  "qtyRemaining": 911,
+  "valueIn": 127828.62,
+  "valueRemaining": 127828.62,
+  "unitCost": 140.3168,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b90cfff897bd4c6ba19",
+  "refNo": "PKG-8384-0021",
+  "createdAt": "2026-12-28T10:36:00.505Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba0f",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7d",
+   "code": "FG-250",
+   "name": "Himalaya Pure Mustard Oil 250 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0006",
+  "receivedAt": "2026-10-20T00:00:00.000Z",
+  "expiryDate": "2027-10-18T00:00:00.000Z",
+  "qtyIn": 1823,
+  "qtyRemaining": 1823,
+  "valueIn": 135746.81,
+  "valueRemaining": 135746.81,
+  "unitCost": 74.4634,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b90cfff897bd4c6ba00",
+  "refNo": "PKG-8384-0020",
+  "createdAt": "2026-12-28T10:36:00.441Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9f6",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af8c",
+   "code": "FG-2000",
+   "name": "Himalaya Pure Mustard Oil 2 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0006",
+  "receivedAt": "2026-10-20T00:00:00.000Z",
+  "expiryDate": "2027-10-18T00:00:00.000Z",
+  "qtyIn": 456,
+  "qtyRemaining": 350,
+  "valueIn": 247271.59,
+  "valueRemaining": 189791.79,
+  "unitCost": 542.2623,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b90cfff897bd4c6b9e7",
+  "refNo": "PKG-8384-0019",
+  "createdAt": "2026-12-28T10:36:00.378Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9dd",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0006",
+  "receivedAt": "2026-10-20T00:00:00.000Z",
+  "expiryDate": "2027-10-18T00:00:00.000Z",
+  "qtyIn": 1213,
+  "qtyRemaining": 0,
+  "valueIn": 330049.44,
+  "valueRemaining": 0,
+  "unitCost": 272.0935,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b90cfff897bd4c6b9ce",
+  "refNo": "PKG-8384-0018",
+  "createdAt": "2026-12-28T10:36:00.310Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9aa",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0006",
+  "receivedAt": "2026-10-18T00:00:00.000Z",
+  "qtyIn": 4858.95,
+  "qtyRemaining": 2842.76,
+  "valueIn": 181963.15,
+  "valueRemaining": 106458.71,
+  "unitCost": 37.4491,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b90cfff897bd4c6b98b",
+  "refNo": "MOB-8384-0006",
+  "createdAt": "2026-12-28T10:36:00.159Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b9a8",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0006",
+  "receivedAt": "2026-10-18T00:00:00.000Z",
+  "expiryDate": "2027-10-18T00:00:00.000Z",
+  "qtyIn": 2943.66,
+  "qtyRemaining": 173.96,
+  "valueIn": 815296.85,
+  "valueRemaining": 48181.19,
+  "unitCost": 276.9671,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b90cfff897bd4c6b98b",
+  "refNo": "MOB-8384-0006",
+  "createdAt": "2026-12-28T10:36:00.154Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b985",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af76",
+   "code": "PK-1000",
+   "name": "PET Bottle 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0011-B",
+  "receivedAt": "2026-10-16T00:00:00.000Z",
+  "qtyIn": 7500,
+  "qtyRemaining": 7500,
+  "valueIn": 105000,
+  "valueRemaining": 105000,
+  "unitCost": 14,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b90cfff897bd4c6b974",
+  "refNo": "GRN-8384-0011",
+  "createdAt": "2026-12-28T10:36:00.068Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b983",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af75",
+   "code": "PK-500",
+   "name": "PET Bottle 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0011-A",
+  "receivedAt": "2026-10-16T00:00:00.000Z",
+  "qtyIn": 4500,
+  "qtyRemaining": 4500,
+  "valueIn": 40500,
+  "valueRemaining": 40500,
+  "unitCost": 9,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b90cfff897bd4c6b974",
+  "refNo": "GRN-8384-0011",
+  "createdAt": "2026-12-28T10:36:00.062Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8dc",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0010-A",
+  "receivedAt": "2026-10-07T00:00:00.000Z",
+  "qtyIn": 7800,
+  "qtyRemaining": 0,
+  "valueIn": 920400,
+  "valueRemaining": 0,
+  "unitCost": 118,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8fcfff897bd4c6b8d2",
+  "refNo": "GRN-8384-0010",
+  "createdAt": "2026-12-28T10:35:59.598Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8b6",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af91",
+   "code": "FG-5000",
+   "name": "Himalaya Pure Mustard Oil 5 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0005",
+  "receivedAt": "2026-10-04T00:00:00.000Z",
+  "expiryDate": "2027-10-02T00:00:00.000Z",
+  "qtyIn": 146,
+  "qtyRemaining": 96,
+  "valueIn": 194394.26,
+  "valueRemaining": 127820.88,
+  "unitCost": 1331.4675,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8fcfff897bd4c6b8a7",
+  "refNo": "PKG-8384-0017",
+  "createdAt": "2026-12-28T10:35:59.466Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b89d",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0005",
+  "receivedAt": "2026-10-04T00:00:00.000Z",
+  "expiryDate": "2027-10-02T00:00:00.000Z",
+  "qtyIn": 1460,
+  "qtyRemaining": 1460,
+  "valueIn": 203817.24,
+  "valueRemaining": 203817.24,
+  "unitCost": 139.6008,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8fcfff897bd4c6b88e",
+  "refNo": "PKG-8384-0016",
+  "createdAt": "2026-12-28T10:35:59.400Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b884",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0005",
+  "receivedAt": "2026-10-04T00:00:00.000Z",
+  "expiryDate": "2027-10-02T00:00:00.000Z",
+  "qtyIn": 1459,
+  "qtyRemaining": 0,
+  "valueIn": 394703.28,
+  "valueRemaining": 0,
+  "unitCost": 270.53,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8fcfff897bd4c6b875",
+  "refNo": "PKG-8384-0015",
+  "createdAt": "2026-12-28T10:35:59.331Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b864",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0005",
+  "receivedAt": "2026-10-02T00:00:00.000Z",
+  "qtyIn": 4665.48,
+  "qtyRemaining": 0,
+  "valueIn": 173723.34,
+  "valueRemaining": 0,
+  "unitCost": 37.2359,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8fcfff897bd4c6b847",
+  "refNo": "MOB-8384-0005",
+  "createdAt": "2026-12-28T10:35:59.242Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b862",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0005",
+  "receivedAt": "2026-10-02T00:00:00.000Z",
+  "expiryDate": "2027-10-02T00:00:00.000Z",
+  "qtyIn": 2831.4,
+  "qtyRemaining": 168.07,
+  "valueIn": 779740.66,
+  "valueRemaining": 46284.88,
+  "unitCost": 275.3905,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8fcfff897bd4c6b847",
+  "refNo": "MOB-8384-0005",
+  "createdAt": "2026-12-28T10:35:59.237Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7dd",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0009-A",
+  "receivedAt": "2026-09-23T00:00:00.000Z",
+  "qtyIn": 7800,
+  "qtyRemaining": 0,
+  "valueIn": 920400,
+  "valueRemaining": 0,
+  "unitCost": 118,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8ecfff897bd4c6b7d3",
+  "refNo": "GRN-8384-0009",
+  "createdAt": "2026-12-28T10:35:58.864Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7a6",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0004",
+  "receivedAt": "2026-09-19T00:00:00.000Z",
+  "expiryDate": "2027-09-17T00:00:00.000Z",
+  "qtyIn": 908,
+  "qtyRemaining": 327,
+  "valueIn": 125682.5,
+  "valueRemaining": 45262.31,
+  "unitCost": 138.4169,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ecfff897bd4c6b797",
+  "refNo": "PKG-8384-0014",
+  "createdAt": "2026-12-28T10:35:58.687Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b78d",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7d",
+   "code": "FG-250",
+   "name": "Himalaya Pure Mustard Oil 250 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0004",
+  "receivedAt": "2026-09-19T00:00:00.000Z",
+  "expiryDate": "2027-09-17T00:00:00.000Z",
+  "qtyIn": 1822,
+  "qtyRemaining": 407,
+  "valueIn": 133190.23,
+  "valueRemaining": 29752.15,
+  "unitCost": 73.1011,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ecfff897bd4c6b77e",
+  "refNo": "PKG-8384-0013",
+  "createdAt": "2026-12-28T10:35:58.614Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b774",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af8c",
+   "code": "FG-2000",
+   "name": "Himalaya Pure Mustard Oil 2 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0004",
+  "receivedAt": "2026-09-19T00:00:00.000Z",
+  "expiryDate": "2027-09-17T00:00:00.000Z",
+  "qtyIn": 454,
+  "qtyRemaining": 0,
+  "valueIn": 242769.43,
+  "valueRemaining": 0,
+  "unitCost": 534.7344,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ecfff897bd4c6b764",
+  "refNo": "PKG-8384-0012",
+  "createdAt": "2026-12-28T10:35:58.546Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b75a",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0004",
+  "receivedAt": "2026-09-19T00:00:00.000Z",
+  "expiryDate": "2027-09-17T00:00:00.000Z",
+  "qtyIn": 1214,
+  "qtyRemaining": 0,
+  "valueIn": 324062.44,
+  "valueRemaining": 0,
+  "unitCost": 266.9378,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ecfff897bd4c6b74b",
+  "refNo": "PKG-8384-0011",
+  "createdAt": "2026-12-28T10:35:58.471Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b73a",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0004",
+  "receivedAt": "2026-09-17T00:00:00.000Z",
+  "qtyIn": 4837.14,
+  "qtyRemaining": 0,
+  "valueIn": 177514.11,
+  "valueRemaining": 0,
+  "unitCost": 36.6982,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ecfff897bd4c6b729",
+  "refNo": "MOB-8384-0004",
+  "createdAt": "2026-12-28T10:35:58.370Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b738",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0004",
+  "receivedAt": "2026-09-17T00:00:00.000Z",
+  "expiryDate": "2027-09-17T00:00:00.000Z",
+  "qtyIn": 2943.66,
+  "qtyRemaining": 173.26,
+  "valueIn": 798948.89,
+  "valueRemaining": 47025.09,
+  "unitCost": 271.4134,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ecfff897bd4c6b729",
+  "refNo": "MOB-8384-0004",
+  "createdAt": "2026-12-28T10:35:58.364Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b6a5",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0008-A",
+  "receivedAt": "2026-09-09T00:00:00.000Z",
+  "qtyIn": 8384,
+  "qtyRemaining": 0,
+  "valueIn": 980928,
+  "valueRemaining": 0,
+  "unitCost": 117,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8dcfff897bd4c6b69b",
+  "refNo": "GRN-8384-0008",
+  "createdAt": "2026-12-28T10:35:57.871Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b67b",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af91",
+   "code": "FG-5000",
+   "name": "Himalaya Pure Mustard Oil 5 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0003",
+  "receivedAt": "2026-09-04T00:00:00.000Z",
+  "expiryDate": "2027-09-02T00:00:00.000Z",
+  "qtyIn": 155,
+  "qtyRemaining": 0,
+  "valueIn": 201861.95,
+  "valueRemaining": 0,
+  "unitCost": 1302.3352,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8dcfff897bd4c6b66c",
+  "refNo": "PKG-8384-0010",
+  "createdAt": "2026-12-28T10:35:57.659Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b662",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0003",
+  "receivedAt": "2026-09-04T00:00:00.000Z",
+  "expiryDate": "2027-09-02T00:00:00.000Z",
+  "qtyIn": 1549,
+  "qtyRemaining": 0,
+  "valueIn": 211577.18,
+  "valueRemaining": 0,
+  "unitCost": 136.5895,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8dcfff897bd4c6b653",
+  "refNo": "PKG-8384-0009",
+  "createdAt": "2026-12-28T10:35:57.581Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b649",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0003",
+  "receivedAt": "2026-09-04T00:00:00.000Z",
+  "expiryDate": "2027-09-02T00:00:00.000Z",
+  "qtyIn": 1546,
+  "qtyRemaining": 0,
+  "valueIn": 409851.28,
+  "valueRemaining": 0,
+  "unitCost": 265.1043,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8dcfff897bd4c6b63a",
+  "refNo": "PKG-8384-0008",
+  "createdAt": "2026-12-28T10:35:57.509Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b629",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0003",
+  "receivedAt": "2026-09-02T00:00:00.000Z",
+  "qtyIn": 4855.23,
+  "qtyRemaining": 0,
+  "valueIn": 176766.09,
+  "valueRemaining": 0,
+  "unitCost": 36.4074,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8dcfff897bd4c6b614",
+  "refNo": "MOB-8384-0003",
+  "createdAt": "2026-12-28T10:35:57.407Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b627",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0003",
+  "receivedAt": "2026-09-02T00:00:00.000Z",
+  "expiryDate": "2027-09-02T00:00:00.000Z",
+  "qtyIn": 3002.58,
+  "qtyRemaining": 179.18,
+  "valueIn": 808482.91,
+  "valueRemaining": 48246.5,
+  "unitCost": 269.2627,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8dcfff897bd4c6b614",
+  "refNo": "MOB-8384-0003",
+  "createdAt": "2026-12-28T10:35:57.402Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5d5",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0007-A",
+  "receivedAt": "2026-08-26T00:00:00.000Z",
+  "qtyIn": 6600,
+  "qtyRemaining": 0,
+  "valueIn": 759000,
+  "valueRemaining": 0,
+  "unitCost": 115,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8dcfff897bd4c6b5cb",
+  "refNo": "GRN-8384-0007",
+  "createdAt": "2026-12-28T10:35:57.090Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b574",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0002",
+  "receivedAt": "2026-08-19T00:00:00.000Z",
+  "expiryDate": "2027-08-17T00:00:00.000Z",
+  "qtyIn": 932,
+  "qtyRemaining": 0,
+  "valueIn": 129311.4,
+  "valueRemaining": 0,
+  "unitCost": 138.7461,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ccfff897bd4c6b565",
+  "refNo": "PKG-8384-0007",
+  "createdAt": "2026-12-28T10:35:56.813Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b55b",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7d",
+   "code": "FG-250",
+   "name": "Himalaya Pure Mustard Oil 250 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0002",
+  "receivedAt": "2026-08-19T00:00:00.000Z",
+  "expiryDate": "2027-08-17T00:00:00.000Z",
+  "qtyIn": 1868,
+  "qtyRemaining": 0,
+  "valueIn": 137332.3,
+  "valueRemaining": 0,
+  "unitCost": 73.5184,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ccfff897bd4c6b54c",
+  "refNo": "PKG-8384-0006",
+  "createdAt": "2026-12-28T10:35:56.743Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b542",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af8c",
+   "code": "FG-2000",
+   "name": "Himalaya Pure Mustard Oil 2 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0002",
+  "receivedAt": "2026-08-19T00:00:00.000Z",
+  "expiryDate": "2027-08-17T00:00:00.000Z",
+  "qtyIn": 466,
+  "qtyRemaining": 0,
+  "valueIn": 249691.17,
+  "valueRemaining": 0,
+  "unitCost": 535.818,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ccfff897bd4c6b533",
+  "refNo": "PKG-8384-0005",
+  "createdAt": "2026-12-28T10:35:56.672Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b529",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0002",
+  "receivedAt": "2026-08-19T00:00:00.000Z",
+  "expiryDate": "2027-08-17T00:00:00.000Z",
+  "qtyIn": 1245,
+  "qtyRemaining": 0,
+  "valueIn": 333852.71,
+  "valueRemaining": 0,
+  "unitCost": 268.1548,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8ccfff897bd4c6b51a",
+  "refNo": "PKG-8384-0004",
+  "createdAt": "2026-12-28T10:35:56.603Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b509",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0002",
+  "receivedAt": "2026-08-17T00:00:00.000Z",
+  "qtyIn": 5034.47,
+  "qtyRemaining": 0,
+  "valueIn": 185677.53,
+  "valueRemaining": 0,
+  "unitCost": 36.8812,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ccfff897bd4c6b4f8",
+  "refNo": "MOB-8384-0002",
+  "createdAt": "2026-12-28T10:35:56.496Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b507",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0002",
+  "receivedAt": "2026-08-17T00:00:00.000Z",
+  "expiryDate": "2027-08-17T00:00:00.000Z",
+  "qtyIn": 3019.91,
+  "qtyRemaining": 180.322,
+  "valueIn": 823733.47,
+  "valueRemaining": 49185.99,
+  "unitCost": 272.7676,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8ccfff897bd4c6b4f8",
+  "refNo": "MOB-8384-0002",
+  "createdAt": "2026-12-28T10:35:56.491Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4e0",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0006-A",
+  "receivedAt": "2026-08-12T00:00:00.000Z",
+  "qtyIn": 9000,
+  "qtyRemaining": 0,
+  "valueIn": 1048500,
+  "valueRemaining": 0,
+  "unitCost": 116.5,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8ccfff897bd4c6b4d6",
+  "refNo": "GRN-8384-0006",
+  "createdAt": "2026-12-28T10:35:56.335Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b42b",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af91",
+   "code": "FG-5000",
+   "name": "Himalaya Pure Mustard Oil 5 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0001",
+  "receivedAt": "2026-08-03T00:00:00.000Z",
+  "expiryDate": "2027-08-01T00:00:00.000Z",
+  "qtyIn": 155,
+  "qtyRemaining": 0,
+  "valueIn": 205005.93,
+  "valueRemaining": 0,
+  "unitCost": 1322.6189,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8bcfff897bd4c6b41b",
+  "refNo": "PKG-8384-0003",
+  "createdAt": "2026-12-28T10:35:55.677Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b411",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af82",
+   "code": "FG-500",
+   "name": "Himalaya Pure Mustard Oil 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0001",
+  "receivedAt": "2026-08-03T00:00:00.000Z",
+  "expiryDate": "2027-08-01T00:00:00.000Z",
+  "qtyIn": 1590,
+  "qtyRemaining": 0,
+  "valueIn": 215433.41,
+  "valueRemaining": 0,
+  "unitCost": 135.4927,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8bcfff897bd4c6b402",
+  "refNo": "PKG-8384-0002",
+  "createdAt": "2026-12-28T10:35:55.605Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3f8",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af87",
+   "code": "FG-1000",
+   "name": "Himalaya Pure Mustard Oil 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0001",
+  "receivedAt": "2026-08-03T00:00:00.000Z",
+  "expiryDate": "2027-08-01T00:00:00.000Z",
+  "qtyIn": 1590,
+  "qtyRemaining": 0,
+  "valueIn": 416874,
+  "valueRemaining": 0,
+  "unitCost": 262.1849,
+  "qcStatus": "released",
+  "sourceType": "PackagingRun",
+  "sourceId": "6b323b8bcfff897bd4c6b3e9",
+  "refNo": "PKG-8384-0001",
+  "createdAt": "2026-12-28T10:35:55.527Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3cb",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "code": "CK-001",
+   "name": "Mustard Cake",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0001",
+  "receivedAt": "2026-08-01T00:00:00.000Z",
+  "qtyIn": 4991.49,
+  "qtyRemaining": 0,
+  "valueIn": 179782.67,
+  "valueRemaining": 0,
+  "unitCost": 36.0178,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8bcfff897bd4c6b3b2",
+  "refNo": "MOB-8384-0001",
+  "createdAt": "2026-12-28T10:35:55.349Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3c9",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "code": "BO-001",
+   "name": "Mustard Oil - Bulk",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "MOB-8384-0001",
+  "receivedAt": "2026-08-01T00:00:00.000Z",
+  "expiryDate": "2027-08-01T00:00:00.000Z",
+  "qtyIn": 3085.68,
+  "qtyRemaining": 185.585,
+  "valueIn": 821969.33,
+  "valueRemaining": 49436.49,
+  "unitCost": 266.3819,
+  "qcStatus": "released",
+  "sourceType": "ProductionBatch",
+  "sourceId": "6b323b8bcfff897bd4c6b3b2",
+  "refNo": "MOB-8384-0001",
+  "createdAt": "2026-12-28T10:35:55.344Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3ac",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0005-A",
+  "receivedAt": "2026-07-31T00:00:00.000Z",
+  "qtyIn": 8373,
+  "qtyRemaining": 0,
+  "valueIn": 962895,
+  "valueRemaining": 0,
+  "unitCost": 115,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8bcfff897bd4c6b3a2",
+  "refNo": "GRN-8384-0005",
+  "createdAt": "2026-12-28T10:35:55.233Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b376",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af7a",
+   "code": "PK-LBL",
+   "name": "Printed Label Set",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0004-B",
+  "receivedAt": "2026-07-27T00:00:00.000Z",
+  "qtyIn": 42000,
+  "qtyRemaining": 11816,
+  "valueIn": 92400,
+  "valueRemaining": 25995.2,
+  "unitCost": 2.2,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8bcfff897bd4c6b365",
+  "refNo": "GRN-8384-0004",
+  "createdAt": "2026-12-28T10:35:55.097Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b374",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af79",
+   "code": "PK-CAP",
+   "name": "Tamper-proof Cap",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0004-A",
+  "receivedAt": "2026-07-27T00:00:00.000Z",
+  "qtyIn": 42000,
+  "qtyRemaining": 11876,
+  "valueIn": 67200,
+  "valueRemaining": 19001.6,
+  "unitCost": 1.6,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8bcfff897bd4c6b365",
+  "refNo": "GRN-8384-0004",
+  "createdAt": "2026-12-28T10:35:55.090Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b34a",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af78",
+   "code": "PK-5000",
+   "name": "HDPE Jar 5 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0003-B",
+  "receivedAt": "2026-07-26T00:00:00.000Z",
+  "qtyIn": 2400,
+  "qtyRemaining": 1793,
+  "valueIn": 163200,
+  "valueRemaining": 121924,
+  "unitCost": 68,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b339",
+  "refNo": "GRN-8384-0003",
+  "createdAt": "2026-12-28T10:35:55.010Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b348",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af77",
+   "code": "PK-2000",
+   "name": "HDPE Jar 2 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0003-A",
+  "receivedAt": "2026-07-26T00:00:00.000Z",
+  "qtyIn": 3600,
+  "qtyRemaining": 1805,
+  "valueIn": 115200,
+  "valueRemaining": 57760,
+  "unitCost": 32,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b339",
+  "refNo": "GRN-8384-0003",
+  "createdAt": "2026-12-28T10:35:55.003Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b326",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af76",
+   "code": "PK-1000",
+   "name": "PET Bottle 1 Litre",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0002-C",
+  "receivedAt": "2026-07-25T00:00:00.000Z",
+  "qtyIn": 18000,
+  "qtyRemaining": 7132,
+  "valueIn": 252000,
+  "valueRemaining": 99848,
+  "unitCost": 14,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b30e",
+  "refNo": "GRN-8384-0002",
+  "createdAt": "2026-12-28T10:35:54.926Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b324",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af75",
+   "code": "PK-500",
+   "name": "PET Bottle 500 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0002-B",
+  "receivedAt": "2026-07-25T00:00:00.000Z",
+  "qtyIn": 13500,
+  "qtyRemaining": 3830,
+  "valueIn": 121500,
+  "valueRemaining": 34470,
+  "unitCost": 9,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b30e",
+  "refNo": "GRN-8384-0002",
+  "createdAt": "2026-12-28T10:35:54.919Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b322",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af74",
+   "code": "PK-250",
+   "name": "PET Bottle 250 ML",
+   "uom": "PCS"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "batchNo": "GRN-8384-0002-A",
+  "receivedAt": "2026-07-25T00:00:00.000Z",
+  "qtyIn": 12000,
+  "qtyRemaining": 4816,
+  "valueIn": 78000,
+  "valueRemaining": 31304,
+  "unitCost": 6.5,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b30e",
+  "refNo": "GRN-8384-0002",
+  "createdAt": "2026-12-28T10:35:54.912Z",
+  "createdByName": "Ramesh Kumar Sah"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2e4",
+  "item": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "code": "RM-001",
+   "name": "Mustard Seed - Yellow",
+   "uom": "KG"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "batchNo": "GRN-8384-0001-A",
+  "receivedAt": "2026-07-23T00:00:00.000Z",
+  "qtyIn": 9589,
+  "qtyRemaining": 0,
+  "valueIn": 1093146,
+  "valueRemaining": 0,
+  "unitCost": 114,
+  "qcStatus": "released",
+  "sourceType": "Grn",
+  "sourceId": "6b323b8acfff897bd4c6b2da",
+  "refNo": "GRN-8384-0001",
+  "createdAt": "2026-12-28T10:35:54.761Z",
+  "createdByName": "Ramesh Kumar Sah"
+ }
+]

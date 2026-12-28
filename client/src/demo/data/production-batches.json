@@ -1,0 +1,1662 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6bec5",
+  "batchNo": "MOB-8384-0011",
+  "date": "2026-12-30T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 2700,
+    "oilOutputKg": 0,
+    "cakeOutputKg": 0,
+    "runningHours": 0,
+    "downtimeHours": 0,
+    "wastageKg": 0,
+    "oilYieldPct": 0,
+    "efficiencyPct": 0,
+    "_id": "6b323b93cfff897bd4c6bec6"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 2700,
+    "oilOutputKg": 0,
+    "cakeOutputKg": 0,
+    "runningHours": 0,
+    "downtimeHours": 0,
+    "wastageKg": 0,
+    "oilYieldPct": 0,
+    "efficiencyPct": 0,
+    "_id": "6b323b93cfff897bd4c6bec7"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1500,
+    "oilOutputKg": 0,
+    "cakeOutputKg": 0,
+    "runningHours": 0,
+    "downtimeHours": 0,
+    "wastageKg": 0,
+    "oilYieldPct": 0,
+    "efficiencyPct": 0,
+    "_id": "6b323b93cfff897bd4c6bec8"
+   }
+  ],
+  "status": "planned",
+  "qcStatus": "not_due",
+  "seedInputKg": 6900,
+  "oilOutputKg": 0,
+  "cakeOutputKg": 0,
+  "wastageKg": 0,
+  "wastagePct": 0,
+  "oilYieldPct": 0,
+  "runningHours": 0,
+  "downtimeHours": 0,
+  "costs": {
+   "material": 0,
+   "labour": 0,
+   "electricity": 0,
+   "maintenance": 0,
+   "overhead": 0,
+   "total": 0
+  },
+  "costing": {
+   "densityKgPerLitre": 0,
+   "oilPricePerKg": 0,
+   "cakePricePerKg": 0,
+   "oilFurtherCostPerKg": 0,
+   "cakeFurtherCostPerKg": 0,
+   "oilBasis": 0,
+   "cakeBasis": 0,
+   "oilSharePct": 0,
+   "cakeSharePct": 0,
+   "oilCost": 0,
+   "cakeCost": 0,
+   "oilCostPerKg": 0,
+   "cakeCostPerKg": 0,
+   "oilCostPerLitre": 0,
+   "oilLitres": 0,
+   "oilSalesValue": 0,
+   "cakeSalesValue": 0,
+   "oilMargin": 0,
+   "cakeMargin": 0,
+   "grossMargin": 0,
+   "grossMarginPct": 0
+  },
+  "materialLots": [],
+  "createdAt": "2026-12-28T10:36:03.844Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be89",
+  "batchNo": "MOB-8384-0010",
+  "date": "2026-12-27T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 2100,
+    "oilOutputKg": 0,
+    "cakeOutputKg": 0,
+    "runningHours": 0,
+    "downtimeHours": 0,
+    "wastageKg": 0,
+    "oilYieldPct": 0,
+    "efficiencyPct": 0,
+    "_id": "6b323b93cfff897bd4c6be8a"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1200,
+    "oilOutputKg": 0,
+    "cakeOutputKg": 0,
+    "runningHours": 0,
+    "downtimeHours": 0,
+    "wastageKg": 0,
+    "oilYieldPct": 0,
+    "efficiencyPct": 0,
+    "_id": "6b323b93cfff897bd4c6be8b"
+   }
+  ],
+  "status": "in_progress",
+  "qcStatus": "not_due",
+  "seedInputKg": 3300,
+  "oilOutputKg": 0,
+  "cakeOutputKg": 0,
+  "wastageKg": 0,
+  "wastagePct": 0,
+  "oilYieldPct": 0,
+  "runningHours": 0,
+  "downtimeHours": 0,
+  "costs": {
+   "material": 395277,
+   "labour": 0,
+   "electricity": 0,
+   "maintenance": 0,
+   "overhead": 0,
+   "total": 0
+  },
+  "costing": {
+   "densityKgPerLitre": 0,
+   "oilPricePerKg": 0,
+   "cakePricePerKg": 0,
+   "oilFurtherCostPerKg": 0,
+   "cakeFurtherCostPerKg": 0,
+   "oilBasis": 0,
+   "cakeBasis": 0,
+   "oilSharePct": 0,
+   "cakeSharePct": 0,
+   "oilCost": 0,
+   "cakeCost": 0,
+   "oilCostPerKg": 0,
+   "cakeCostPerKg": 0,
+   "oilCostPerLitre": 0,
+   "oilLitres": 0,
+   "oilSalesValue": 0,
+   "cakeSalesValue": 0,
+   "oilMargin": 0,
+   "cakeMargin": 0,
+   "grossMargin": 0,
+   "grossMarginPct": 0
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b91cfff897bd4c6baf8",
+    "batchNo": "GRN-8384-0013-A",
+    "qty": 1446,
+    "value": 172797
+   },
+   {
+    "layer": "6b323b91cfff897bd4c6bbf5",
+    "batchNo": "GRN-8384-0014-A",
+    "qty": 1854,
+    "value": 222480
+   }
+  ],
+  "createdAt": "2026-12-28T10:36:03.677Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be5e",
+  "batchNo": "MOB-8384-0009",
+  "date": "2026-12-24T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 2700,
+    "oilOutputKg": 968.76,
+    "cakeOutputKg": 1599.21,
+    "runningHours": 19.7,
+    "downtimeHours": 0,
+    "wastageKg": 132.03,
+    "oilYieldPct": 35.88,
+    "efficiencyPct": 91.37,
+    "_id": "6b323b93cfff897bd4c6be5f"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 2700,
+    "oilOutputKg": 977.4,
+    "cakeOutputKg": 1606.5,
+    "runningHours": 20.4,
+    "downtimeHours": 0.6,
+    "wastageKg": 116.1,
+    "oilYieldPct": 36.2,
+    "efficiencyPct": 88.24,
+    "_id": "6b323b93cfff897bd4c6be60",
+    "downtimeReason": "Power cut"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "pending",
+  "seedInputKg": 5400,
+  "oilOutputKg": 1946.16,
+  "cakeOutputKg": 3205.71,
+  "wastageKg": 248.13,
+  "wastagePct": 4.6,
+  "oilYieldPct": 36.04,
+  "runningHours": 40.1,
+  "downtimeHours": 0.6,
+  "costs": {
+   "material": 644877,
+   "labour": 9720,
+   "electricity": 10426,
+   "maintenance": 2406,
+   "overhead": 4860,
+   "total": 672289
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 690886.8,
+   "cakeBasis": 153874.08,
+   "oilSharePct": 81.78,
+   "cakeSharePct": 18.22,
+   "oilCost": 549830.85,
+   "cakeCost": 122458.15,
+   "oilCostPerKg": 282.5209,
+   "cakeCostPerKg": 38.2,
+   "oilCostPerLitre": 257.094,
+   "oilLitres": 2138.637,
+   "oilSalesValue": 690886.8,
+   "cakeSalesValue": 153874.08,
+   "oilMargin": 141055.95,
+   "cakeMargin": 31415.93,
+   "grossMargin": 172471.88,
+   "grossMarginPct": 20.42
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b90cfff897bd4c6ba37",
+    "batchNo": "GRN-8384-0012-A",
+    "qty": 846,
+    "value": 100674
+   },
+   {
+    "layer": "6b323b91cfff897bd4c6baf8",
+    "batchNo": "GRN-8384-0013-A",
+    "qty": 4554,
+    "value": 544203
+   }
+  ],
+  "createdAt": "2026-12-28T10:36:03.547Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-12-25T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bd03",
+  "batchNo": "MOB-8384-0008",
+  "date": "2026-12-04T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 3000,
+    "oilOutputKg": 1078.2,
+    "cakeOutputKg": 1811.7,
+    "runningHours": 23.8,
+    "downtimeHours": 1.8,
+    "wastageKg": 110.1,
+    "oilYieldPct": 35.94,
+    "efficiencyPct": 84.03,
+    "_id": "6b323b92cfff897bd4c6bd04",
+    "downtimeReason": "Power cut"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 3000,
+    "oilOutputKg": 1072.5,
+    "cakeOutputKg": 1802.1,
+    "runningHours": 21.9,
+    "downtimeHours": 0,
+    "wastageKg": 125.4,
+    "oilYieldPct": 35.75,
+    "efficiencyPct": 91.32,
+    "_id": "6b323b92cfff897bd4c6bd05"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1500,
+    "oilOutputKg": 537,
+    "cakeOutputKg": 890.25,
+    "runningHours": 14.5,
+    "downtimeHours": 0,
+    "wastageKg": 72.75,
+    "oilYieldPct": 35.8,
+    "efficiencyPct": 94.04,
+    "_id": "6b323b92cfff897bd4c6bd06"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "passed",
+  "seedInputKg": 7500,
+  "oilOutputKg": 2687.7,
+  "cakeOutputKg": 4504.05,
+  "wastageKg": 308.25,
+  "wastagePct": 4.11,
+  "oilYieldPct": 35.84,
+  "runningHours": 60.2,
+  "downtimeHours": 1.8,
+  "costs": {
+   "material": 891654,
+   "labour": 13500,
+   "electricity": 15652,
+   "maintenance": 3612,
+   "overhead": 6750,
+   "total": 931168
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 954133.5,
+   "cakeBasis": 216194.4,
+   "oilSharePct": 81.53,
+   "cakeSharePct": 18.47,
+   "oilCost": 759153.55,
+   "cakeCost": 172014.45,
+   "oilCostPerKg": 282.4547,
+   "cakeCostPerKg": 38.1911,
+   "oilCostPerLitre": 257.0338,
+   "oilLitres": 2953.516,
+   "oilSalesValue": 954133.5,
+   "cakeSalesValue": 216194.4,
+   "oilMargin": 194979.95,
+   "cakeMargin": 44179.95,
+   "grossMargin": 239159.9,
+   "grossMarginPct": 20.44
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b8fcfff897bd4c6b8dc",
+    "batchNo": "GRN-8384-0010-A",
+    "qty": 846,
+    "value": 99828
+   },
+   {
+    "layer": "6b323b90cfff897bd4c6ba37",
+    "batchNo": "GRN-8384-0012-A",
+    "qty": 6654,
+    "value": 791826
+   }
+  ],
+  "createdAt": "2026-12-28T10:36:02.612Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-12-05T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bb50",
+  "batchNo": "MOB-8384-0007",
+  "date": "2026-11-10T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 3000,
+    "oilOutputKg": 1105.8,
+    "cakeOutputKg": 1802.1,
+    "runningHours": 22.1,
+    "downtimeHours": 0,
+    "wastageKg": 92.1,
+    "oilYieldPct": 36.86,
+    "efficiencyPct": 90.5,
+    "_id": "6b323b91cfff897bd4c6bb51"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 3150,
+    "oilOutputKg": 1153.53,
+    "cakeOutputKg": 1900.4,
+    "runningHours": 22.7,
+    "downtimeHours": 0,
+    "wastageKg": 96.07,
+    "oilYieldPct": 36.62,
+    "efficiencyPct": 92.51,
+    "_id": "6b323b91cfff897bd4c6bb52"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1650,
+    "oilOutputKg": 594.99,
+    "cakeOutputKg": 983.07,
+    "runningHours": 17.2,
+    "downtimeHours": 1.6,
+    "wastageKg": 71.94,
+    "oilYieldPct": 36.06,
+    "efficiencyPct": 87.21,
+    "_id": "6b323b91cfff897bd4c6bb53",
+    "downtimeReason": "Worm cleaning"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "passed",
+  "seedInputKg": 7800,
+  "oilOutputKg": 2854.32,
+  "cakeOutputKg": 4685.57,
+  "wastageKg": 260.11,
+  "wastagePct": 3.33,
+  "oilYieldPct": 36.59,
+  "runningHours": 62,
+  "downtimeHours": 1.6,
+  "costs": {
+   "material": 920400,
+   "labour": 14040,
+   "electricity": 16120,
+   "maintenance": 3720,
+   "overhead": 7020,
+   "total": 961300
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 1013283.6,
+   "cakeBasis": 224907.36,
+   "oilSharePct": 81.84,
+   "cakeSharePct": 18.16,
+   "oilCost": 786687.64,
+   "cakeCost": 174612.36,
+   "oilCostPerKg": 275.613,
+   "cakeCostPerKg": 37.266,
+   "oilCostPerLitre": 250.8078,
+   "oilLitres": 3136.615,
+   "oilSalesValue": 1013283.6,
+   "cakeSalesValue": 224907.36,
+   "oilMargin": 226595.96,
+   "cakeMargin": 50295,
+   "grossMargin": 276890.96,
+   "grossMarginPct": 22.36
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b8ecfff897bd4c6b7dd",
+    "batchNo": "GRN-8384-0009-A",
+    "qty": 846,
+    "value": 99828
+   },
+   {
+    "layer": "6b323b8fcfff897bd4c6b8dc",
+    "batchNo": "GRN-8384-0010-A",
+    "qty": 6954,
+    "value": 820572
+   }
+  ],
+  "createdAt": "2026-12-28T10:36:01.383Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-11-11T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b98b",
+  "batchNo": "MOB-8384-0006",
+  "date": "2026-10-17T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 3300,
+    "oilOutputKg": 1207.14,
+    "cakeOutputKg": 1988.91,
+    "runningHours": 24,
+    "downtimeHours": 0,
+    "wastageKg": 103.95,
+    "oilYieldPct": 36.58,
+    "efficiencyPct": 91.67,
+    "_id": "6b323b90cfff897bd4c6b98c"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 3000,
+    "oilOutputKg": 1080.6,
+    "cakeOutputKg": 1795.8,
+    "runningHours": 23.1,
+    "downtimeHours": 0.9,
+    "wastageKg": 123.6,
+    "oilYieldPct": 36.02,
+    "efficiencyPct": 86.58,
+    "_id": "6b323b90cfff897bd4c6b98d",
+    "downtimeReason": "Power cut"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1800,
+    "oilOutputKg": 655.92,
+    "cakeOutputKg": 1074.24,
+    "runningHours": 17.7,
+    "downtimeHours": 0,
+    "wastageKg": 69.84,
+    "oilYieldPct": 36.44,
+    "efficiencyPct": 92.45,
+    "_id": "6b323b90cfff897bd4c6b98e"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "passed",
+  "seedInputKg": 8100,
+  "oilOutputKg": 2943.66,
+  "cakeOutputKg": 4858.95,
+  "wastageKg": 297.39,
+  "wastagePct": 3.67,
+  "oilYieldPct": 36.34,
+  "runningHours": 64.8,
+  "downtimeHours": 0.9,
+  "costs": {
+   "material": 954654,
+   "labour": 14580,
+   "electricity": 16848,
+   "maintenance": 3888,
+   "overhead": 7290,
+   "total": 997260
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 1044999.3,
+   "cakeBasis": 233229.6,
+   "oilSharePct": 81.75,
+   "cakeSharePct": 18.25,
+   "oilCost": 815296.85,
+   "cakeCost": 181963.15,
+   "oilCostPerKg": 276.9671,
+   "cakeCostPerKg": 37.4491,
+   "oilCostPerLitre": 252.0401,
+   "oilLitres": 3234.791,
+   "oilSalesValue": 1044999.3,
+   "cakeSalesValue": 233229.6,
+   "oilMargin": 229702.45,
+   "cakeMargin": 51266.45,
+   "grossMargin": 280968.9,
+   "grossMarginPct": 21.98
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b8dcfff897bd4c6b6a5",
+    "batchNo": "GRN-8384-0008-A",
+    "qty": 1146,
+    "value": 134082
+   },
+   {
+    "layer": "6b323b8ecfff897bd4c6b7dd",
+    "batchNo": "GRN-8384-0009-A",
+    "qty": 6954,
+    "value": 820572
+   }
+  ],
+  "createdAt": "2026-12-28T10:36:00.091Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-10-18T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b847",
+  "batchNo": "MOB-8384-0005",
+  "date": "2026-10-01T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 3000,
+    "oilOutputKg": 1069.2,
+    "cakeOutputKg": 1793.1,
+    "runningHours": 23.8,
+    "downtimeHours": 0,
+    "wastageKg": 137.7,
+    "oilYieldPct": 35.64,
+    "efficiencyPct": 84.03,
+    "_id": "6b323b8fcfff897bd4c6b848"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 3000,
+    "oilOutputKg": 1115.1,
+    "cakeOutputKg": 1787.7,
+    "runningHours": 23.5,
+    "downtimeHours": 0,
+    "wastageKg": 97.2,
+    "oilYieldPct": 37.17,
+    "efficiencyPct": 85.11,
+    "_id": "6b323b8fcfff897bd4c6b849"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1800,
+    "oilOutputKg": 647.1,
+    "cakeOutputKg": 1084.68,
+    "runningHours": 18.1,
+    "downtimeHours": 0,
+    "wastageKg": 68.22,
+    "oilYieldPct": 35.95,
+    "efficiencyPct": 90.41,
+    "_id": "6b323b8fcfff897bd4c6b84a"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "passed",
+  "seedInputKg": 7800,
+  "oilOutputKg": 2831.4,
+  "cakeOutputKg": 4665.48,
+  "wastageKg": 303.12,
+  "wastagePct": 3.89,
+  "oilYieldPct": 36.3,
+  "runningHours": 65.4,
+  "downtimeHours": 0,
+  "costs": {
+   "material": 911476,
+   "labour": 14040,
+   "electricity": 17004,
+   "maintenance": 3924,
+   "overhead": 7020,
+   "total": 953464
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 1005147,
+   "cakeBasis": 223943.04,
+   "oilSharePct": 81.78,
+   "cakeSharePct": 18.22,
+   "oilCost": 779740.66,
+   "cakeCost": 173723.34,
+   "oilCostPerKg": 275.3905,
+   "cakeCostPerKg": 37.2359,
+   "oilCostPerLitre": 250.6054,
+   "oilLitres": 3111.429,
+   "oilSalesValue": 1005147,
+   "cakeSalesValue": 223943.04,
+   "oilMargin": 225406.34,
+   "cakeMargin": 50219.7,
+   "grossMargin": 275626.04,
+   "grossMarginPct": 22.43
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b8dcfff897bd4c6b5d5",
+    "batchNo": "GRN-8384-0007-A",
+    "qty": 562,
+    "value": 64630
+   },
+   {
+    "layer": "6b323b8dcfff897bd4c6b6a5",
+    "batchNo": "GRN-8384-0008-A",
+    "qty": 7238,
+    "value": 846846
+   }
+  ],
+  "createdAt": "2026-12-28T10:35:59.158Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-10-02T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b729",
+  "batchNo": "MOB-8384-0004",
+  "date": "2026-09-16T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 3300,
+    "oilOutputKg": 1166.22,
+    "cakeOutputKg": 1963.5,
+    "runningHours": 23.8,
+    "downtimeHours": 0,
+    "wastageKg": 170.28,
+    "oilYieldPct": 35.34,
+    "efficiencyPct": 92.44,
+    "_id": "6b323b8ecfff897bd4c6b72a"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 3300,
+    "oilOutputKg": 1228.59,
+    "cakeOutputKg": 1980.99,
+    "runningHours": 24.1,
+    "downtimeHours": 1.7,
+    "wastageKg": 90.42,
+    "oilYieldPct": 37.23,
+    "efficiencyPct": 91.29,
+    "_id": "6b323b8ecfff897bd4c6b72b",
+    "downtimeReason": "Power cut"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1500,
+    "oilOutputKg": 548.85,
+    "cakeOutputKg": 892.65,
+    "runningHours": 14.6,
+    "downtimeHours": 0,
+    "wastageKg": 58.5,
+    "oilYieldPct": 36.59,
+    "efficiencyPct": 93.4,
+    "_id": "6b323b8ecfff897bd4c6b72c"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "passed",
+  "seedInputKg": 8100,
+  "oilOutputKg": 2943.66,
+  "cakeOutputKg": 4837.14,
+  "wastageKg": 319.2,
+  "wastagePct": 3.94,
+  "oilYieldPct": 36.34,
+  "runningHours": 62.5,
+  "downtimeHours": 1.7,
+  "costs": {
+   "material": 934593,
+   "labour": 14580,
+   "electricity": 16250,
+   "maintenance": 3750,
+   "overhead": 7290,
+   "total": 976463
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 1044999.3,
+   "cakeBasis": 232182.72,
+   "oilSharePct": 81.82,
+   "cakeSharePct": 18.18,
+   "oilCost": 798948.89,
+   "cakeCost": 177514.11,
+   "oilCostPerKg": 271.4134,
+   "cakeCostPerKg": 36.6982,
+   "oilCostPerLitre": 246.9862,
+   "oilLitres": 3234.791,
+   "oilSalesValue": 1044999.3,
+   "cakeSalesValue": 232182.72,
+   "oilMargin": 246050.41,
+   "cakeMargin": 54668.61,
+   "grossMargin": 300719.02,
+   "grossMarginPct": 23.55
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b8ccfff897bd4c6b4e0",
+    "batchNo": "GRN-8384-0006-A",
+    "qty": 2062,
+    "value": 240223
+   },
+   {
+    "layer": "6b323b8dcfff897bd4c6b5d5",
+    "batchNo": "GRN-8384-0007-A",
+    "qty": 6038,
+    "value": 694370
+   }
+  ],
+  "createdAt": "2026-12-28T10:35:58.324Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-09-17T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b614",
+  "batchNo": "MOB-8384-0003",
+  "date": "2026-09-01T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 3000,
+    "oilOutputKg": 1113.3,
+    "cakeOutputKg": 1807.5,
+    "runningHours": 22.5,
+    "downtimeHours": 0.8,
+    "wastageKg": 79.2,
+    "oilYieldPct": 37.11,
+    "efficiencyPct": 88.89,
+    "_id": "6b323b8dcfff897bd4c6b615",
+    "downtimeReason": "Power cut"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 3000,
+    "oilOutputKg": 1106.4,
+    "cakeOutputKg": 1793.4,
+    "runningHours": 23.6,
+    "downtimeHours": 0,
+    "wastageKg": 100.2,
+    "oilYieldPct": 36.88,
+    "efficiencyPct": 84.75,
+    "_id": "6b323b8dcfff897bd4c6b616"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 2100,
+    "oilOutputKg": 782.88,
+    "cakeOutputKg": 1254.33,
+    "runningHours": 21,
+    "downtimeHours": 1,
+    "wastageKg": 62.79,
+    "oilYieldPct": 37.28,
+    "efficiencyPct": 90.91,
+    "_id": "6b323b8dcfff897bd4c6b617",
+    "downtimeReason": "Power cut"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "passed",
+  "seedInputKg": 8100,
+  "oilOutputKg": 3002.58,
+  "cakeOutputKg": 4855.23,
+  "wastageKg": 242.19,
+  "wastagePct": 2.99,
+  "oilYieldPct": 37.07,
+  "runningHours": 67.1,
+  "downtimeHours": 1.8,
+  "costs": {
+   "material": 941907,
+   "labour": 14580,
+   "electricity": 17446,
+   "maintenance": 4026,
+   "overhead": 7290,
+   "total": 985249
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 1065915.9,
+   "cakeBasis": 233051.04,
+   "oilSharePct": 82.06,
+   "cakeSharePct": 17.94,
+   "oilCost": 808482.91,
+   "cakeCost": 176766.09,
+   "oilCostPerKg": 269.2627,
+   "cakeCostPerKg": 36.4074,
+   "oilCostPerLitre": 245.0291,
+   "oilLitres": 3299.538,
+   "oilSalesValue": 1065915.9,
+   "cakeSalesValue": 233051.04,
+   "oilMargin": 257432.99,
+   "cakeMargin": 56284.95,
+   "grossMargin": 313717.94,
+   "grossMarginPct": 24.15
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b8bcfff897bd4c6b3ac",
+    "batchNo": "GRN-8384-0005-A",
+    "qty": 1162,
+    "value": 133630
+   },
+   {
+    "layer": "6b323b8ccfff897bd4c6b4e0",
+    "batchNo": "GRN-8384-0006-A",
+    "qty": 6938,
+    "value": 808277
+   }
+  ],
+  "createdAt": "2026-12-28T10:35:57.336Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-09-02T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4f8",
+  "batchNo": "MOB-8384-0002",
+  "date": "2026-08-16T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 3300,
+    "oilOutputKg": 1179.42,
+    "cakeOutputKg": 1966.14,
+    "runningHours": 24.7,
+    "downtimeHours": 2,
+    "wastageKg": 154.44,
+    "oilYieldPct": 35.74,
+    "efficiencyPct": 89.07,
+    "_id": "6b323b8ccfff897bd4c6b4f9",
+    "downtimeReason": "Belt adjustment"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 3150,
+    "oilOutputKg": 1134,
+    "cakeOutputKg": 1900.08,
+    "runningHours": 23.6,
+    "downtimeHours": 0,
+    "wastageKg": 115.92,
+    "oilYieldPct": 36,
+    "efficiencyPct": 88.98,
+    "_id": "6b323b8ccfff897bd4c6b4fa"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1950,
+    "oilOutputKg": 706.49,
+    "cakeOutputKg": 1168.25,
+    "runningHours": 20.2,
+    "downtimeHours": 0,
+    "wastageKg": 75.26,
+    "oilYieldPct": 36.23,
+    "efficiencyPct": 87.76,
+    "_id": "6b323b8ccfff897bd4c6b4fb"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "passed",
+  "seedInputKg": 8400,
+  "oilOutputKg": 3019.91,
+  "cakeOutputKg": 5034.47,
+  "wastageKg": 345.62,
+  "wastagePct": 4.11,
+  "oilYieldPct": 35.95,
+  "runningHours": 68.5,
+  "downtimeHours": 2,
+  "costs": {
+   "material": 964811,
+   "labour": 15120,
+   "electricity": 17810,
+   "maintenance": 4110,
+   "overhead": 7560,
+   "total": 1009411
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 1072068.05,
+   "cakeBasis": 241654.56,
+   "oilSharePct": 81.61,
+   "cakeSharePct": 18.39,
+   "oilCost": 823733.47,
+   "cakeCost": 185677.53,
+   "oilCostPerKg": 272.7676,
+   "cakeCostPerKg": 36.8812,
+   "oilCostPerLitre": 248.2185,
+   "oilLitres": 3318.582,
+   "oilSalesValue": 1072068.05,
+   "cakeSalesValue": 241654.56,
+   "oilMargin": 248334.58,
+   "cakeMargin": 55977.03,
+   "grossMargin": 304311.61,
+   "grossMarginPct": 23.16
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b8acfff897bd4c6b2e4",
+    "batchNo": "GRN-8384-0001-A",
+    "qty": 1189,
+    "value": 135546
+   },
+   {
+    "layer": "6b323b8bcfff897bd4c6b3ac",
+    "batchNo": "GRN-8384-0005-A",
+    "qty": 7211,
+    "value": 829265
+   }
+  ],
+  "createdAt": "2026-12-28T10:35:56.448Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-08-17T00:00:00.000Z"
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3b2",
+  "batchNo": "MOB-8384-0001",
+  "date": "2026-07-31T00:00:00.000Z",
+  "seedItem": {
+   "_id": "6b323b8acfff897bd4c6af72",
+   "name": "Mustard Seed - Yellow"
+  },
+  "oilItem": {
+   "_id": "6b323b8acfff897bd4c6af7b",
+   "name": "Mustard Oil - Bulk"
+  },
+  "cakeItem": {
+   "_id": "6b323b8acfff897bd4c6af7c",
+   "name": "Mustard Cake"
+  },
+  "rawWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "outputWarehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "supervisor": {
+   "_id": "6b323b8acfff897bd4c6afb5",
+   "name": "Sunil Yadav"
+  },
+  "runs": [
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cd",
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afb9",
+     "name": "Rajesh Mahara"
+    },
+    "seedInputKg": 3300,
+    "oilOutputKg": 1207.14,
+    "cakeOutputKg": 1954.26,
+    "runningHours": 23.3,
+    "downtimeHours": 1.5,
+    "wastageKg": 138.6,
+    "oilYieldPct": 36.58,
+    "efficiencyPct": 94.42,
+    "_id": "6b323b8bcfff897bd4c6b3b3",
+    "downtimeReason": "Power cut"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2ce",
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "capacityKgPerHour": 150
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afba",
+     "name": "Suresh Paswan"
+    },
+    "seedInputKg": 3300,
+    "oilOutputKg": 1222.98,
+    "cakeOutputKg": 1961.19,
+    "runningHours": 24.5,
+    "downtimeHours": 1.9,
+    "wastageKg": 115.83,
+    "oilYieldPct": 37.06,
+    "efficiencyPct": 89.8,
+    "_id": "6b323b8bcfff897bd4c6b3b4",
+    "downtimeReason": "Worm cleaning"
+   },
+   {
+    "machine": {
+     "_id": "6b323b8acfff897bd4c6b2cf",
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "capacityKgPerHour": 110
+    },
+    "shift": "Day",
+    "operator": {
+     "_id": "6b323b8acfff897bd4c6afbb",
+     "name": "Kamal Das"
+    },
+    "seedInputKg": 1800,
+    "oilOutputKg": 655.56,
+    "cakeOutputKg": 1076.04,
+    "runningHours": 19.3,
+    "downtimeHours": 1,
+    "wastageKg": 68.4,
+    "oilYieldPct": 36.42,
+    "efficiencyPct": 84.79,
+    "_id": "6b323b8bcfff897bd4c6b3b5",
+    "downtimeReason": "Power cut"
+   }
+  ],
+  "status": "completed",
+  "qcStatus": "passed",
+  "seedInputKg": 8400,
+  "oilOutputKg": 3085.68,
+  "cakeOutputKg": 4991.49,
+  "wastageKg": 322.83,
+  "wastagePct": 3.84,
+  "oilYieldPct": 36.73,
+  "runningHours": 67.1,
+  "downtimeHours": 4.4,
+  "costs": {
+   "material": 957600,
+   "labour": 15120,
+   "electricity": 17446,
+   "maintenance": 4026,
+   "overhead": 7560,
+   "total": 1001752
+  },
+  "costing": {
+   "method": "sales_value",
+   "densityKgPerLitre": 0.91,
+   "oilPricePerKg": 355,
+   "cakePricePerKg": 48,
+   "oilFurtherCostPerKg": 12,
+   "cakeFurtherCostPerKg": 1,
+   "oilBasis": 1095416.4,
+   "cakeBasis": 239591.52,
+   "oilSharePct": 82.05,
+   "cakeSharePct": 17.95,
+   "oilCost": 821969.33,
+   "cakeCost": 179782.67,
+   "oilCostPerKg": 266.3819,
+   "cakeCostPerKg": 36.0178,
+   "oilCostPerLitre": 242.4075,
+   "oilLitres": 3390.857,
+   "oilSalesValue": 1095416.4,
+   "cakeSalesValue": 239591.52,
+   "oilMargin": 273447.07,
+   "cakeMargin": 59808.85,
+   "grossMargin": 333255.92,
+   "grossMarginPct": 24.96
+  },
+  "materialLots": [
+   {
+    "layer": "6b323b8acfff897bd4c6b2e4",
+    "batchNo": "GRN-8384-0001-A",
+    "qty": 8400,
+    "value": 957600
+   }
+  ],
+  "createdAt": "2026-12-28T10:35:55.259Z",
+  "createdByName": "Sunil Yadav",
+  "completedOn": "2026-08-01T00:00:00.000Z"
+ }
+]

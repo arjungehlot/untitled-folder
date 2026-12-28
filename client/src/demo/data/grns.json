@@ -1,0 +1,1037 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6be69",
+  "no": "GRN-8384-0019",
+  "date": "2026-12-25T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b93cfff897bd4c6be35",
+   "no": "PO-8384-0019"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 8424",
+  "challanNo": "CH-505",
+  "lines": [
+   {
+    "poLine": "6b323b93cfff897bd4c6be36",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 7200,
+    "rejectedQty": 0,
+    "acceptedQty": 7200,
+    "rate": 122,
+    "taxable": false,
+    "value": 878400,
+    "batchNo": "GRN-8384-0019-A",
+    "moisturePct": 6.7,
+    "oilContentPct": 37.1,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b93cfff897bd4c6be6a"
+   }
+  ],
+  "value": 878400,
+  "status": "pending",
+  "createdAt": "2026-12-28T10:36:03.579Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6be0e",
+  "no": "GRN-8384-0018",
+  "date": "2026-12-18T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b93cfff897bd4c6bddd",
+   "no": "PO-8384-0018"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9d",
+   "code": "SUP-008",
+   "name": "Hetauda Plastic Udhyog"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Ma 1 Kha 5818",
+  "challanNo": "CH-126",
+  "lines": [
+   {
+    "poLine": "6b323b93cfff897bd4c6bdde",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af77",
+     "code": "PK-2000",
+     "name": "HDPE Jar 2 Litre",
+     "uom": "PCS"
+    },
+    "receivedQty": 900,
+    "rejectedQty": 0,
+    "acceptedQty": 900,
+    "rate": 32,
+    "taxable": true,
+    "value": 28800,
+    "batchNo": "GRN-8384-0018-A",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b93cfff897bd4c6be0f"
+   },
+   {
+    "poLine": "6b323b93cfff897bd4c6bddf",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af78",
+     "code": "PK-5000",
+     "name": "HDPE Jar 5 Litre",
+     "uom": "PCS"
+    },
+    "receivedQty": 900,
+    "rejectedQty": 0,
+    "acceptedQty": 900,
+    "rate": 68,
+    "taxable": true,
+    "value": 61200,
+    "batchNo": "GRN-8384-0018-B",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b93cfff897bd4c6be10"
+   }
+  ],
+  "value": 90000,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:03.356Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bdcd",
+  "no": "GRN-8384-0017",
+  "date": "2026-12-15T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b93cfff897bd4c6bdc3",
+   "no": "PO-8384-0017"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 7934",
+  "challanNo": "CH-244",
+  "lines": [
+   {
+    "poLine": "6b323b93cfff897bd4c6bdc4",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af73",
+     "code": "RM-002",
+     "name": "Mustard Seed - Black",
+     "uom": "KG"
+    },
+    "receivedQty": 4800,
+    "rejectedQty": 0,
+    "acceptedQty": 4800,
+    "rate": 109,
+    "taxable": false,
+    "value": 523200,
+    "batchNo": "GRN-8384-0017-A",
+    "moisturePct": 6,
+    "oilContentPct": 39,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b93cfff897bd4c6bdce"
+   }
+  ],
+  "value": 523200,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:03.175Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b92cfff897bd4c6bcb4",
+  "no": "GRN-8384-0016",
+  "date": "2026-12-02T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b92cfff897bd4c6bc9c",
+   "no": "PO-8384-0016"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9a",
+   "code": "SUP-005",
+   "name": "Dang Valley Oilseeds"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 4653",
+  "challanNo": "CH-180",
+  "lines": [
+   {
+    "poLine": "6b323b92cfff897bd4c6bc9d",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 7800,
+    "rejectedQty": 18,
+    "acceptedQty": 7782,
+    "rate": 121,
+    "taxable": false,
+    "value": 941622,
+    "batchNo": "GRN-8384-0016-A",
+    "moisturePct": 6.5,
+    "oilContentPct": 40.1,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "rejectReason": "High moisture bags",
+    "_id": "6b323b92cfff897bd4c6bcb5"
+   }
+  ],
+  "value": 941622,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:02.381Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bc2e",
+  "no": "GRN-8384-0015",
+  "date": "2026-11-20T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b91cfff897bd4c6bbfb",
+   "no": "PO-8384-0015"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9c",
+   "code": "SUP-007",
+   "name": "Terai Print & Pack"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Ma 1 Kha 2650",
+  "challanNo": "CH-424",
+  "lines": [
+   {
+    "poLine": "6b323b91cfff897bd4c6bbfc",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "receivedQty": 15000,
+    "rejectedQty": 0,
+    "acceptedQty": 15000,
+    "rate": 1.6,
+    "taxable": true,
+    "value": 24000,
+    "batchNo": "GRN-8384-0015-A",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b91cfff897bd4c6bc2f"
+   },
+   {
+    "poLine": "6b323b91cfff897bd4c6bbfd",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "receivedQty": 15000,
+    "rejectedQty": 0,
+    "acceptedQty": 15000,
+    "rate": 2.2,
+    "taxable": true,
+    "value": 33000,
+    "batchNo": "GRN-8384-0015-B",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b91cfff897bd4c6bc30"
+   }
+  ],
+  "value": 57000,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:01.977Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bbeb",
+  "no": "GRN-8384-0014",
+  "date": "2026-11-18T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b91cfff897bd4c6bbd4",
+   "no": "PO-8384-0014"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 2871",
+  "challanNo": "CH-177",
+  "lines": [
+   {
+    "poLine": "6b323b91cfff897bd4c6bbd5",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 7200,
+    "rejectedQty": 0,
+    "acceptedQty": 7200,
+    "rate": 120,
+    "taxable": false,
+    "value": 864000,
+    "batchNo": "GRN-8384-0014-A",
+    "moisturePct": 7.3,
+    "oilContentPct": 38.6,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b91cfff897bd4c6bbec"
+   }
+  ],
+  "value": 864000,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:01.817Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6baee",
+  "no": "GRN-8384-0013",
+  "date": "2026-11-04T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b91cfff897bd4c6bae0",
+   "no": "PO-8384-0013"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af99",
+   "code": "SUP-004",
+   "name": "Siraha Kisan Sahakari"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 9295",
+  "challanNo": "CH-702",
+  "lines": [
+   {
+    "poLine": "6b323b91cfff897bd4c6bae1",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 6000,
+    "rejectedQty": 0,
+    "acceptedQty": 6000,
+    "rate": 119.5,
+    "taxable": false,
+    "value": 717000,
+    "batchNo": "GRN-8384-0013-A",
+    "moisturePct": 6.6,
+    "oilContentPct": 39.4,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b91cfff897bd4c6baef"
+   }
+  ],
+  "value": 717000,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:01.142Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba2d",
+  "no": "GRN-8384-0012",
+  "date": "2026-10-21T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b90cfff897bd4c6b9ba",
+   "no": "PO-8384-0012"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 8059",
+  "challanNo": "CH-818",
+  "lines": [
+   {
+    "poLine": "6b323b90cfff897bd4c6b9bb",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 7500,
+    "rejectedQty": 0,
+    "acceptedQty": 7500,
+    "rate": 119,
+    "taxable": false,
+    "value": 892500,
+    "batchNo": "GRN-8384-0012-A",
+    "moisturePct": 6.9,
+    "oilContentPct": 40.6,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b90cfff897bd4c6ba2e"
+   }
+  ],
+  "value": 892500,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:00.524Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6b974",
+  "no": "GRN-8384-0011",
+  "date": "2026-10-16T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8fcfff897bd4c6b946",
+   "no": "PO-8384-0011"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9b",
+   "code": "SUP-006",
+   "name": "Birgunj Polymers"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Ma 1 Kha 7875",
+  "challanNo": "CH-972",
+  "lines": [
+   {
+    "poLine": "6b323b8fcfff897bd4c6b947",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af75",
+     "code": "PK-500",
+     "name": "PET Bottle 500 ML",
+     "uom": "PCS"
+    },
+    "receivedQty": 4500,
+    "rejectedQty": 0,
+    "acceptedQty": 4500,
+    "rate": 9,
+    "taxable": true,
+    "value": 40500,
+    "batchNo": "GRN-8384-0011-A",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b90cfff897bd4c6b975"
+   },
+   {
+    "poLine": "6b323b8fcfff897bd4c6b948",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af76",
+     "code": "PK-1000",
+     "name": "PET Bottle 1 Litre",
+     "uom": "PCS"
+    },
+    "receivedQty": 7500,
+    "rejectedQty": 0,
+    "acceptedQty": 7500,
+    "rate": 14,
+    "taxable": true,
+    "value": 105000,
+    "batchNo": "GRN-8384-0011-B",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b90cfff897bd4c6b976"
+   }
+  ],
+  "value": 145500,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:36:00.037Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8fcfff897bd4c6b8d2",
+  "no": "GRN-8384-0010",
+  "date": "2026-10-07T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8fcfff897bd4c6b8c8",
+   "no": "PO-8384-0010"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 9314",
+  "challanNo": "CH-987",
+  "lines": [
+   {
+    "poLine": "6b323b8fcfff897bd4c6b8c9",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 7800,
+    "rejectedQty": 0,
+    "acceptedQty": 7800,
+    "rate": 118,
+    "taxable": false,
+    "value": 920400,
+    "batchNo": "GRN-8384-0010-A",
+    "moisturePct": 6.3,
+    "oilContentPct": 37.3,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8fcfff897bd4c6b8d3"
+   }
+  ],
+  "value": 920400,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:59.577Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8ecfff897bd4c6b7d3",
+  "no": "GRN-8384-0009",
+  "date": "2026-09-23T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8ecfff897bd4c6b7b4",
+   "no": "PO-8384-0009"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9a",
+   "code": "SUP-005",
+   "name": "Dang Valley Oilseeds"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 4569",
+  "challanNo": "CH-238",
+  "lines": [
+   {
+    "poLine": "6b323b8ecfff897bd4c6b7b5",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 7800,
+    "rejectedQty": 0,
+    "acceptedQty": 7800,
+    "rate": 118,
+    "taxable": false,
+    "value": 920400,
+    "batchNo": "GRN-8384-0009-A",
+    "moisturePct": 7.7,
+    "oilContentPct": 40.6,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8ecfff897bd4c6b7d4"
+   }
+  ],
+  "value": 920400,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:58.843Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b69b",
+  "no": "GRN-8384-0008",
+  "date": "2026-09-09T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8dcfff897bd4c6b68d",
+   "no": "PO-8384-0008"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 4943",
+  "challanNo": "CH-410",
+  "lines": [
+   {
+    "poLine": "6b323b8dcfff897bd4c6b68e",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 8400,
+    "rejectedQty": 16,
+    "acceptedQty": 8384,
+    "rate": 117,
+    "taxable": false,
+    "value": 980928,
+    "batchNo": "GRN-8384-0008-A",
+    "moisturePct": 7.3,
+    "oilContentPct": 38.7,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "rejectReason": "High moisture bags",
+    "_id": "6b323b8dcfff897bd4c6b69c"
+   }
+  ],
+  "value": 980928,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:57.821Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8dcfff897bd4c6b5cb",
+  "no": "GRN-8384-0007",
+  "date": "2026-08-26T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8dcfff897bd4c6b5b7",
+   "no": "PO-8384-0007"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af99",
+   "code": "SUP-004",
+   "name": "Siraha Kisan Sahakari"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 2684",
+  "challanNo": "CH-643",
+  "lines": [
+   {
+    "poLine": "6b323b8dcfff897bd4c6b5b8",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 6600,
+    "rejectedQty": 0,
+    "acceptedQty": 6600,
+    "rate": 115,
+    "taxable": false,
+    "value": 759000,
+    "batchNo": "GRN-8384-0007-A",
+    "moisturePct": 7.3,
+    "oilContentPct": 39.3,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8dcfff897bd4c6b5cc"
+   }
+  ],
+  "value": 759000,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:57.067Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8ccfff897bd4c6b4d6",
+  "no": "GRN-8384-0006",
+  "date": "2026-08-12T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8ccfff897bd4c6b4c2",
+   "no": "PO-8384-0006"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af98",
+   "code": "SUP-003",
+   "name": "Chitwan Agro Suppliers"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 6452",
+  "challanNo": "CH-731",
+  "lines": [
+   {
+    "poLine": "6b323b8ccfff897bd4c6b4c3",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 9000,
+    "rejectedQty": 0,
+    "acceptedQty": 9000,
+    "rate": 116.5,
+    "taxable": false,
+    "value": 1048500,
+    "batchNo": "GRN-8384-0006-A",
+    "moisturePct": 6.3,
+    "oilContentPct": 40,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8ccfff897bd4c6b4d7"
+   }
+  ],
+  "value": 1048500,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:56.304Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b3a2",
+  "no": "GRN-8384-0005",
+  "date": "2026-07-31T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8bcfff897bd4c6b38a",
+   "no": "PO-8384-0005"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af97",
+   "code": "SUP-002",
+   "name": "Sarlahi Tel Biu Bhandar"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 2624",
+  "challanNo": "CH-802",
+  "lines": [
+   {
+    "poLine": "6b323b8bcfff897bd4c6b38b",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 8400,
+    "rejectedQty": 27,
+    "acceptedQty": 8373,
+    "rate": 115,
+    "taxable": false,
+    "value": 962895,
+    "batchNo": "GRN-8384-0005-A",
+    "moisturePct": 6,
+    "oilContentPct": 37.7,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "rejectReason": "High moisture bags",
+    "_id": "6b323b8bcfff897bd4c6b3a3"
+   }
+  ],
+  "value": 962895,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:55.209Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8bcfff897bd4c6b365",
+  "no": "GRN-8384-0004",
+  "date": "2026-07-27T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8acfff897bd4c6b32c",
+   "no": "PO-8384-0004"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9c",
+   "code": "SUP-007",
+   "name": "Terai Print & Pack"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Ma 1 Kha 6908",
+  "challanNo": "CH-572",
+  "lines": [
+   {
+    "poLine": "6b323b8acfff897bd4c6b32d",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af79",
+     "code": "PK-CAP",
+     "name": "Tamper-proof Cap",
+     "uom": "PCS"
+    },
+    "receivedQty": 42000,
+    "rejectedQty": 0,
+    "acceptedQty": 42000,
+    "rate": 1.6,
+    "taxable": true,
+    "value": 67200,
+    "batchNo": "GRN-8384-0004-A",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8bcfff897bd4c6b366"
+   },
+   {
+    "poLine": "6b323b8acfff897bd4c6b32e",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af7a",
+     "code": "PK-LBL",
+     "name": "Printed Label Set",
+     "uom": "PCS"
+    },
+    "receivedQty": 42000,
+    "rejectedQty": 0,
+    "acceptedQty": 42000,
+    "rate": 2.2,
+    "taxable": true,
+    "value": 92400,
+    "batchNo": "GRN-8384-0004-B",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8bcfff897bd4c6b367"
+   }
+  ],
+  "value": 159600,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:55.064Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b339",
+  "no": "GRN-8384-0003",
+  "date": "2026-07-26T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8acfff897bd4c6b2f7",
+   "no": "PO-8384-0003"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9d",
+   "code": "SUP-008",
+   "name": "Hetauda Plastic Udhyog"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Ma 1 Kha 2260",
+  "challanNo": "CH-983",
+  "lines": [
+   {
+    "poLine": "6b323b8acfff897bd4c6b2f8",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af77",
+     "code": "PK-2000",
+     "name": "HDPE Jar 2 Litre",
+     "uom": "PCS"
+    },
+    "receivedQty": 3600,
+    "rejectedQty": 0,
+    "acceptedQty": 3600,
+    "rate": 32,
+    "taxable": true,
+    "value": 115200,
+    "batchNo": "GRN-8384-0003-A",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8acfff897bd4c6b33a"
+   },
+   {
+    "poLine": "6b323b8acfff897bd4c6b2f9",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af78",
+     "code": "PK-5000",
+     "name": "HDPE Jar 5 Litre",
+     "uom": "PCS"
+    },
+    "receivedQty": 2400,
+    "rejectedQty": 0,
+    "acceptedQty": 2400,
+    "rate": 68,
+    "taxable": true,
+    "value": 163200,
+    "batchNo": "GRN-8384-0003-B",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8acfff897bd4c6b33b"
+   }
+  ],
+  "value": 278400,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:54.978Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b30e",
+  "no": "GRN-8384-0002",
+  "date": "2026-07-25T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8acfff897bd4c6b2ea",
+   "no": "PO-8384-0002"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af9b",
+   "code": "SUP-006",
+   "name": "Birgunj Polymers"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c9",
+   "name": "Main Factory Store"
+  },
+  "vehicleNo": "Ma 1 Kha 3785",
+  "challanNo": "CH-984",
+  "lines": [
+   {
+    "poLine": "6b323b8acfff897bd4c6b2eb",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af74",
+     "code": "PK-250",
+     "name": "PET Bottle 250 ML",
+     "uom": "PCS"
+    },
+    "receivedQty": 12000,
+    "rejectedQty": 0,
+    "acceptedQty": 12000,
+    "rate": 6.5,
+    "taxable": true,
+    "value": 78000,
+    "batchNo": "GRN-8384-0002-A",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8acfff897bd4c6b30f"
+   },
+   {
+    "poLine": "6b323b8acfff897bd4c6b2ec",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af75",
+     "code": "PK-500",
+     "name": "PET Bottle 500 ML",
+     "uom": "PCS"
+    },
+    "receivedQty": 13500,
+    "rejectedQty": 0,
+    "acceptedQty": 13500,
+    "rate": 9,
+    "taxable": true,
+    "value": 121500,
+    "batchNo": "GRN-8384-0002-B",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8acfff897bd4c6b310"
+   },
+   {
+    "poLine": "6b323b8acfff897bd4c6b2ed",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af76",
+     "code": "PK-1000",
+     "name": "PET Bottle 1 Litre",
+     "uom": "PCS"
+    },
+    "receivedQty": 18000,
+    "rejectedQty": 0,
+    "acceptedQty": 18000,
+    "rate": 14,
+    "taxable": true,
+    "value": 252000,
+    "batchNo": "GRN-8384-0002-C",
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "_id": "6b323b8acfff897bd4c6b311"
+   }
+  ],
+  "value": 451500,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:54.884Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6b2da",
+  "no": "GRN-8384-0001",
+  "date": "2026-07-23T00:00:00.000Z",
+  "purchaseOrder": {
+   "_id": "6b323b8acfff897bd4c6b2d0",
+   "no": "PO-8384-0001"
+  },
+  "supplier": {
+   "_id": "6b323b8acfff897bd4c6af96",
+   "code": "SUP-001",
+   "name": "Mithila Krishi Traders"
+  },
+  "warehouse": {
+   "_id": "6b323b88aeac81d34d3eb7c7",
+   "name": "Raw Material Store"
+  },
+  "vehicleNo": "Ma 1 Kha 5676",
+  "challanNo": "CH-316",
+  "lines": [
+   {
+    "poLine": "6b323b8acfff897bd4c6b2d1",
+    "item": {
+     "_id": "6b323b8acfff897bd4c6af72",
+     "code": "RM-001",
+     "name": "Mustard Seed - Yellow",
+     "uom": "KG"
+    },
+    "receivedQty": 9600,
+    "rejectedQty": 11,
+    "acceptedQty": 9589,
+    "rate": 114,
+    "taxable": false,
+    "value": 1093146,
+    "batchNo": "GRN-8384-0001-A",
+    "moisturePct": 6.9,
+    "oilContentPct": 39,
+    "returnedQty": 0,
+    "returnedValue": 0,
+    "rejectReason": "High moisture bags",
+    "_id": "6b323b8acfff897bd4c6b2db"
+   }
+  ],
+  "value": 1093146,
+  "status": "approved",
+  "createdAt": "2026-12-28T10:35:54.731Z",
+  "createdByName": "Sunil Yadav",
+  "invoiced": true
+ }
+]

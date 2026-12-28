@@ -1,0 +1,17 @@
+{
+  "name": "himalaya-erp",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "npm --prefix client install",
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "//backend": "Off for now. To bring it back: docs/BACKEND.md",
+    "backend:setup": "node scripts/setup.mjs",
+    "backend:db": "docker compose up -d --wait",
+    "backend:seed": "npm --prefix server run seed",
+    "backend:dev": "node scripts/dev.mjs",
+    "backend:start": "npm --prefix server start",
+    "backend:test": "npm --prefix server test"
+  }
+}

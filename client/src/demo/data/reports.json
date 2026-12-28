@@ -1,0 +1,4432 @@
+{
+ "list": [
+  {
+   "key": "trial-balance",
+   "title": "Trial Balance",
+   "group": "Finance"
+  },
+  {
+   "key": "profit-loss",
+   "title": "Profit & Loss",
+   "group": "Finance"
+  },
+  {
+   "key": "balance-sheet",
+   "title": "Balance Sheet",
+   "group": "Finance"
+  },
+  {
+   "key": "cash-flow",
+   "title": "Cash Flow",
+   "group": "Finance"
+  },
+  {
+   "key": "general-ledger",
+   "title": "General Ledger",
+   "group": "Finance",
+   "needs": "account"
+  },
+  {
+   "key": "cash-book",
+   "title": "Cash Book",
+   "group": "Finance"
+  },
+  {
+   "key": "bank-book",
+   "title": "Bank Book",
+   "group": "Finance"
+  },
+  {
+   "key": "receivable-ageing",
+   "title": "Receivable Ageing",
+   "group": "Finance"
+  },
+  {
+   "key": "payable-ageing",
+   "title": "Payable Ageing",
+   "group": "Finance"
+  },
+  {
+   "key": "customer-ledger",
+   "title": "Customer Ledger",
+   "group": "Finance",
+   "needs": "customer"
+  },
+  {
+   "key": "supplier-ledger",
+   "title": "Supplier Ledger",
+   "group": "Finance",
+   "needs": "supplier"
+  },
+  {
+   "key": "reconciliation",
+   "title": "Ledger Reconciliation",
+   "group": "Finance"
+  },
+  {
+   "key": "vat-register",
+   "title": "VAT Register",
+   "group": "Tax"
+  },
+  {
+   "key": "tds-register",
+   "title": "TDS Register",
+   "group": "Tax"
+  },
+  {
+   "key": "stock-valuation",
+   "title": "Stock Valuation",
+   "group": "Inventory"
+  },
+  {
+   "key": "stock-movement",
+   "title": "Stock Movement",
+   "group": "Inventory"
+  },
+  {
+   "key": "low-stock",
+   "title": "Low Stock",
+   "group": "Inventory"
+  },
+  {
+   "key": "expiry",
+   "title": "Expiring Stock",
+   "group": "Inventory"
+  },
+  {
+   "key": "batch-costing",
+   "title": "Batch Costing",
+   "group": "Production"
+  },
+  {
+   "key": "machine-performance",
+   "title": "Machine Performance",
+   "group": "Production"
+  },
+  {
+   "key": "product-profitability",
+   "title": "Product Profitability",
+   "group": "Production"
+  },
+  {
+   "key": "sales-register",
+   "title": "Sales Register",
+   "group": "Sales"
+  },
+  {
+   "key": "sales-by-customer",
+   "title": "Sales by Customer",
+   "group": "Sales"
+  },
+  {
+   "key": "purchase-register",
+   "title": "Purchase Register",
+   "group": "Purchase"
+  },
+  {
+   "key": "purchase-by-supplier",
+   "title": "Purchases by Supplier",
+   "group": "Purchase"
+  },
+  {
+   "key": "campaign-performance",
+   "title": "Campaign Performance",
+   "group": "Marketing"
+  }
+ ],
+ "data": {
+  "trial-balance": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Trial Balance",
+   "columns": [
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "name",
+     "label": "Account",
+     "type": "text"
+    },
+    {
+     "key": "opening",
+     "label": "Opening (Dr +)",
+     "type": "money"
+    },
+    {
+     "key": "debit",
+     "label": "Debit",
+     "type": "money"
+    },
+    {
+     "key": "credit",
+     "label": "Credit",
+     "type": "money"
+    },
+    {
+     "key": "closingDr",
+     "label": "Closing Dr",
+     "type": "money"
+    },
+    {
+     "key": "closingCr",
+     "label": "Closing Cr",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "code": "1000",
+     "name": "Cash in Hand",
+     "opening": 450000,
+     "debit": 0,
+     "credit": 59858,
+     "closingDr": 390142,
+     "closingCr": 0
+    },
+    {
+     "code": "1020",
+     "name": "Bank - Current Account",
+     "opening": 12200000,
+     "debit": 1555259.86,
+     "credit": 10549362,
+     "closingDr": 3205897.86,
+     "closingCr": 0
+    },
+    {
+     "code": "1030",
+     "name": "Bank - Collection Account",
+     "opening": 850000,
+     "debit": 3850750.92,
+     "credit": 0,
+     "closingDr": 4700750.92,
+     "closingCr": 0
+    },
+    {
+     "code": "1100",
+     "name": "Accounts Receivable",
+     "opening": 0,
+     "debit": 7371519.79,
+     "credit": 5406010.78,
+     "closingDr": 1965509.01,
+     "closingCr": 0
+    },
+    {
+     "code": "1200",
+     "name": "VAT Receivable (Input)",
+     "opening": 0,
+     "debit": 146445,
+     "credit": 0,
+     "closingDr": 146445,
+     "closingCr": 0
+    },
+    {
+     "code": "1300",
+     "name": "Inventory - Raw Material",
+     "opening": 0,
+     "debit": 10623591,
+     "credit": 8517249,
+     "closingDr": 2106342,
+     "closingCr": 0
+    },
+    {
+     "code": "1310",
+     "name": "Inventory - Packaging Material",
+     "opening": 0,
+     "debit": 1182000,
+     "credit": 499197.2,
+     "closingDr": 682802.8,
+     "closingCr": 0
+    },
+    {
+     "code": "1320",
+     "name": "Inventory - Bulk Oil",
+     "opening": 0,
+     "debit": 6943844.15,
+     "credit": 6013947.13,
+     "closingDr": 929897.02,
+     "closingCr": 0
+    },
+    {
+     "code": "1330",
+     "name": "Inventory - Mustard Cake",
+     "opening": 0,
+     "debit": 1544511.85,
+     "credit": 968968.18,
+     "closingDr": 575543.67,
+     "closingCr": 0
+    },
+    {
+     "code": "1340",
+     "name": "Inventory - Finished Goods",
+     "opening": 0,
+     "debit": 6551707.13,
+     "credit": 4372060.11,
+     "closingDr": 2179647.02,
+     "closingCr": 0
+    },
+    {
+     "code": "1350",
+     "name": "Work in Progress",
+     "opening": 0,
+     "debit": 8883633,
+     "credit": 8488356,
+     "closingDr": 395277,
+     "closingCr": 0
+    },
+    {
+     "code": "1500",
+     "name": "Plant & Machinery",
+     "opening": 6800000,
+     "debit": 0,
+     "credit": 0,
+     "closingDr": 6800000,
+     "closingCr": 0
+    },
+    {
+     "code": "1510",
+     "name": "Building",
+     "opening": 4500000,
+     "debit": 0,
+     "credit": 0,
+     "closingDr": 4500000,
+     "closingCr": 0
+    },
+    {
+     "code": "2000",
+     "name": "Accounts Payable",
+     "opening": 0,
+     "debit": 9450069,
+     "credit": 11857551,
+     "closingDr": 0,
+     "closingCr": 2407482
+    },
+    {
+     "code": "2010",
+     "name": "Goods Received Not Invoiced",
+     "opening": 0,
+     "debit": 11715591,
+     "credit": 11805591,
+     "closingDr": 0,
+     "closingCr": 90000
+    },
+    {
+     "code": "2100",
+     "name": "VAT Payable (Output)",
+     "opening": 0,
+     "debit": 0,
+     "credit": 702266.89,
+     "closingDr": 0,
+     "closingCr": 702266.89
+    },
+    {
+     "code": "2110",
+     "name": "TDS Payable",
+     "opening": 0,
+     "debit": 0,
+     "credit": 12819,
+     "closingDr": 0,
+     "closingCr": 12819
+    },
+    {
+     "code": "2120",
+     "name": "Salaries Payable",
+     "opening": 0,
+     "debit": 728520,
+     "credit": 728520,
+     "closingDr": 0,
+     "closingCr": 0
+    },
+    {
+     "code": "2130",
+     "name": "SSF Payable",
+     "opening": 0,
+     "debit": 0,
+     "credit": 215760,
+     "closingDr": 0,
+     "closingCr": 215760
+    },
+    {
+     "code": "2200",
+     "name": "Bank Loan",
+     "opening": -4800000,
+     "debit": 0,
+     "credit": 0,
+     "closingDr": 0,
+     "closingCr": 4800000
+    },
+    {
+     "code": "3000",
+     "name": "Share Capital",
+     "opening": -20000000,
+     "debit": 0,
+     "credit": 0,
+     "closingDr": 0,
+     "closingCr": 20000000
+    },
+    {
+     "code": "4000",
+     "name": "Sales - Mustard Oil",
+     "opening": 0,
+     "debit": 0,
+     "credit": 5402052.9,
+     "closingDr": 0,
+     "closingCr": 5402052.9
+    },
+    {
+     "code": "4010",
+     "name": "Sales - Mustard Cake",
+     "opening": 0,
+     "debit": 0,
+     "credit": 1267200,
+     "closingDr": 0,
+     "closingCr": 1267200
+    },
+    {
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil",
+     "opening": 0,
+     "debit": 4372060.11,
+     "credit": 0,
+     "closingDr": 4372060.11,
+     "closingCr": 0
+    },
+    {
+     "code": "5010",
+     "name": "Cost of Sales - Mustard Cake",
+     "opening": 0,
+     "debit": 968968.18,
+     "credit": 0,
+     "closingDr": 968968.18,
+     "closingCr": 0
+    },
+    {
+     "code": "5060",
+     "name": "Stock Adjustments",
+     "opening": 0,
+     "debit": 132,
+     "credit": 0,
+     "closingDr": 132,
+     "closingCr": 0
+    },
+    {
+     "code": "5090",
+     "name": "Production Costs Absorbed",
+     "opening": 0,
+     "debit": 0,
+     "credit": 405078.8,
+     "closingDr": 0,
+     "closingCr": 405078.8
+    },
+    {
+     "code": "6000",
+     "name": "Electricity",
+     "opening": 0,
+     "debit": 114207,
+     "credit": 0,
+     "closingDr": 114207,
+     "closingCr": 0
+    },
+    {
+     "code": "6010",
+     "name": "Salaries & Wages",
+     "opening": 0,
+     "debit": 807780,
+     "credit": 0,
+     "closingDr": 807780,
+     "closingCr": 0
+    },
+    {
+     "code": "6020",
+     "name": "SSF Employer Contribution",
+     "opening": 0,
+     "debit": 139200,
+     "credit": 0,
+     "closingDr": 139200,
+     "closingCr": 0
+    },
+    {
+     "code": "6100",
+     "name": "Repairs & Maintenance",
+     "opening": 0,
+     "debit": 18500,
+     "credit": 0,
+     "closingDr": 18500,
+     "closingCr": 0
+    },
+    {
+     "code": "6110",
+     "name": "Fuel & Transport",
+     "opening": 0,
+     "debit": 41778,
+     "credit": 0,
+     "closingDr": 41778,
+     "closingCr": 0
+    },
+    {
+     "code": "6130",
+     "name": "Marketing & Advertising",
+     "opening": 0,
+     "debit": 57542,
+     "credit": 0,
+     "closingDr": 57542,
+     "closingCr": 0
+    },
+    {
+     "code": "6150",
+     "name": "Telephone & Internet",
+     "opening": 0,
+     "debit": 16000,
+     "credit": 0,
+     "closingDr": 16000,
+     "closingCr": 0
+    },
+    {
+     "code": "6170",
+     "name": "Bank Charges & Interest",
+     "opening": 0,
+     "debit": 188238,
+     "credit": 0,
+     "closingDr": 188238,
+     "closingCr": 0
+    },
+    {
+     "name": "Total",
+     "opening": 0,
+     "debit": 77271847.99,
+     "credit": 77271847.99,
+     "closingDr": 35302659.59,
+     "closingCr": 35302659.59,
+     "_style": "total"
+    }
+   ]
+  },
+  "profit-loss": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Profit & Loss",
+   "columns": [
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "name",
+     "label": "Account",
+     "type": "text"
+    },
+    {
+     "key": "amount",
+     "label": "Amount (NPR)",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Revenue",
+     "_style": "group"
+    },
+    {
+     "code": "4000",
+     "name": "Sales - Mustard Oil",
+     "amount": 5402052.9
+    },
+    {
+     "code": "4010",
+     "name": "Sales - Mustard Cake",
+     "amount": 1267200
+    },
+    {
+     "name": "Net sales",
+     "amount": 6669252.9,
+     "_style": "total"
+    },
+    {
+     "name": "Cost of goods sold",
+     "_style": "group"
+    },
+    {
+     "code": "5000",
+     "name": "Cost of Sales - Mustard Oil",
+     "amount": 4372060.11
+    },
+    {
+     "code": "5010",
+     "name": "Cost of Sales - Mustard Cake",
+     "amount": 968968.18
+    },
+    {
+     "code": "5060",
+     "name": "Stock Adjustments",
+     "amount": 132
+    },
+    {
+     "code": "5090",
+     "name": "Production Costs Absorbed",
+     "amount": -405078.8
+    },
+    {
+     "name": "Total cost of goods sold",
+     "amount": 4936081.49,
+     "_style": "total"
+    },
+    {
+     "name": "Gross profit",
+     "amount": 1733171.41,
+     "_style": "total"
+    },
+    {
+     "name": "Operating expenses",
+     "_style": "group"
+    },
+    {
+     "code": "6000",
+     "name": "Electricity",
+     "amount": 114207
+    },
+    {
+     "code": "6010",
+     "name": "Salaries & Wages",
+     "amount": 807780
+    },
+    {
+     "code": "6020",
+     "name": "SSF Employer Contribution",
+     "amount": 139200
+    },
+    {
+     "code": "6100",
+     "name": "Repairs & Maintenance",
+     "amount": 18500
+    },
+    {
+     "code": "6110",
+     "name": "Fuel & Transport",
+     "amount": 41778
+    },
+    {
+     "code": "6130",
+     "name": "Marketing & Advertising",
+     "amount": 57542
+    },
+    {
+     "code": "6150",
+     "name": "Telephone & Internet",
+     "amount": 16000
+    },
+    {
+     "code": "6170",
+     "name": "Bank Charges & Interest",
+     "amount": 188238
+    },
+    {
+     "name": "Total operating expenses",
+     "amount": 1383245,
+     "_style": "total"
+    },
+    {
+     "name": "Net profit before income tax",
+     "amount": 349926.41,
+     "_style": "total"
+    }
+   ],
+   "note": "Production costs absorbed into stock appear as a credit in cost of goods sold. They offset the factory salaries, electricity and upkeep that were expensed when paid."
+  },
+  "balance-sheet": {
+   "period": "As at 2026-12-28 (2083-09-13 BS)",
+   "title": "Balance Sheet",
+   "columns": [
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "name",
+     "label": "Account",
+     "type": "text"
+    },
+    {
+     "key": "amount",
+     "label": "Amount (NPR)",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Assets",
+     "_style": "group"
+    },
+    {
+     "code": "1000",
+     "name": "Cash in Hand",
+     "amount": 390142
+    },
+    {
+     "code": "1020",
+     "name": "Bank - Current Account",
+     "amount": 3205897.86
+    },
+    {
+     "code": "1030",
+     "name": "Bank - Collection Account",
+     "amount": 4700750.92
+    },
+    {
+     "code": "1100",
+     "name": "Accounts Receivable",
+     "amount": 1965509.01
+    },
+    {
+     "code": "1200",
+     "name": "VAT Receivable (Input)",
+     "amount": 146445
+    },
+    {
+     "code": "1300",
+     "name": "Inventory - Raw Material",
+     "amount": 2106342
+    },
+    {
+     "code": "1310",
+     "name": "Inventory - Packaging Material",
+     "amount": 682802.8
+    },
+    {
+     "code": "1320",
+     "name": "Inventory - Bulk Oil",
+     "amount": 929897.02
+    },
+    {
+     "code": "1330",
+     "name": "Inventory - Mustard Cake",
+     "amount": 575543.67
+    },
+    {
+     "code": "1340",
+     "name": "Inventory - Finished Goods",
+     "amount": 2179647.02
+    },
+    {
+     "code": "1350",
+     "name": "Work in Progress",
+     "amount": 395277
+    },
+    {
+     "code": "1500",
+     "name": "Plant & Machinery",
+     "amount": 6800000
+    },
+    {
+     "code": "1510",
+     "name": "Building",
+     "amount": 4500000
+    },
+    {
+     "name": "Total assets",
+     "amount": 28578254.3,
+     "_style": "total"
+    },
+    {
+     "name": "Liabilities",
+     "_style": "group"
+    },
+    {
+     "code": "2000",
+     "name": "Accounts Payable",
+     "amount": 2407482
+    },
+    {
+     "code": "2010",
+     "name": "Goods Received Not Invoiced",
+     "amount": 90000
+    },
+    {
+     "code": "2100",
+     "name": "VAT Payable (Output)",
+     "amount": 702266.89
+    },
+    {
+     "code": "2110",
+     "name": "TDS Payable",
+     "amount": 12819
+    },
+    {
+     "code": "2130",
+     "name": "SSF Payable",
+     "amount": 215760
+    },
+    {
+     "code": "2200",
+     "name": "Bank Loan",
+     "amount": 4800000
+    },
+    {
+     "name": "Total liabilities",
+     "amount": 8228327.89,
+     "_style": "total"
+    },
+    {
+     "name": "Equity",
+     "_style": "group"
+    },
+    {
+     "code": "3000",
+     "name": "Share Capital",
+     "amount": 20000000
+    },
+    {
+     "name": "Accumulated profit",
+     "amount": 349926.41
+    },
+    {
+     "name": "Total equity",
+     "amount": 20349926.41,
+     "_style": "total"
+    },
+    {
+     "name": "Total liabilities and equity",
+     "amount": 28578254.3,
+     "_style": "total"
+    }
+   ]
+  },
+  "cash-flow": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Cash Flow Statement",
+   "columns": [
+    {
+     "key": "name",
+     "label": "Particulars",
+     "type": "text"
+    },
+    {
+     "key": "amount",
+     "label": "Amount (NPR)",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Operating activities",
+     "_style": "group"
+    },
+    {
+     "name": "Telephone & Internet",
+     "amount": -16000
+    },
+    {
+     "name": "VAT Receivable (Input)",
+     "amount": -4485
+    },
+    {
+     "name": "Fuel & Transport",
+     "amount": -41778
+    },
+    {
+     "name": "Electricity",
+     "amount": -114207
+    },
+    {
+     "name": "Paid to suppliers",
+     "amount": -9450069
+    },
+    {
+     "name": "TDS Payable",
+     "amount": 10119
+    },
+    {
+     "name": "Marketing & Advertising",
+     "amount": -57542
+    },
+    {
+     "name": "Bank Charges & Interest",
+     "amount": -188238
+    },
+    {
+     "name": "Received from customers",
+     "amount": 5406010.78
+    },
+    {
+     "name": "Repairs & Maintenance",
+     "amount": -18500
+    },
+    {
+     "name": "Salaries paid",
+     "amount": -728520
+    },
+    {
+     "name": "Net cash from operating activities",
+     "amount": -5203209.22,
+     "_style": "total"
+    },
+    {
+     "name": "Investing activities",
+     "_style": "group"
+    },
+    {
+     "name": "Net cash from investing activities",
+     "amount": 0,
+     "_style": "total"
+    },
+    {
+     "name": "Financing activities",
+     "_style": "group"
+    },
+    {
+     "name": "Net cash from financing activities",
+     "amount": 0,
+     "_style": "total"
+    },
+    {
+     "name": "Net change in cash",
+     "amount": -5203209.22,
+     "_style": "total"
+    },
+    {
+     "name": "Opening cash and bank",
+     "amount": 13500000
+    },
+    {
+     "name": "Closing cash and bank",
+     "amount": 8296790.78,
+     "_style": "total"
+    }
+   ]
+  },
+  "cash-book": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Cash Book",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date (AD)",
+     "type": "date"
+    },
+    {
+     "key": "bs",
+     "label": "Date (BS)",
+     "type": "text"
+    },
+    {
+     "key": "voucher",
+     "label": "Journal",
+     "type": "text"
+    },
+    {
+     "key": "refNo",
+     "label": "Reference",
+     "type": "text"
+    },
+    {
+     "key": "narration",
+     "label": "Particulars",
+     "type": "text"
+    },
+    {
+     "key": "debit",
+     "label": "Debit",
+     "type": "money"
+    },
+    {
+     "key": "credit",
+     "label": "Credit",
+     "type": "money"
+    },
+    {
+     "key": "balance",
+     "label": "Balance",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "narration": "Opening balance",
+     "balance": 450000,
+     "_style": "group"
+    },
+    {
+     "date": "2026-08-02T00:00:00.000Z",
+     "bs": "2083-04-17",
+     "voucher": "JV-8384-00015",
+     "refNo": "EXP-8384-0002",
+     "narration": "Internet and telephone",
+     "debit": 0,
+     "credit": 3616,
+     "balance": 446384
+    },
+    {
+     "date": "2026-08-05T00:00:00.000Z",
+     "bs": "2083-04-20",
+     "voucher": "JV-8384-00020",
+     "refNo": "EXP-8384-0003",
+     "narration": "Delivery vehicle diesel",
+     "debit": 0,
+     "credit": 7282,
+     "balance": 439102
+    },
+    {
+     "date": "2026-09-01T00:00:00.000Z",
+     "bs": "2083-05-16",
+     "voucher": "JV-8384-00051",
+     "refNo": "EXP-8384-0007",
+     "narration": "Internet and telephone",
+     "debit": 0,
+     "credit": 3616,
+     "balance": 435486
+    },
+    {
+     "date": "2026-09-04T00:00:00.000Z",
+     "bs": "2083-05-19",
+     "voucher": "JV-8384-00057",
+     "refNo": "EXP-8384-0008",
+     "narration": "Delivery vehicle diesel",
+     "debit": 0,
+     "credit": 7683,
+     "balance": 427803
+    },
+    {
+     "date": "2026-10-01T00:00:00.000Z",
+     "bs": "2083-06-15",
+     "voucher": "JV-8384-00087",
+     "refNo": "EXP-8384-0012",
+     "narration": "Internet and telephone",
+     "debit": 0,
+     "credit": 3616,
+     "balance": 424187
+    },
+    {
+     "date": "2026-10-04T00:00:00.000Z",
+     "bs": "2083-06-18",
+     "voucher": "JV-8384-00093",
+     "refNo": "EXP-8384-0013",
+     "narration": "Delivery vehicle diesel",
+     "debit": 0,
+     "credit": 8170,
+     "balance": 416017
+    },
+    {
+     "date": "2026-10-31T00:00:00.000Z",
+     "bs": "2083-07-14",
+     "voucher": "JV-8384-00126",
+     "refNo": "EXP-8384-0018",
+     "narration": "Internet and telephone",
+     "debit": 0,
+     "credit": 3616,
+     "balance": 412401
+    },
+    {
+     "date": "2026-11-03T00:00:00.000Z",
+     "bs": "2083-07-17",
+     "voucher": "JV-8384-00130",
+     "refNo": "EXP-8384-0019",
+     "narration": "Delivery vehicle diesel",
+     "debit": 0,
+     "credit": 9695,
+     "balance": 402706
+    },
+    {
+     "date": "2026-11-30T00:00:00.000Z",
+     "bs": "2083-08-14",
+     "voucher": "JV-8384-00158",
+     "refNo": "EXP-8384-0023",
+     "narration": "Internet and telephone",
+     "debit": 0,
+     "credit": 3616,
+     "balance": 399090
+    },
+    {
+     "date": "2026-12-03T00:00:00.000Z",
+     "bs": "2083-08-17",
+     "voucher": "JV-8384-00164",
+     "refNo": "EXP-8384-0024",
+     "narration": "Delivery vehicle diesel",
+     "debit": 0,
+     "credit": 8948,
+     "balance": 390142
+    },
+    {
+     "narration": "Closing balance",
+     "debit": 0,
+     "credit": 59858,
+     "balance": 390142,
+     "_style": "total"
+    }
+   ]
+  },
+  "bank-book": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Bank Book",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date (AD)",
+     "type": "date"
+    },
+    {
+     "key": "bs",
+     "label": "Date (BS)",
+     "type": "text"
+    },
+    {
+     "key": "voucher",
+     "label": "Journal",
+     "type": "text"
+    },
+    {
+     "key": "refNo",
+     "label": "Reference",
+     "type": "text"
+    },
+    {
+     "key": "narration",
+     "label": "Particulars",
+     "type": "text"
+    },
+    {
+     "key": "debit",
+     "label": "Debit",
+     "type": "money"
+    },
+    {
+     "key": "credit",
+     "label": "Credit",
+     "type": "money"
+    },
+    {
+     "key": "balance",
+     "label": "Balance",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "narration": "Opening balance",
+     "balance": 13050000,
+     "_style": "group"
+    },
+    {
+     "date": "2026-07-31T00:00:00.000Z",
+     "bs": "2083-04-15",
+     "voucher": "JV-8384-00011",
+     "refNo": "EXP-8384-0001",
+     "narration": "Factory electricity bill",
+     "debit": 0,
+     "credit": 21379,
+     "balance": 13028621
+    },
+    {
+     "date": "2026-08-04T00:00:00.000Z",
+     "bs": "2083-04-19",
+     "voucher": "JV-8384-00019",
+     "refNo": "PV-8384-0001",
+     "narration": "Payment to supplier PV-8384-0001 (FT922785)",
+     "debit": 0,
+     "credit": 1093146,
+     "balance": 11935475
+    },
+    {
+     "date": "2026-08-06T00:00:00.000Z",
+     "bs": "2083-04-21",
+     "voucher": "JV-8384-00021",
+     "refNo": "PV-8384-0002",
+     "narration": "Payment to supplier PV-8384-0002 (FT334452)",
+     "debit": 0,
+     "credit": 502542,
+     "balance": 11432933
+    },
+    {
+     "date": "2026-08-07T00:00:00.000Z",
+     "bs": "2083-04-22",
+     "voucher": "JV-8384-00022",
+     "refNo": "PV-8384-0003",
+     "narration": "Payment to supplier PV-8384-0003 (FT408000)",
+     "debit": 0,
+     "credit": 314592,
+     "balance": 11118341
+    },
+    {
+     "date": "2026-08-08T00:00:00.000Z",
+     "bs": "2083-04-23",
+     "voucher": "JV-8384-00025",
+     "refNo": "PV-8384-0004",
+     "narration": "Payment to supplier PV-8384-0004 (FT178400)",
+     "debit": 0,
+     "credit": 180348,
+     "balance": 10937993
+    },
+    {
+     "date": "2026-08-09T00:00:00.000Z",
+     "bs": "2083-04-24",
+     "voucher": "JV-8384-00028",
+     "refNo": "EXP-8384-0004",
+     "narration": "Social media campaign spend",
+     "debit": 0,
+     "credit": 13835,
+     "balance": 10924158
+    },
+    {
+     "date": "2026-08-12T00:00:00.000Z",
+     "bs": "2083-04-27",
+     "voucher": "JV-8384-00029",
+     "refNo": "PV-8384-0005",
+     "narration": "Payment to supplier PV-8384-0005 (FT985554)",
+     "debit": 0,
+     "credit": 962895,
+     "balance": 9961263
+    },
+    {
+     "date": "2026-08-12T00:00:00.000Z",
+     "bs": "2083-04-27",
+     "voucher": "JV-8384-00031",
+     "refNo": "EXP-8384-0005",
+     "narration": "Bank loan interest",
+     "debit": 0,
+     "credit": 36386,
+     "balance": 9924877
+    },
+    {
+     "date": "2026-08-24T00:00:00.000Z",
+     "bs": "2083-05-08",
+     "voucher": "JV-8384-00042",
+     "refNo": "PV-8384-0006",
+     "narration": "Payment to supplier PV-8384-0006 (FT105270)",
+     "debit": 0,
+     "credit": 1048500,
+     "balance": 8876377
+    },
+    {
+     "date": "2026-08-24T00:00:00.000Z",
+     "bs": "2083-05-08",
+     "voucher": "JV-8384-00043",
+     "refNo": "RV-8384-0001",
+     "narration": "Receipt from customer RV-8384-0001 (RC333247)",
+     "debit": 495096.39,
+     "credit": 0,
+     "balance": 9371473.39
+    },
+    {
+     "date": "2026-08-26T00:00:00.000Z",
+     "bs": "2083-05-10",
+     "voucher": "JV-8384-00045",
+     "refNo": "RV-8384-0002",
+     "narration": "Receipt from customer RV-8384-0002 (RC994125)",
+     "debit": 201600,
+     "credit": 0,
+     "balance": 9573073.39
+    },
+    {
+     "date": "2026-08-30T00:00:00.000Z",
+     "bs": "2083-05-14",
+     "voucher": "JV-8384-00049",
+     "refNo": "EXP-8384-0006",
+     "narration": "Factory electricity bill",
+     "debit": 0,
+     "credit": 22018,
+     "balance": 9551055.39
+    },
+    {
+     "date": "2026-09-07T00:00:00.000Z",
+     "bs": "2083-05-22",
+     "voucher": "JV-8384-00058",
+     "refNo": "PV-8384-0007",
+     "narration": "Payment to supplier PV-8384-0007 (FT424200)",
+     "debit": 0,
+     "credit": 759000,
+     "balance": 8792055.39
+    },
+    {
+     "date": "2026-09-08T00:00:00.000Z",
+     "bs": "2083-05-23",
+     "voucher": "JV-8384-00059",
+     "refNo": "EXP-8384-0009",
+     "narration": "Social media campaign spend",
+     "debit": 0,
+     "credit": 9576,
+     "balance": 8782479.39
+    },
+    {
+     "date": "2026-09-09T00:00:00.000Z",
+     "bs": "2083-05-24",
+     "voucher": "JV-8384-00061",
+     "refNo": "RV-8384-0003",
+     "narration": "Receipt from customer RV-8384-0003 (RC422859)",
+     "debit": 685693.85,
+     "credit": 0,
+     "balance": 9468173.24
+    },
+    {
+     "date": "2026-09-11T00:00:00.000Z",
+     "bs": "2083-05-26",
+     "voucher": "JV-8384-00065",
+     "refNo": "EXP-8384-0010",
+     "narration": "Bank loan interest",
+     "debit": 0,
+     "credit": 37505,
+     "balance": 9430668.24
+    },
+    {
+     "date": "2026-09-13T00:00:00.000Z",
+     "bs": "2083-05-28",
+     "voucher": "JV-8384-00066",
+     "refNo": "RV-8384-0004",
+     "narration": "Receipt from customer RV-8384-0004 (RC221349)",
+     "debit": 216000,
+     "credit": 0,
+     "balance": 9646668.24
+    },
+    {
+     "date": "2026-09-21T00:00:00.000Z",
+     "bs": "2083-06-05",
+     "voucher": "JV-8384-00076",
+     "refNo": "PV-8384-0008",
+     "narration": "Payment to supplier PV-8384-0008 (FT163115)",
+     "debit": 0,
+     "credit": 980928,
+     "balance": 8665740.24
+    },
+    {
+     "date": "2026-09-27T00:00:00.000Z",
+     "bs": "2083-06-11",
+     "voucher": "JV-8384-00083",
+     "refNo": "RV-8384-0005",
+     "narration": "Receipt from customer RV-8384-0005 (RC502183)",
+     "debit": 627466.84,
+     "credit": 0,
+     "balance": 9293207.08
+    },
+    {
+     "date": "2026-09-29T00:00:00.000Z",
+     "bs": "2083-06-13",
+     "voucher": "JV-8384-00084",
+     "refNo": "EXP-8384-0011",
+     "narration": "Factory electricity bill",
+     "debit": 0,
+     "credit": 23137,
+     "balance": 9270070.08
+    },
+    {
+     "date": "2026-10-01T00:00:00.000Z",
+     "bs": "2083-06-15",
+     "voucher": "JV-8384-00086",
+     "refNo": "RV-8384-0006",
+     "narration": "Receipt from customer RV-8384-0006 (RC413981)",
+     "debit": 106066.32,
+     "credit": 0,
+     "balance": 9376136.4
+    },
+    {
+     "date": "2026-10-05T00:00:00.000Z",
+     "bs": "2083-06-19",
+     "voucher": "JV-8384-00094",
+     "refNo": "PV-8384-0009",
+     "narration": "Payment to supplier PV-8384-0009 (FT591948)",
+     "debit": 0,
+     "credit": 920400,
+     "balance": 8455736.4
+    },
+    {
+     "date": "2026-10-08T00:00:00.000Z",
+     "bs": "2083-06-22",
+     "voucher": "JV-8384-00096",
+     "refNo": "EXP-8384-0014",
+     "narration": "Social media campaign spend",
+     "debit": 0,
+     "credit": 14227,
+     "balance": 8441509.4
+    },
+    {
+     "date": "2026-10-10T00:00:00.000Z",
+     "bs": "2083-06-24",
+     "voucher": "JV-8384-00098",
+     "refNo": "RV-8384-0007",
+     "narration": "Receipt from customer RV-8384-0007 (RC192243)",
+     "debit": 606744.46,
+     "credit": 0,
+     "balance": 9048253.86
+    },
+    {
+     "date": "2026-10-11T00:00:00.000Z",
+     "bs": "2083-06-25",
+     "voucher": "JV-8384-00101",
+     "refNo": "EXP-8384-0015",
+     "narration": "Bank loan interest",
+     "debit": 0,
+     "credit": 38900,
+     "balance": 9009353.86
+    },
+    {
+     "date": "2026-10-13T00:00:00.000Z",
+     "bs": "2083-06-27",
+     "voucher": "JV-8384-00102",
+     "refNo": "RV-8384-0008",
+     "narration": "Receipt from customer RV-8384-0008 (RC350747)",
+     "debit": 259200,
+     "credit": 0,
+     "balance": 9268553.86
+    },
+    {
+     "date": "2026-10-19T00:00:00.000Z",
+     "bs": "2083-07-02",
+     "voucher": "JV-8384-00110",
+     "refNo": "PV-8384-0010",
+     "narration": "Payment to supplier PV-8384-0010 (FT593840)",
+     "debit": 0,
+     "credit": 920400,
+     "balance": 8348153.86
+    },
+    {
+     "date": "2026-10-23T00:00:00.000Z",
+     "bs": "2083-07-06",
+     "voucher": "JV-8384-00117",
+     "refNo": "EXP-8384-0016",
+     "narration": "Expeller worm shaft re-metalling",
+     "debit": 0,
+     "credit": 20905,
+     "balance": 8327248.86
+    },
+    {
+     "date": "2026-10-27T00:00:00.000Z",
+     "bs": "2083-07-10",
+     "voucher": "JV-8384-00120",
+     "refNo": "RV-8384-0009",
+     "narration": "Receipt from customer RV-8384-0009 (RC587008)",
+     "debit": 568889.05,
+     "credit": 0,
+     "balance": 8896137.91
+    },
+    {
+     "date": "2026-10-28T00:00:00.000Z",
+     "bs": "2083-07-11",
+     "voucher": "JV-8384-00121",
+     "refNo": "PV-8384-0011",
+     "narration": "Payment to supplier PV-8384-0011 (FT571549)",
+     "debit": 0,
+     "credit": 161949,
+     "balance": 8734188.91
+    },
+    {
+     "date": "2026-10-29T00:00:00.000Z",
+     "bs": "2083-07-12",
+     "voucher": "JV-8384-00122",
+     "refNo": "EXP-8384-0017",
+     "narration": "Factory electricity bill",
+     "debit": 0,
+     "credit": 24455,
+     "balance": 8709733.91
+    },
+    {
+     "date": "2026-10-31T00:00:00.000Z",
+     "bs": "2083-07-14",
+     "voucher": "JV-8384-00125",
+     "refNo": "RV-8384-0010",
+     "narration": "Receipt from customer RV-8384-0010 (RC948269)",
+     "debit": 178135.46,
+     "credit": 0,
+     "balance": 8887869.37
+    },
+    {
+     "date": "2026-10-31T00:00:00.000Z",
+     "bs": "2083-07-14",
+     "voucher": "JV-8384-00128",
+     "refNo": "PAY-8384-0001",
+     "narration": "Salaries paid for 2026-10",
+     "debit": 0,
+     "credit": 366080,
+     "balance": 8521789.37
+    },
+    {
+     "date": "2026-11-02T00:00:00.000Z",
+     "bs": "2083-07-16",
+     "voucher": "JV-8384-00129",
+     "refNo": "PV-8384-0012",
+     "narration": "Payment to supplier PV-8384-0012 (FT368760)",
+     "debit": 0,
+     "credit": 446250,
+     "balance": 8075539.37
+    },
+    {
+     "date": "2026-11-07T00:00:00.000Z",
+     "bs": "2083-07-21",
+     "voucher": "JV-8384-00133",
+     "refNo": "EXP-8384-0020",
+     "narration": "Social media campaign spend",
+     "debit": 0,
+     "credit": 10726,
+     "balance": 8064813.37
+    },
+    {
+     "date": "2026-11-10T00:00:00.000Z",
+     "bs": "2083-07-24",
+     "voucher": "JV-8384-00137",
+     "refNo": "EXP-8384-0021",
+     "narration": "Bank loan interest",
+     "debit": 0,
+     "credit": 36574,
+     "balance": 8028239.37
+    },
+    {
+     "date": "2026-11-12T00:00:00.000Z",
+     "bs": "2083-07-26",
+     "voucher": "JV-8384-00140",
+     "refNo": "RV-8384-0011",
+     "narration": "Receipt from customer RV-8384-0011 (RC986079)",
+     "debit": 664929.33,
+     "credit": 0,
+     "balance": 8693168.7
+    },
+    {
+     "date": "2026-11-16T00:00:00.000Z",
+     "bs": "2083-07-30",
+     "voucher": "JV-8384-00144",
+     "refNo": "PV-8384-0013",
+     "narration": "Payment to supplier PV-8384-0013 (FT879522)",
+     "debit": 0,
+     "credit": 717000,
+     "balance": 7976168.7
+    },
+    {
+     "date": "2026-11-16T00:00:00.000Z",
+     "bs": "2083-07-30",
+     "voucher": "JV-8384-00145",
+     "refNo": "RV-8384-0012",
+     "narration": "Receipt from customer RV-8384-0012 (RC433550)",
+     "debit": 136800,
+     "credit": 0,
+     "balance": 8112968.7
+    },
+    {
+     "date": "2026-11-26T00:00:00.000Z",
+     "bs": "2083-08-10",
+     "voucher": "JV-8384-00152",
+     "refNo": "RV-8384-0013",
+     "narration": "Receipt from customer RV-8384-0013 (RC526179)",
+     "debit": 201931,
+     "credit": 0,
+     "balance": 8314899.7
+    },
+    {
+     "date": "2026-11-28T00:00:00.000Z",
+     "bs": "2083-08-12",
+     "voucher": "JV-8384-00155",
+     "refNo": "EXP-8384-0022",
+     "narration": "Factory electricity bill",
+     "debit": 0,
+     "credit": 23218,
+     "balance": 8291681.7
+    },
+    {
+     "date": "2026-11-30T00:00:00.000Z",
+     "bs": "2083-08-14",
+     "voucher": "JV-8384-00157",
+     "refNo": "PV-8384-0014",
+     "narration": "Payment to supplier PV-8384-0014 (FT926786)",
+     "debit": 0,
+     "credit": 432000,
+     "balance": 7859681.7
+    },
+    {
+     "date": "2026-11-30T00:00:00.000Z",
+     "bs": "2083-08-14",
+     "voucher": "JV-8384-00160",
+     "refNo": "PAY-8384-0002",
+     "narration": "Salaries paid for 2026-11",
+     "debit": 0,
+     "credit": 362440,
+     "balance": 7497241.7
+    },
+    {
+     "date": "2026-12-05T00:00:00.000Z",
+     "bs": "2083-08-19",
+     "voucher": "JV-8384-00169",
+     "refNo": "RV-8384-0014",
+     "narration": "Receipt from customer RV-8384-0014 (RC963529)",
+     "debit": 457458.08,
+     "credit": 0,
+     "balance": 7954699.78
+    },
+    {
+     "date": "2026-12-07T00:00:00.000Z",
+     "bs": "2083-08-21",
+     "voucher": "JV-8384-00174",
+     "refNo": "EXP-8384-0025",
+     "narration": "Social media campaign spend",
+     "debit": 0,
+     "credit": 9178,
+     "balance": 7945521.78
+    },
+    {
+     "date": "2026-12-10T00:00:00.000Z",
+     "bs": "2083-08-24",
+     "voucher": "JV-8384-00177",
+     "refNo": "EXP-8384-0026",
+     "narration": "Bank loan interest",
+     "debit": 0,
+     "credit": 38873,
+     "balance": 7906648.78
+    },
+    {
+     "narration": "Closing balance",
+     "debit": 5406010.78,
+     "credit": 10549362,
+     "balance": 7906648.78,
+     "_style": "total"
+    }
+   ]
+  },
+  "receivable-ageing": {
+   "period": "Open invoices, aged to 2026-12-28",
+   "title": "Accounts Receivable Ageing",
+   "columns": [
+    {
+     "key": "party",
+     "label": "Customer",
+     "type": "text"
+    },
+    {
+     "key": "current",
+     "label": "Not due",
+     "type": "money"
+    },
+    {
+     "key": "d30",
+     "label": "1-30 days",
+     "type": "money"
+    },
+    {
+     "key": "d60",
+     "label": "31-60 days",
+     "type": "money"
+    },
+    {
+     "key": "d90",
+     "label": "61-90 days",
+     "type": "money"
+    },
+    {
+     "key": "over",
+     "label": "Over 90 days",
+     "type": "money"
+    },
+    {
+     "key": "total",
+     "label": "Total",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "party": "Biratnagar Traders",
+     "current": 438508.26,
+     "d30": 0,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 438508.26
+    },
+    {
+     "party": "Mithila Pashu Dana Udhyog",
+     "current": 316800,
+     "d30": 0,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 316800
+    },
+    {
+     "party": "Rajbiraj Traders",
+     "current": 242977.17,
+     "d30": 0,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 242977.17
+    },
+    {
+     "party": "Bardibas Trade House",
+     "current": 0,
+     "d30": 229679.28,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 229679.28
+    },
+    {
+     "party": "Mahendranagar Suppliers",
+     "current": 221570.4,
+     "d30": 0,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 221570.4
+    },
+    {
+     "party": "Nepalgunj Agencies",
+     "current": 0,
+     "d30": 201931.14,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 201931.14
+    },
+    {
+     "party": "Lalitpur Organic Store",
+     "current": 177242.76,
+     "d30": 0,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 177242.76
+    },
+    {
+     "party": "Sunsari Dairy Cooperative",
+     "current": 0,
+     "d30": 136800,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 136800
+    },
+    {
+     "party": "Total",
+     "current": 1397098.59,
+     "d30": 568410.42,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 1965509.01,
+     "_style": "total"
+    }
+   ],
+   "note": "Uses today's open balances. Unallocated advances are shown in the party ledger, not here."
+  },
+  "payable-ageing": {
+   "period": "Open invoices, aged to 2026-12-28",
+   "title": "Accounts Payable Ageing",
+   "columns": [
+    {
+     "key": "party",
+     "label": "Supplier",
+     "type": "text"
+    },
+    {
+     "key": "current",
+     "label": "Not due",
+     "type": "money"
+    },
+    {
+     "key": "d30",
+     "label": "1-30 days",
+     "type": "money"
+    },
+    {
+     "key": "d60",
+     "label": "31-60 days",
+     "type": "money"
+    },
+    {
+     "key": "d90",
+     "label": "61-90 days",
+     "type": "money"
+    },
+    {
+     "key": "over",
+     "label": "Over 90 days",
+     "type": "money"
+    },
+    {
+     "key": "total",
+     "label": "Total",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "party": "Dang Valley Oilseeds",
+     "current": 941622,
+     "d30": 0,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 941622
+    },
+    {
+     "party": "Sarlahi Tel Biu Bhandar",
+     "current": 523200,
+     "d30": 0,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 523200
+    },
+    {
+     "party": "Chitwan Agro Suppliers",
+     "current": 0,
+     "d30": 0,
+     "d60": 446250,
+     "d90": 0,
+     "over": 0,
+     "total": 446250
+    },
+    {
+     "party": "Mithila Krishi Traders",
+     "current": 0,
+     "d30": 432000,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 432000
+    },
+    {
+     "party": "Terai Print & Pack",
+     "current": 0,
+     "d30": 64410,
+     "d60": 0,
+     "d90": 0,
+     "over": 0,
+     "total": 64410
+    },
+    {
+     "party": "Total",
+     "current": 1464822,
+     "d30": 496410,
+     "d60": 446250,
+     "d90": 0,
+     "over": 0,
+     "total": 2407482,
+     "_style": "total"
+    }
+   ],
+   "note": "Uses today's open balances. Unallocated advances are shown in the party ledger, not here."
+  },
+  "reconciliation": {
+   "period": "As at 2026-12-28",
+   "title": "Ledger Reconciliation",
+   "columns": [
+    {
+     "key": "name",
+     "label": "Area",
+     "type": "text"
+    },
+    {
+     "key": "sub",
+     "label": "Sub-ledger",
+     "type": "money"
+    },
+    {
+     "key": "gl",
+     "label": "General ledger",
+     "type": "money"
+    },
+    {
+     "key": "diff",
+     "label": "Difference",
+     "type": "money"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "status"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Stock: raw material",
+     "sub": 2106342,
+     "gl": 2106342,
+     "diff": 0,
+     "status": "matched"
+    },
+    {
+     "name": "Stock: packaging",
+     "sub": 682802.8,
+     "gl": 682802.8,
+     "diff": 0,
+     "status": "matched"
+    },
+    {
+     "name": "Stock: bulk oil",
+     "sub": 929897.02,
+     "gl": 929897.02,
+     "diff": 0,
+     "status": "matched"
+    },
+    {
+     "name": "Stock: cake",
+     "sub": 575543.67,
+     "gl": 575543.67,
+     "diff": 0,
+     "status": "matched"
+    },
+    {
+     "name": "Stock: finished",
+     "sub": 2179647.02,
+     "gl": 2179647.02,
+     "diff": 0,
+     "status": "matched"
+    },
+    {
+     "name": "Work in progress",
+     "sub": 395277,
+     "gl": 395277,
+     "diff": 0,
+     "status": "matched"
+    },
+    {
+     "name": "Customer balances",
+     "sub": 1965509.01,
+     "gl": 1965509.01,
+     "diff": 0,
+     "status": "matched"
+    },
+    {
+     "name": "Supplier balances",
+     "sub": 2407482,
+     "gl": 2407482,
+     "diff": 0,
+     "status": "matched"
+    }
+   ]
+  },
+  "vat-register": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "VAT Register",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date (AD)",
+     "type": "date"
+    },
+    {
+     "key": "bs",
+     "label": "Date (BS)",
+     "type": "text"
+    },
+    {
+     "key": "no",
+     "label": "Invoice",
+     "type": "text"
+    },
+    {
+     "key": "party",
+     "label": "Party",
+     "type": "text"
+    },
+    {
+     "key": "pan",
+     "label": "PAN",
+     "type": "text"
+    },
+    {
+     "key": "exempt",
+     "label": "Non-taxable",
+     "type": "money"
+    },
+    {
+     "key": "taxable",
+     "label": "Taxable",
+     "type": "money"
+    },
+    {
+     "key": "vat",
+     "label": "VAT",
+     "type": "money"
+    },
+    {
+     "key": "total",
+     "label": "Total",
+     "type": "money"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "status"
+    }
+   ],
+   "rows": [
+    {
+     "party": "Sales",
+     "_style": "group"
+    },
+    {
+     "date": "2026-08-07T00:00:00.000Z",
+     "bs": "2083-04-22",
+     "no": "SI-8384-00001",
+     "party": "Janaki Kirana Distributors",
+     "exempt": 0,
+     "taxable": 438138.4,
+     "vat": 56957.99,
+     "total": 495096.39,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-09T00:00:00.000Z",
+     "bs": "2083-04-24",
+     "no": "SI-8384-00002",
+     "party": "Mithila Pashu Dana Udhyog",
+     "exempt": 201600,
+     "taxable": 0,
+     "vat": 0,
+     "total": 201600,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-23T00:00:00.000Z",
+     "bs": "2083-05-07",
+     "no": "SI-8384-00003",
+     "party": "Kathmandu Valley Foods",
+     "exempt": 0,
+     "taxable": 606808.72,
+     "vat": 78885.13,
+     "total": 685693.85,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-27T00:00:00.000Z",
+     "bs": "2083-05-11",
+     "no": "SI-8384-00004",
+     "party": "Sunsari Dairy Cooperative",
+     "exempt": 216000,
+     "taxable": 0,
+     "vat": 0,
+     "total": 216000,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-10T00:00:00.000Z",
+     "bs": "2083-05-25",
+     "no": "SI-8384-00005",
+     "party": "Biratnagar Traders",
+     "exempt": 0,
+     "taxable": 555280.38,
+     "vat": 72186.46,
+     "total": 627466.84,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-14T00:00:00.000Z",
+     "bs": "2083-05-29",
+     "no": "SI-8384-00006",
+     "party": "Narayani Mart",
+     "exempt": 0,
+     "taxable": 93864,
+     "vat": 12202.32,
+     "total": 106066.32,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-23T00:00:00.000Z",
+     "bs": "2083-06-07",
+     "no": "SI-8384-00007",
+     "party": "Pokhara Grocery Wholesale",
+     "exempt": 0,
+     "taxable": 536942,
+     "vat": 69802.46,
+     "total": 606744.46,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-26T00:00:00.000Z",
+     "bs": "2083-06-10",
+     "no": "SI-8384-00008",
+     "party": "Mithila Pashu Dana Udhyog",
+     "exempt": 259200,
+     "taxable": 0,
+     "vat": 0,
+     "total": 259200,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-10T00:00:00.000Z",
+     "bs": "2083-06-24",
+     "no": "SI-8384-00009",
+     "party": "Birgunj Wholesale Hub",
+     "exempt": 0,
+     "taxable": 503441.64,
+     "vat": 65447.41,
+     "total": 568889.05,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-14T00:00:00.000Z",
+     "bs": "2083-06-28",
+     "no": "SI-8384-00010",
+     "party": "Butwal Super Store",
+     "exempt": 0,
+     "taxable": 157642,
+     "vat": 20493.46,
+     "total": 178135.46,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-26T00:00:00.000Z",
+     "bs": "2083-07-09",
+     "no": "SI-8384-00011",
+     "party": "Kathmandu Valley Foods",
+     "exempt": 0,
+     "taxable": 588433.04,
+     "vat": 76496.29,
+     "total": 664929.33,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-30T00:00:00.000Z",
+     "bs": "2083-07-13",
+     "no": "SI-8384-00012",
+     "party": "Sunsari Dairy Cooperative",
+     "exempt": 273600,
+     "taxable": 0,
+     "vat": 0,
+     "total": 273600,
+     "status": "partially_paid"
+    },
+    {
+     "date": "2026-11-09T00:00:00.000Z",
+     "bs": "2083-07-23",
+     "no": "SI-8384-00013",
+     "party": "Nepalgunj Agencies",
+     "exempt": 0,
+     "taxable": 357400.12,
+     "vat": 46462.02,
+     "total": 403862.14,
+     "status": "partially_paid"
+    },
+    {
+     "date": "2026-11-18T00:00:00.000Z",
+     "bs": "2083-08-02",
+     "no": "SI-8384-00014",
+     "party": "Janaki Kirana Distributors",
+     "exempt": 0,
+     "taxable": 404830.16,
+     "vat": 52627.92,
+     "total": 457458.08,
+     "status": "paid"
+    },
+    {
+     "date": "2026-11-26T00:00:00.000Z",
+     "bs": "2083-08-10",
+     "no": "SI-8384-00015",
+     "party": "Bardibas Trade House",
+     "exempt": 0,
+     "taxable": 203256,
+     "vat": 26423.28,
+     "total": 229679.28,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-03T00:00:00.000Z",
+     "bs": "2083-08-17",
+     "no": "SI-8384-00016",
+     "party": "Rajbiraj Traders",
+     "exempt": 0,
+     "taxable": 215024.04,
+     "vat": 27953.13,
+     "total": 242977.17,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-10T00:00:00.000Z",
+     "bs": "2083-08-24",
+     "no": "SI-8384-00017",
+     "party": "Biratnagar Traders",
+     "exempt": 0,
+     "taxable": 388060.4,
+     "vat": 50447.86,
+     "total": 438508.26,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-17T00:00:00.000Z",
+     "bs": "2083-09-02",
+     "no": "SI-8384-00018",
+     "party": "Mithila Pashu Dana Udhyog",
+     "exempt": 316800,
+     "taxable": 0,
+     "vat": 0,
+     "total": 316800,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-23T00:00:00.000Z",
+     "bs": "2083-09-08",
+     "no": "SI-8384-00019",
+     "party": "Mahendranagar Suppliers",
+     "exempt": 0,
+     "taxable": 196080,
+     "vat": 25490.4,
+     "total": 221570.4,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-27T00:00:00.000Z",
+     "bs": "2083-09-12",
+     "no": "SI-8384-00020",
+     "party": "Lalitpur Organic Store",
+     "exempt": 0,
+     "taxable": 156852,
+     "vat": 20390.76,
+     "total": 177242.76,
+     "status": "posted"
+    },
+    {
+     "party": "Output VAT",
+     "exempt": 1267200,
+     "taxable": 5402052.9,
+     "vat": 702266.89,
+     "total": 7371519.79,
+     "_style": "total"
+    },
+    {
+     "party": "Purchases",
+     "_style": "group"
+    },
+    {
+     "date": "2026-07-25T00:00:00.000Z",
+     "bs": "2083-04-09",
+     "no": "001/1033",
+     "party": "Mithila Krishi Traders",
+     "exempt": 1093146,
+     "taxable": 0,
+     "vat": 0,
+     "total": 1093146,
+     "status": "paid"
+    },
+    {
+     "date": "2026-07-27T00:00:00.000Z",
+     "bs": "2083-04-11",
+     "no": "006/7476",
+     "party": "Birgunj Polymers",
+     "exempt": 0,
+     "taxable": 451500,
+     "vat": 58695,
+     "total": 510195,
+     "status": "paid"
+    },
+    {
+     "date": "2026-07-28T00:00:00.000Z",
+     "bs": "2083-04-12",
+     "no": "008/1841",
+     "party": "Hetauda Plastic Udhyog",
+     "exempt": 0,
+     "taxable": 278400,
+     "vat": 36192,
+     "total": 314592,
+     "status": "paid"
+    },
+    {
+     "date": "2026-07-29T00:00:00.000Z",
+     "bs": "2083-04-13",
+     "no": "007/5934",
+     "party": "Terai Print & Pack",
+     "exempt": 0,
+     "taxable": 159600,
+     "vat": 20748,
+     "total": 180348,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-02T00:00:00.000Z",
+     "bs": "2083-04-17",
+     "no": "002/9598",
+     "party": "Sarlahi Tel Biu Bhandar",
+     "exempt": 962895,
+     "taxable": 0,
+     "vat": 0,
+     "total": 962895,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-14T00:00:00.000Z",
+     "bs": "2083-04-29",
+     "no": "003/8280",
+     "party": "Chitwan Agro Suppliers",
+     "exempt": 1048500,
+     "taxable": 0,
+     "vat": 0,
+     "total": 1048500,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-28T00:00:00.000Z",
+     "bs": "2083-05-12",
+     "no": "004/2993",
+     "party": "Siraha Kisan Sahakari",
+     "exempt": 759000,
+     "taxable": 0,
+     "vat": 0,
+     "total": 759000,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-11T00:00:00.000Z",
+     "bs": "2083-05-26",
+     "no": "001/1567",
+     "party": "Mithila Krishi Traders",
+     "exempt": 980928,
+     "taxable": 0,
+     "vat": 0,
+     "total": 980928,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-25T00:00:00.000Z",
+     "bs": "2083-06-09",
+     "no": "005/4434",
+     "party": "Dang Valley Oilseeds",
+     "exempt": 920400,
+     "taxable": 0,
+     "vat": 0,
+     "total": 920400,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-09T00:00:00.000Z",
+     "bs": "2083-06-23",
+     "no": "002/2732",
+     "party": "Sarlahi Tel Biu Bhandar",
+     "exempt": 920400,
+     "taxable": 0,
+     "vat": 0,
+     "total": 920400,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-18T00:00:00.000Z",
+     "bs": "2083-07-01",
+     "no": "006/7246",
+     "party": "Birgunj Polymers",
+     "exempt": 0,
+     "taxable": 145500,
+     "vat": 18915,
+     "total": 164415,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-23T00:00:00.000Z",
+     "bs": "2083-07-06",
+     "no": "003/6974",
+     "party": "Chitwan Agro Suppliers",
+     "exempt": 892500,
+     "taxable": 0,
+     "vat": 0,
+     "total": 892500,
+     "status": "partially_paid"
+    },
+    {
+     "date": "2026-11-06T00:00:00.000Z",
+     "bs": "2083-07-20",
+     "no": "004/5920",
+     "party": "Siraha Kisan Sahakari",
+     "exempt": 717000,
+     "taxable": 0,
+     "vat": 0,
+     "total": 717000,
+     "status": "paid"
+    },
+    {
+     "date": "2026-11-20T00:00:00.000Z",
+     "bs": "2083-08-04",
+     "no": "001/5483",
+     "party": "Mithila Krishi Traders",
+     "exempt": 864000,
+     "taxable": 0,
+     "vat": 0,
+     "total": 864000,
+     "status": "partially_paid"
+    },
+    {
+     "date": "2026-11-22T00:00:00.000Z",
+     "bs": "2083-08-06",
+     "no": "007/7932",
+     "party": "Terai Print & Pack",
+     "exempt": 0,
+     "taxable": 57000,
+     "vat": 7410,
+     "total": 64410,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-04T00:00:00.000Z",
+     "bs": "2083-08-18",
+     "no": "005/4030",
+     "party": "Dang Valley Oilseeds",
+     "exempt": 941622,
+     "taxable": 0,
+     "vat": 0,
+     "total": 941622,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-17T00:00:00.000Z",
+     "bs": "2083-09-02",
+     "no": "002/6269",
+     "party": "Sarlahi Tel Biu Bhandar",
+     "exempt": 523200,
+     "taxable": 0,
+     "vat": 0,
+     "total": 523200,
+     "status": "posted"
+    },
+    {
+     "party": "Input VAT",
+     "exempt": 10623591,
+     "taxable": 1092000,
+     "vat": 141960,
+     "total": 11857551,
+     "_style": "total"
+    },
+    {
+     "party": "Net VAT payable per ledger (includes expenses and returns)",
+     "vat": 555821.89,
+     "_style": "total"
+    }
+   ],
+   "note": "Manual tax record. Nothing is submitted to IRD or CBMS."
+  },
+  "tds-register": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "TDS Payable Register",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date (AD)",
+     "type": "date"
+    },
+    {
+     "key": "bs",
+     "label": "Date (BS)",
+     "type": "text"
+    },
+    {
+     "key": "voucher",
+     "label": "Journal",
+     "type": "text"
+    },
+    {
+     "key": "refNo",
+     "label": "Reference",
+     "type": "text"
+    },
+    {
+     "key": "narration",
+     "label": "Particulars",
+     "type": "text"
+    },
+    {
+     "key": "debit",
+     "label": "Debit",
+     "type": "money"
+    },
+    {
+     "key": "credit",
+     "label": "Credit",
+     "type": "money"
+    },
+    {
+     "key": "balance",
+     "label": "Balance",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "narration": "Opening balance",
+     "balance": 0,
+     "_style": "group"
+    },
+    {
+     "date": "2026-08-06T00:00:00.000Z",
+     "bs": "2083-04-21",
+     "voucher": "JV-8384-00021",
+     "refNo": "PV-8384-0002",
+     "narration": "Payment to supplier PV-8384-0002 (FT334452)",
+     "debit": 0,
+     "credit": 7653,
+     "balance": 7653
+    },
+    {
+     "date": "2026-10-28T00:00:00.000Z",
+     "bs": "2083-07-11",
+     "voucher": "JV-8384-00121",
+     "refNo": "PV-8384-0011",
+     "narration": "Payment to supplier PV-8384-0011 (FT571549)",
+     "debit": 0,
+     "credit": 2466,
+     "balance": 10119
+    },
+    {
+     "date": "2026-10-31T00:00:00.000Z",
+     "bs": "2083-07-14",
+     "voucher": "JV-8384-00127",
+     "refNo": "PAY-8384-0001",
+     "narration": "Payroll for 2026-10",
+     "debit": 0,
+     "credit": 1350,
+     "balance": 11469
+    },
+    {
+     "date": "2026-11-30T00:00:00.000Z",
+     "bs": "2083-08-14",
+     "voucher": "JV-8384-00159",
+     "refNo": "PAY-8384-0002",
+     "narration": "Payroll for 2026-11",
+     "debit": 0,
+     "credit": 1350,
+     "balance": 12819
+    },
+    {
+     "narration": "Closing balance",
+     "debit": 0,
+     "credit": 12819,
+     "balance": 12819,
+     "_style": "total"
+    }
+   ],
+   "note": "Manual tax record. Nothing is submitted to IRD."
+  },
+  "stock-valuation": {
+   "period": "As at 2026-12-28",
+   "title": "Stock Valuation (FIFO)",
+   "columns": [
+    {
+     "key": "category",
+     "label": "Category",
+     "type": "status"
+    },
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "item",
+     "label": "Item",
+     "type": "text"
+    },
+    {
+     "key": "warehouse",
+     "label": "Warehouse",
+     "type": "text"
+    },
+    {
+     "key": "qty",
+     "label": "Quantity",
+     "type": "qty"
+    },
+    {
+     "key": "uom",
+     "label": "Unit",
+     "type": "text"
+    },
+    {
+     "key": "rate",
+     "label": "Avg. rate",
+     "type": "money"
+    },
+    {
+     "key": "value",
+     "label": "Value",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "category": "bulk_oil",
+     "code": "BO-001",
+     "item": "Mustard Oil - Bulk",
+     "warehouse": "Main Factory Store",
+     "qty": 3335.329,
+     "uom": "KG",
+     "rate": 278.8022,
+     "value": 929897.02
+    },
+    {
+     "category": "cake",
+     "code": "CK-001",
+     "item": "Mustard Cake",
+     "warehouse": "Main Factory Store",
+     "qty": 15238.09,
+     "uom": "KG",
+     "rate": 37.7701,
+     "value": 575543.67
+    },
+    {
+     "category": "finished",
+     "code": "FG-1000",
+     "item": "Himalaya Pure Mustard Oil 1 Litre",
+     "warehouse": "Main Factory Store",
+     "qty": 1612,
+     "uom": "PCS",
+     "rate": 274.9884,
+     "value": 443281.32
+    },
+    {
+     "category": "finished",
+     "code": "FG-2000",
+     "item": "Himalaya Pure Mustard Oil 2 Litre",
+     "warehouse": "Main Factory Store",
+     "qty": 763,
+     "uom": "PCS",
+     "rate": 550.2586,
+     "value": 419847.34
+    },
+    {
+     "category": "finished",
+     "code": "FG-250",
+     "item": "Himalaya Pure Mustard Oil 250 ML",
+     "warehouse": "Main Factory Store",
+     "qty": 3892,
+     "uom": "PCS",
+     "rate": 74.8839,
+     "value": 291448.12
+    },
+    {
+     "category": "finished",
+     "code": "FG-500",
+     "item": "Himalaya Pure Mustard Oil 500 ML",
+     "warehouse": "Main Factory Store",
+     "qty": 4997,
+     "uom": "PCS",
+     "rate": 140.3872,
+     "value": 701514.96
+    },
+    {
+     "category": "finished",
+     "code": "FG-5000",
+     "item": "Himalaya Pure Mustard Oil 5 Litre",
+     "warehouse": "Main Factory Store",
+     "qty": 242,
+     "uom": "PCS",
+     "rate": 1337.0053,
+     "value": 323555.28
+    },
+    {
+     "category": "packaging",
+     "code": "PK-1000",
+     "item": "PET Bottle 1 Litre",
+     "warehouse": "Main Factory Store",
+     "qty": 14632,
+     "uom": "PCS",
+     "rate": 14,
+     "value": 204848
+    },
+    {
+     "category": "packaging",
+     "code": "PK-2000",
+     "item": "HDPE Jar 2 Litre",
+     "warehouse": "Main Factory Store",
+     "qty": 2705,
+     "uom": "PCS",
+     "rate": 32,
+     "value": 86560
+    },
+    {
+     "category": "packaging",
+     "code": "PK-250",
+     "item": "PET Bottle 250 ML",
+     "warehouse": "Main Factory Store",
+     "qty": 4816,
+     "uom": "PCS",
+     "rate": 6.5,
+     "value": 31304
+    },
+    {
+     "category": "packaging",
+     "code": "PK-500",
+     "item": "PET Bottle 500 ML",
+     "warehouse": "Main Factory Store",
+     "qty": 8330,
+     "uom": "PCS",
+     "rate": 9,
+     "value": 74970
+    },
+    {
+     "category": "packaging",
+     "code": "PK-5000",
+     "item": "HDPE Jar 5 Litre",
+     "warehouse": "Main Factory Store",
+     "qty": 2693,
+     "uom": "PCS",
+     "rate": 68,
+     "value": 183124
+    },
+    {
+     "category": "packaging",
+     "code": "PK-CAP",
+     "item": "Tamper-proof Cap",
+     "warehouse": "Main Factory Store",
+     "qty": 26876,
+     "uom": "PCS",
+     "rate": 1.6,
+     "value": 43001.6
+    },
+    {
+     "category": "packaging",
+     "code": "PK-LBL",
+     "item": "Printed Label Set",
+     "warehouse": "Main Factory Store",
+     "qty": 26816,
+     "uom": "PCS",
+     "rate": 2.2,
+     "value": 58995.2
+    },
+    {
+     "category": "raw_material",
+     "code": "RM-001",
+     "item": "Mustard Seed - Yellow",
+     "warehouse": "Raw Material Store",
+     "qty": 13128,
+     "uom": "KG",
+     "rate": 120.5928,
+     "value": 1583142
+    },
+    {
+     "category": "raw_material",
+     "code": "RM-002",
+     "item": "Mustard Seed - Black",
+     "warehouse": "Raw Material Store",
+     "qty": 4800,
+     "uom": "KG",
+     "rate": 109,
+     "value": 523200
+    },
+    {
+     "category": "wip",
+     "code": "MOB-8384-0010",
+     "item": "Work in progress",
+     "warehouse": "Production floor",
+     "qty": 3300,
+     "uom": "KG",
+     "rate": 119.7809,
+     "value": 395277
+    },
+    {
+     "item": "Total stock value",
+     "value": 6869509.51,
+     "_style": "total"
+    }
+   ]
+  },
+  "stock-movement": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Stock Movement Summary",
+   "columns": [
+    {
+     "key": "category",
+     "label": "Category",
+     "type": "status"
+    },
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "item",
+     "label": "Item",
+     "type": "text"
+    },
+    {
+     "key": "uom",
+     "label": "Unit",
+     "type": "text"
+    },
+    {
+     "key": "open",
+     "label": "Opening",
+     "type": "qty"
+    },
+    {
+     "key": "in",
+     "label": "In",
+     "type": "qty"
+    },
+    {
+     "key": "out",
+     "label": "Out",
+     "type": "qty"
+    },
+    {
+     "key": "close",
+     "label": "Closing",
+     "type": "qty"
+    }
+   ],
+   "rows": [
+    {
+     "category": "bulk_oil",
+     "code": "BO-001",
+     "item": "Mustard Oil - Bulk",
+     "uom": "KG",
+     "open": 0,
+     "in": 25315.07,
+     "out": 21979.741,
+     "close": 3335.329
+    },
+    {
+     "category": "cake",
+     "code": "CK-001",
+     "item": "Mustard Cake",
+     "uom": "KG",
+     "open": 0,
+     "in": 41638.09,
+     "out": 26400,
+     "close": 15238.09
+    },
+    {
+     "category": "finished",
+     "code": "FG-1000",
+     "item": "Himalaya Pure Mustard Oil 1 Litre",
+     "uom": "PCS",
+     "open": 0,
+     "in": 10845,
+     "out": 9233,
+     "close": 1612
+    },
+    {
+     "category": "finished",
+     "code": "FG-2000",
+     "item": "Himalaya Pure Mustard Oil 2 Litre",
+     "uom": "PCS",
+     "open": 0,
+     "in": 1789,
+     "out": 1026,
+     "close": 763
+    },
+    {
+     "category": "finished",
+     "code": "FG-250",
+     "item": "Himalaya Pure Mustard Oil 250 ML",
+     "uom": "PCS",
+     "open": 0,
+     "in": 7175,
+     "out": 3283,
+     "close": 3892
+    },
+    {
+     "category": "finished",
+     "code": "FG-500",
+     "item": "Himalaya Pure Mustard Oil 500 ML",
+     "uom": "PCS",
+     "open": 0,
+     "in": 9649,
+     "out": 4652,
+     "close": 4997
+    },
+    {
+     "category": "finished",
+     "code": "FG-5000",
+     "item": "Himalaya Pure Mustard Oil 5 Litre",
+     "uom": "PCS",
+     "open": 0,
+     "in": 602,
+     "out": 360,
+     "close": 242
+    },
+    {
+     "category": "packaging",
+     "code": "PK-1000",
+     "item": "PET Bottle 1 Litre",
+     "uom": "PCS",
+     "open": 0,
+     "in": 25500,
+     "out": 10868,
+     "close": 14632
+    },
+    {
+     "category": "packaging",
+     "code": "PK-2000",
+     "item": "HDPE Jar 2 Litre",
+     "uom": "PCS",
+     "open": 0,
+     "in": 4500,
+     "out": 1795,
+     "close": 2705
+    },
+    {
+     "category": "packaging",
+     "code": "PK-250",
+     "item": "PET Bottle 250 ML",
+     "uom": "PCS",
+     "open": 0,
+     "in": 12000,
+     "out": 7184,
+     "close": 4816
+    },
+    {
+     "category": "packaging",
+     "code": "PK-500",
+     "item": "PET Bottle 500 ML",
+     "uom": "PCS",
+     "open": 0,
+     "in": 18000,
+     "out": 9670,
+     "close": 8330
+    },
+    {
+     "category": "packaging",
+     "code": "PK-5000",
+     "item": "HDPE Jar 5 Litre",
+     "uom": "PCS",
+     "open": 0,
+     "in": 3300,
+     "out": 607,
+     "close": 2693
+    },
+    {
+     "category": "packaging",
+     "code": "PK-CAP",
+     "item": "Tamper-proof Cap",
+     "uom": "PCS",
+     "open": 0,
+     "in": 57000,
+     "out": 30124,
+     "close": 26876
+    },
+    {
+     "category": "packaging",
+     "code": "PK-LBL",
+     "item": "Printed Label Set",
+     "uom": "PCS",
+     "open": 0,
+     "in": 57000,
+     "out": 30184,
+     "close": 26816
+    },
+    {
+     "category": "raw_material",
+     "code": "RM-001",
+     "item": "Mustard Seed - Yellow",
+     "uom": "KG",
+     "open": 0,
+     "in": 86028,
+     "out": 72900,
+     "close": 13128
+    },
+    {
+     "category": "raw_material",
+     "code": "RM-002",
+     "item": "Mustard Seed - Black",
+     "uom": "KG",
+     "open": 0,
+     "in": 4800,
+     "out": 0,
+     "close": 4800
+    }
+   ]
+  },
+  "low-stock": {
+   "period": "As at 2026-12-28",
+   "title": "Low Stock",
+   "columns": [
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "item",
+     "label": "Item",
+     "type": "text"
+    },
+    {
+     "key": "category",
+     "label": "Category",
+     "type": "status"
+    },
+    {
+     "key": "onHand",
+     "label": "On hand",
+     "type": "qty"
+    },
+    {
+     "key": "uom",
+     "label": "Unit",
+     "type": "text"
+    },
+    {
+     "key": "reorderLevel",
+     "label": "Reorder level",
+     "type": "qty"
+    },
+    {
+     "key": "reorderQty",
+     "label": "Suggested order",
+     "type": "qty"
+    }
+   ],
+   "rows": [
+    {
+     "_id": "6b323b8acfff897bd4c6af77",
+     "code": "PK-2000",
+     "item": "HDPE Jar 2 Litre",
+     "category": "packaging",
+     "uom": "PCS",
+     "onHand": 2705,
+     "reorderLevel": 3000,
+     "reorderQty": 6000
+    },
+    {
+     "_id": "6b323b8acfff897bd4c6af74",
+     "code": "PK-250",
+     "item": "PET Bottle 250 ML",
+     "category": "packaging",
+     "uom": "PCS",
+     "onHand": 4816,
+     "reorderLevel": 6000,
+     "reorderQty": 12000
+    }
+   ]
+  },
+  "expiry": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Stock Expiring Within 90 Days",
+   "columns": [
+    {
+     "key": "batchNo",
+     "label": "Batch",
+     "type": "text"
+    },
+    {
+     "key": "item",
+     "label": "Item",
+     "type": "text"
+    },
+    {
+     "key": "qty",
+     "label": "Quantity",
+     "type": "qty"
+    },
+    {
+     "key": "uom",
+     "label": "Unit",
+     "type": "text"
+    },
+    {
+     "key": "expiryDate",
+     "label": "Expires",
+     "type": "date"
+    },
+    {
+     "key": "days",
+     "label": "Days left",
+     "type": "qty"
+    }
+   ],
+   "rows": []
+  },
+  "batch-costing": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Batch Costing & Joint Cost Allocation",
+   "columns": [
+    {
+     "key": "batchNo",
+     "label": "Batch",
+     "type": "text"
+    },
+    {
+     "key": "date",
+     "label": "Completed",
+     "type": "date"
+    },
+    {
+     "key": "seed",
+     "label": "Seed kg",
+     "type": "qty"
+    },
+    {
+     "key": "oil",
+     "label": "Oil kg",
+     "type": "qty"
+    },
+    {
+     "key": "cake",
+     "label": "Cake kg",
+     "type": "qty"
+    },
+    {
+     "key": "waste",
+     "label": "Wastage %",
+     "type": "pct"
+    },
+    {
+     "key": "total",
+     "label": "Batch cost",
+     "type": "money"
+    },
+    {
+     "key": "oilCost",
+     "label": "Oil cost",
+     "type": "money"
+    },
+    {
+     "key": "cakeCost",
+     "label": "Cake cost",
+     "type": "money"
+    },
+    {
+     "key": "oilKg",
+     "label": "Oil / kg",
+     "type": "money"
+    },
+    {
+     "key": "oilL",
+     "label": "Oil / litre",
+     "type": "money"
+    },
+    {
+     "key": "cakeKg",
+     "label": "Cake / kg",
+     "type": "money"
+    },
+    {
+     "key": "margin",
+     "label": "Gross margin",
+     "type": "money"
+    },
+    {
+     "key": "marginPct",
+     "label": "Margin %",
+     "type": "pct"
+    }
+   ],
+   "rows": [
+    {
+     "batchNo": "MOB-8384-0001",
+     "date": "2026-08-01T00:00:00.000Z",
+     "seed": 8400,
+     "oil": 3085.68,
+     "cake": 4991.49,
+     "waste": 3.84,
+     "total": 1001752,
+     "oilCost": 821969.33,
+     "cakeCost": 179782.67,
+     "oilKg": 266.3819,
+     "oilL": 242.4075,
+     "cakeKg": 36.0178,
+     "margin": 333255.92,
+     "marginPct": 24.96
+    },
+    {
+     "batchNo": "MOB-8384-0002",
+     "date": "2026-08-17T00:00:00.000Z",
+     "seed": 8400,
+     "oil": 3019.91,
+     "cake": 5034.47,
+     "waste": 4.11,
+     "total": 1009411,
+     "oilCost": 823733.47,
+     "cakeCost": 185677.53,
+     "oilKg": 272.7676,
+     "oilL": 248.2185,
+     "cakeKg": 36.8812,
+     "margin": 304311.61,
+     "marginPct": 23.16
+    },
+    {
+     "batchNo": "MOB-8384-0003",
+     "date": "2026-09-02T00:00:00.000Z",
+     "seed": 8100,
+     "oil": 3002.58,
+     "cake": 4855.23,
+     "waste": 2.99,
+     "total": 985249,
+     "oilCost": 808482.91,
+     "cakeCost": 176766.09,
+     "oilKg": 269.2627,
+     "oilL": 245.0291,
+     "cakeKg": 36.4074,
+     "margin": 313717.94,
+     "marginPct": 24.15
+    },
+    {
+     "batchNo": "MOB-8384-0004",
+     "date": "2026-09-17T00:00:00.000Z",
+     "seed": 8100,
+     "oil": 2943.66,
+     "cake": 4837.14,
+     "waste": 3.94,
+     "total": 976463,
+     "oilCost": 798948.89,
+     "cakeCost": 177514.11,
+     "oilKg": 271.4134,
+     "oilL": 246.9862,
+     "cakeKg": 36.6982,
+     "margin": 300719.02,
+     "marginPct": 23.55
+    },
+    {
+     "batchNo": "MOB-8384-0005",
+     "date": "2026-10-02T00:00:00.000Z",
+     "seed": 7800,
+     "oil": 2831.4,
+     "cake": 4665.48,
+     "waste": 3.89,
+     "total": 953464,
+     "oilCost": 779740.66,
+     "cakeCost": 173723.34,
+     "oilKg": 275.3905,
+     "oilL": 250.6054,
+     "cakeKg": 37.2359,
+     "margin": 275626.04,
+     "marginPct": 22.43
+    },
+    {
+     "batchNo": "MOB-8384-0006",
+     "date": "2026-10-18T00:00:00.000Z",
+     "seed": 8100,
+     "oil": 2943.66,
+     "cake": 4858.95,
+     "waste": 3.67,
+     "total": 997260,
+     "oilCost": 815296.85,
+     "cakeCost": 181963.15,
+     "oilKg": 276.9671,
+     "oilL": 252.0401,
+     "cakeKg": 37.4491,
+     "margin": 280968.9,
+     "marginPct": 21.98
+    },
+    {
+     "batchNo": "MOB-8384-0007",
+     "date": "2026-11-11T00:00:00.000Z",
+     "seed": 7800,
+     "oil": 2854.32,
+     "cake": 4685.57,
+     "waste": 3.33,
+     "total": 961300,
+     "oilCost": 786687.64,
+     "cakeCost": 174612.36,
+     "oilKg": 275.613,
+     "oilL": 250.8078,
+     "cakeKg": 37.266,
+     "margin": 276890.96,
+     "marginPct": 22.36
+    },
+    {
+     "batchNo": "MOB-8384-0008",
+     "date": "2026-12-05T00:00:00.000Z",
+     "seed": 7500,
+     "oil": 2687.7,
+     "cake": 4504.05,
+     "waste": 4.11,
+     "total": 931168,
+     "oilCost": 759153.55,
+     "cakeCost": 172014.45,
+     "oilKg": 282.4547,
+     "oilL": 257.0338,
+     "cakeKg": 38.1911,
+     "margin": 239159.9,
+     "marginPct": 20.44
+    },
+    {
+     "batchNo": "MOB-8384-0009",
+     "date": "2026-12-25T00:00:00.000Z",
+     "seed": 5400,
+     "oil": 1946.16,
+     "cake": 3205.71,
+     "waste": 4.6,
+     "total": 672289,
+     "oilCost": 549830.85,
+     "cakeCost": 122458.15,
+     "oilKg": 282.5209,
+     "oilL": 257.094,
+     "cakeKg": 38.2,
+     "margin": 172471.88,
+     "marginPct": 20.42
+    },
+    {
+     "batchNo": "Total",
+     "seed": 69600,
+     "oil": 25315.07,
+     "cake": 41638.09,
+     "total": 8488356,
+     "oilCost": 6943844.15,
+     "cakeCost": 1544511.85,
+     "margin": 2497122.17,
+     "_style": "total"
+    }
+   ],
+   "note": "Gross margin here is expected margin at the selling prices used for costing. See Product Profitability for margin on actual sales."
+  },
+  "machine-performance": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Machine Performance",
+   "columns": [
+    {
+     "key": "code",
+     "label": "Machine",
+     "type": "text"
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "text"
+    },
+    {
+     "key": "batches",
+     "label": "Batches",
+     "type": "qty"
+    },
+    {
+     "key": "seed",
+     "label": "Seed kg",
+     "type": "qty"
+    },
+    {
+     "key": "oil",
+     "label": "Oil kg",
+     "type": "qty"
+    },
+    {
+     "key": "cake",
+     "label": "Cake kg",
+     "type": "qty"
+    },
+    {
+     "key": "yield",
+     "label": "Oil yield %",
+     "type": "pct"
+    },
+    {
+     "key": "hours",
+     "label": "Running h",
+     "type": "qty"
+    },
+    {
+     "key": "down",
+     "label": "Downtime h",
+     "type": "qty"
+    },
+    {
+     "key": "eff",
+     "label": "Efficiency %",
+     "type": "pct"
+    },
+    {
+     "key": "avail",
+     "label": "Availability %",
+     "type": "pct"
+    }
+   ],
+   "rows": [
+    {
+     "code": "EXP-001",
+     "name": "Oil Expeller 1",
+     "batches": 9,
+     "seed": 27900,
+     "oil": 10095.18,
+     "cake": 16686.42,
+     "yield": 36.18,
+     "hours": 207.7,
+     "down": 6.1,
+     "eff": 89.55,
+     "avail": 97.15
+    },
+    {
+     "code": "EXP-002",
+     "name": "Oil Expeller 2",
+     "batches": 9,
+     "seed": 27600,
+     "oil": 10091.1,
+     "cake": 16528.16,
+     "yield": 36.56,
+     "hours": 207.4,
+     "down": 5.1,
+     "eff": 88.72,
+     "avail": 97.6
+    },
+    {
+     "code": "EXP-003",
+     "name": "Oil Expeller 3",
+     "batches": 8,
+     "seed": 14100,
+     "oil": 5128.79,
+     "cake": 8423.51,
+     "yield": 36.37,
+     "hours": 142.6,
+     "down": 3.6,
+     "eff": 89.89,
+     "avail": 97.54
+    }
+   ],
+   "note": "Efficiency = seed crushed ÷ (rated capacity × running hours)."
+  },
+  "product-profitability": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Product Profitability",
+   "columns": [
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "item",
+     "label": "Product",
+     "type": "text"
+    },
+    {
+     "key": "invoiced",
+     "label": "Invoiced qty",
+     "type": "qty"
+    },
+    {
+     "key": "dispatched",
+     "label": "Dispatched qty",
+     "type": "qty"
+    },
+    {
+     "key": "uom",
+     "label": "Unit",
+     "type": "text"
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue (ex VAT)",
+     "type": "money"
+    },
+    {
+     "key": "cost",
+     "label": "FIFO cost",
+     "type": "money"
+    },
+    {
+     "key": "margin",
+     "label": "Gross margin",
+     "type": "money"
+    },
+    {
+     "key": "pct",
+     "label": "Margin %",
+     "type": "pct"
+    }
+   ],
+   "rows": [
+    {
+     "code": "CK-001",
+     "item": "Mustard Cake",
+     "invoiced": 26400,
+     "dispatched": 26400,
+     "uom": "KG",
+     "revenue": 1267200,
+     "cost": 968968.18,
+     "margin": 298231.82,
+     "pct": 23.53
+    },
+    {
+     "code": "FG-1000",
+     "item": "Himalaya Pure Mustard Oil 1 Litre",
+     "invoiced": 9233,
+     "dispatched": 9233,
+     "uom": "PCS",
+     "revenue": 3054184.9,
+     "cost": 2471165.89,
+     "margin": 583019.01,
+     "pct": 19.09
+    },
+    {
+     "code": "FG-2000",
+     "item": "Himalaya Pure Mustard Oil 2 Litre",
+     "invoiced": 1026,
+     "dispatched": 1026,
+     "uom": "PCS",
+     "revenue": 669376.08,
+     "cost": 549940.4,
+     "margin": 119435.68,
+     "pct": 17.84
+    },
+    {
+     "code": "FG-250",
+     "item": "Himalaya Pure Mustard Oil 250 ML",
+     "invoiced": 3283,
+     "dispatched": 3283,
+     "uom": "PCS",
+     "revenue": 296372.48,
+     "cost": 240770.38,
+     "margin": 55602.1,
+     "pct": 18.76
+    },
+    {
+     "code": "FG-500",
+     "item": "Himalaya Pure Mustard Oil 500 ML",
+     "invoiced": 4652,
+     "dispatched": 4652,
+     "uom": "PCS",
+     "revenue": 806069.44,
+     "cost": 636742.18,
+     "margin": 169327.26,
+     "pct": 21.01
+    },
+    {
+     "code": "FG-5000",
+     "item": "Himalaya Pure Mustard Oil 5 Litre",
+     "invoiced": 360,
+     "dispatched": 360,
+     "uom": "PCS",
+     "revenue": 576050,
+     "cost": 473441.26,
+     "margin": 102608.74,
+     "pct": 17.81
+    },
+    {
+     "item": "Total",
+     "revenue": 6669252.9,
+     "cost": 5341028.29,
+     "margin": 1328224.61,
+     "pct": 19.92,
+     "_style": "total"
+    }
+   ],
+   "note": "Revenue is counted at invoice and cost at dispatch, so margins shift when the two fall in different periods."
+  },
+  "sales-register": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Sales Register",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "type": "date"
+    },
+    {
+     "key": "no",
+     "label": "Invoice",
+     "type": "text"
+    },
+    {
+     "key": "party",
+     "label": "Customer",
+     "type": "text"
+    },
+    {
+     "key": "sub",
+     "label": "Gross",
+     "type": "money"
+    },
+    {
+     "key": "disc",
+     "label": "Discount",
+     "type": "money"
+    },
+    {
+     "key": "vat",
+     "label": "VAT",
+     "type": "money"
+    },
+    {
+     "key": "total",
+     "label": "Total",
+     "type": "money"
+    },
+    {
+     "key": "balance",
+     "label": "Outstanding",
+     "type": "money"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "status"
+    }
+   ],
+   "rows": [
+    {
+     "date": "2026-08-07T00:00:00.000Z",
+     "no": "SI-8384-00001",
+     "party": "Janaki Kirana Distributors",
+     "sub": 447080,
+     "disc": 8941.6,
+     "vat": 56957.99,
+     "total": 495096.39,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-09T00:00:00.000Z",
+     "no": "SI-8384-00002",
+     "party": "Mithila Pashu Dana Udhyog",
+     "sub": 201600,
+     "disc": 0,
+     "vat": 0,
+     "total": 201600,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-23T00:00:00.000Z",
+     "no": "SI-8384-00003",
+     "party": "Kathmandu Valley Foods",
+     "sub": 625576,
+     "disc": 18767.28,
+     "vat": 78885.13,
+     "total": 685693.85,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-27T00:00:00.000Z",
+     "no": "SI-8384-00004",
+     "party": "Sunsari Dairy Cooperative",
+     "sub": 216000,
+     "disc": 0,
+     "vat": 0,
+     "total": 216000,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-10T00:00:00.000Z",
+     "no": "SI-8384-00005",
+     "party": "Biratnagar Traders",
+     "sub": 572454,
+     "disc": 17173.62,
+     "vat": 72186.46,
+     "total": 627466.84,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-14T00:00:00.000Z",
+     "no": "SI-8384-00006",
+     "party": "Narayani Mart",
+     "sub": 93864,
+     "disc": 0,
+     "vat": 12202.32,
+     "total": 106066.32,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-23T00:00:00.000Z",
+     "no": "SI-8384-00007",
+     "party": "Pokhara Grocery Wholesale",
+     "sub": 547900,
+     "disc": 10958,
+     "vat": 69802.46,
+     "total": 606744.46,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-26T00:00:00.000Z",
+     "no": "SI-8384-00008",
+     "party": "Mithila Pashu Dana Udhyog",
+     "sub": 259200,
+     "disc": 0,
+     "vat": 0,
+     "total": 259200,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-10T00:00:00.000Z",
+     "no": "SI-8384-00009",
+     "party": "Birgunj Wholesale Hub",
+     "sub": 519012,
+     "disc": 15570.36,
+     "vat": 65447.41,
+     "total": 568889.05,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-14T00:00:00.000Z",
+     "no": "SI-8384-00010",
+     "party": "Butwal Super Store",
+     "sub": 157642,
+     "disc": 0,
+     "vat": 20493.46,
+     "total": 178135.46,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-26T00:00:00.000Z",
+     "no": "SI-8384-00011",
+     "party": "Kathmandu Valley Foods",
+     "sub": 606632,
+     "disc": 18198.96,
+     "vat": 76496.29,
+     "total": 664929.33,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-30T00:00:00.000Z",
+     "no": "SI-8384-00012",
+     "party": "Sunsari Dairy Cooperative",
+     "sub": 273600,
+     "disc": 0,
+     "vat": 0,
+     "total": 273600,
+     "balance": 136800,
+     "status": "partially_paid"
+    },
+    {
+     "date": "2026-11-09T00:00:00.000Z",
+     "no": "SI-8384-00013",
+     "party": "Nepalgunj Agencies",
+     "sub": 364694,
+     "disc": 7293.88,
+     "vat": 46462.02,
+     "total": 403862.14,
+     "balance": 201931.14,
+     "status": "partially_paid"
+    },
+    {
+     "date": "2026-11-18T00:00:00.000Z",
+     "no": "SI-8384-00014",
+     "party": "Janaki Kirana Distributors",
+     "sub": 413092,
+     "disc": 8261.84,
+     "vat": 52627.92,
+     "total": 457458.08,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-11-26T00:00:00.000Z",
+     "no": "SI-8384-00015",
+     "party": "Bardibas Trade House",
+     "sub": 203256,
+     "disc": 0,
+     "vat": 26423.28,
+     "total": 229679.28,
+     "balance": 229679.28,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-03T00:00:00.000Z",
+     "no": "SI-8384-00016",
+     "party": "Rajbiraj Traders",
+     "sub": 217196,
+     "disc": 2171.96,
+     "vat": 27953.13,
+     "total": 242977.17,
+     "balance": 242977.17,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-10T00:00:00.000Z",
+     "no": "SI-8384-00017",
+     "party": "Biratnagar Traders",
+     "sub": 395980,
+     "disc": 7919.6,
+     "vat": 50447.86,
+     "total": 438508.26,
+     "balance": 438508.26,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-17T00:00:00.000Z",
+     "no": "SI-8384-00018",
+     "party": "Mithila Pashu Dana Udhyog",
+     "sub": 316800,
+     "disc": 0,
+     "vat": 0,
+     "total": 316800,
+     "balance": 316800,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-23T00:00:00.000Z",
+     "no": "SI-8384-00019",
+     "party": "Mahendranagar Suppliers",
+     "sub": 196080,
+     "disc": 0,
+     "vat": 25490.4,
+     "total": 221570.4,
+     "balance": 221570.4,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-27T00:00:00.000Z",
+     "no": "SI-8384-00020",
+     "party": "Lalitpur Organic Store",
+     "sub": 156852,
+     "disc": 0,
+     "vat": 20390.76,
+     "total": 177242.76,
+     "balance": 177242.76,
+     "status": "posted"
+    },
+    {
+     "party": "Total",
+     "sub": 6784510,
+     "disc": 115257.1,
+     "vat": 702266.89,
+     "total": 7371519.79,
+     "balance": 1965509.01,
+     "_style": "total"
+    }
+   ]
+  },
+  "sales-by-customer": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Sales by Customer",
+   "columns": [
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "party",
+     "label": "Customer",
+     "type": "text"
+    },
+    {
+     "key": "count",
+     "label": "Invoices",
+     "type": "qty"
+    },
+    {
+     "key": "net",
+     "label": "Net of VAT",
+     "type": "money"
+    },
+    {
+     "key": "total",
+     "label": "Total",
+     "type": "money"
+    },
+    {
+     "key": "share",
+     "label": "Share %",
+     "type": "pct"
+    }
+   ],
+   "rows": [
+    {
+     "code": "CUS-0002",
+     "party": "Kathmandu Valley Foods",
+     "count": 2,
+     "net": 1195241.76,
+     "total": 1350623.18,
+     "share": 17.92
+    },
+    {
+     "code": "CUS-0004",
+     "party": "Biratnagar Traders",
+     "count": 2,
+     "net": 943340.78,
+     "total": 1065975.1,
+     "share": 14.14
+    },
+    {
+     "code": "CUS-0001",
+     "party": "Janaki Kirana Distributors",
+     "count": 2,
+     "net": 842968.56,
+     "total": 952554.47,
+     "share": 12.64
+    },
+    {
+     "code": "CUS-0009",
+     "party": "Mithila Pashu Dana Udhyog",
+     "count": 3,
+     "net": 777600,
+     "total": 777600,
+     "share": 11.66
+    },
+    {
+     "code": "CUS-0003",
+     "party": "Pokhara Grocery Wholesale",
+     "count": 1,
+     "net": 536942,
+     "total": 606744.46,
+     "share": 8.05
+    },
+    {
+     "code": "CUS-0019",
+     "party": "Birgunj Wholesale Hub",
+     "count": 1,
+     "net": 503441.64,
+     "total": 568889.05,
+     "share": 7.55
+    },
+    {
+     "code": "CUS-0010",
+     "party": "Sunsari Dairy Cooperative",
+     "count": 2,
+     "net": 489600,
+     "total": 489600,
+     "share": 7.34
+    },
+    {
+     "code": "CUS-0015",
+     "party": "Nepalgunj Agencies",
+     "count": 1,
+     "net": 357400.12,
+     "total": 403862.14,
+     "share": 5.36
+    },
+    {
+     "code": "CUS-0017",
+     "party": "Rajbiraj Traders",
+     "count": 1,
+     "net": 215024.04,
+     "total": 242977.17,
+     "share": 3.22
+    },
+    {
+     "code": "CUS-0011",
+     "party": "Bardibas Trade House",
+     "count": 1,
+     "net": 203256,
+     "total": 229679.28,
+     "share": 3.05
+    },
+    {
+     "code": "CUS-0006",
+     "party": "Mahendranagar Suppliers",
+     "count": 1,
+     "net": 196080,
+     "total": 221570.4,
+     "share": 2.94
+    },
+    {
+     "code": "CUS-0008",
+     "party": "Butwal Super Store",
+     "count": 1,
+     "net": 157642,
+     "total": 178135.46,
+     "share": 2.36
+    },
+    {
+     "code": "CUS-0018",
+     "party": "Lalitpur Organic Store",
+     "count": 1,
+     "net": 156852,
+     "total": 177242.76,
+     "share": 2.35
+    },
+    {
+     "code": "CUS-0005",
+     "party": "Narayani Mart",
+     "count": 1,
+     "net": 93864,
+     "total": 106066.32,
+     "share": 1.41
+    },
+    {
+     "party": "Total",
+     "net": 6669252.9,
+     "total": 7371519.79,
+     "_style": "total"
+    }
+   ]
+  },
+  "purchase-register": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Purchase Register",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "type": "date"
+    },
+    {
+     "key": "no",
+     "label": "Invoice",
+     "type": "text"
+    },
+    {
+     "key": "party",
+     "label": "Supplier",
+     "type": "text"
+    },
+    {
+     "key": "sub",
+     "label": "Gross",
+     "type": "money"
+    },
+    {
+     "key": "disc",
+     "label": "Discount",
+     "type": "money"
+    },
+    {
+     "key": "vat",
+     "label": "VAT",
+     "type": "money"
+    },
+    {
+     "key": "total",
+     "label": "Total",
+     "type": "money"
+    },
+    {
+     "key": "balance",
+     "label": "Outstanding",
+     "type": "money"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "status"
+    }
+   ],
+   "rows": [
+    {
+     "date": "2026-07-25T00:00:00.000Z",
+     "no": "PI-8384-0001",
+     "party": "Mithila Krishi Traders",
+     "sub": 1093146,
+     "disc": 0,
+     "vat": 0,
+     "total": 1093146,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-07-27T00:00:00.000Z",
+     "no": "PI-8384-0002",
+     "party": "Birgunj Polymers",
+     "sub": 451500,
+     "disc": 0,
+     "vat": 58695,
+     "total": 510195,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-07-28T00:00:00.000Z",
+     "no": "PI-8384-0003",
+     "party": "Hetauda Plastic Udhyog",
+     "sub": 278400,
+     "disc": 0,
+     "vat": 36192,
+     "total": 314592,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-07-29T00:00:00.000Z",
+     "no": "PI-8384-0004",
+     "party": "Terai Print & Pack",
+     "sub": 159600,
+     "disc": 0,
+     "vat": 20748,
+     "total": 180348,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-02T00:00:00.000Z",
+     "no": "PI-8384-0005",
+     "party": "Sarlahi Tel Biu Bhandar",
+     "sub": 962895,
+     "disc": 0,
+     "vat": 0,
+     "total": 962895,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-14T00:00:00.000Z",
+     "no": "PI-8384-0006",
+     "party": "Chitwan Agro Suppliers",
+     "sub": 1048500,
+     "disc": 0,
+     "vat": 0,
+     "total": 1048500,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-08-28T00:00:00.000Z",
+     "no": "PI-8384-0007",
+     "party": "Siraha Kisan Sahakari",
+     "sub": 759000,
+     "disc": 0,
+     "vat": 0,
+     "total": 759000,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-11T00:00:00.000Z",
+     "no": "PI-8384-0008",
+     "party": "Mithila Krishi Traders",
+     "sub": 980928,
+     "disc": 0,
+     "vat": 0,
+     "total": 980928,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-09-25T00:00:00.000Z",
+     "no": "PI-8384-0009",
+     "party": "Dang Valley Oilseeds",
+     "sub": 920400,
+     "disc": 0,
+     "vat": 0,
+     "total": 920400,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-09T00:00:00.000Z",
+     "no": "PI-8384-0010",
+     "party": "Sarlahi Tel Biu Bhandar",
+     "sub": 920400,
+     "disc": 0,
+     "vat": 0,
+     "total": 920400,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-18T00:00:00.000Z",
+     "no": "PI-8384-0011",
+     "party": "Birgunj Polymers",
+     "sub": 145500,
+     "disc": 0,
+     "vat": 18915,
+     "total": 164415,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-10-23T00:00:00.000Z",
+     "no": "PI-8384-0012",
+     "party": "Chitwan Agro Suppliers",
+     "sub": 892500,
+     "disc": 0,
+     "vat": 0,
+     "total": 892500,
+     "balance": 446250,
+     "status": "partially_paid"
+    },
+    {
+     "date": "2026-11-06T00:00:00.000Z",
+     "no": "PI-8384-0013",
+     "party": "Siraha Kisan Sahakari",
+     "sub": 717000,
+     "disc": 0,
+     "vat": 0,
+     "total": 717000,
+     "balance": 0,
+     "status": "paid"
+    },
+    {
+     "date": "2026-11-20T00:00:00.000Z",
+     "no": "PI-8384-0014",
+     "party": "Mithila Krishi Traders",
+     "sub": 864000,
+     "disc": 0,
+     "vat": 0,
+     "total": 864000,
+     "balance": 432000,
+     "status": "partially_paid"
+    },
+    {
+     "date": "2026-11-22T00:00:00.000Z",
+     "no": "PI-8384-0015",
+     "party": "Terai Print & Pack",
+     "sub": 57000,
+     "disc": 0,
+     "vat": 7410,
+     "total": 64410,
+     "balance": 64410,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-04T00:00:00.000Z",
+     "no": "PI-8384-0016",
+     "party": "Dang Valley Oilseeds",
+     "sub": 941622,
+     "disc": 0,
+     "vat": 0,
+     "total": 941622,
+     "balance": 941622,
+     "status": "posted"
+    },
+    {
+     "date": "2026-12-17T00:00:00.000Z",
+     "no": "PI-8384-0017",
+     "party": "Sarlahi Tel Biu Bhandar",
+     "sub": 523200,
+     "disc": 0,
+     "vat": 0,
+     "total": 523200,
+     "balance": 523200,
+     "status": "posted"
+    },
+    {
+     "party": "Total",
+     "sub": 11715591,
+     "disc": 0,
+     "vat": 141960,
+     "total": 11857551,
+     "balance": 2407482,
+     "_style": "total"
+    }
+   ]
+  },
+  "purchase-by-supplier": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Purchases by Supplier",
+   "columns": [
+    {
+     "key": "code",
+     "label": "Code",
+     "type": "text"
+    },
+    {
+     "key": "party",
+     "label": "Supplier",
+     "type": "text"
+    },
+    {
+     "key": "count",
+     "label": "Invoices",
+     "type": "qty"
+    },
+    {
+     "key": "net",
+     "label": "Net of VAT",
+     "type": "money"
+    },
+    {
+     "key": "total",
+     "label": "Total",
+     "type": "money"
+    },
+    {
+     "key": "share",
+     "label": "Share %",
+     "type": "pct"
+    }
+   ],
+   "rows": [
+    {
+     "code": "SUP-001",
+     "party": "Mithila Krishi Traders",
+     "count": 3,
+     "net": 2938074,
+     "total": 2938074,
+     "share": 25.08
+    },
+    {
+     "code": "SUP-002",
+     "party": "Sarlahi Tel Biu Bhandar",
+     "count": 3,
+     "net": 2406495,
+     "total": 2406495,
+     "share": 20.54
+    },
+    {
+     "code": "SUP-003",
+     "party": "Chitwan Agro Suppliers",
+     "count": 2,
+     "net": 1941000,
+     "total": 1941000,
+     "share": 16.57
+    },
+    {
+     "code": "SUP-005",
+     "party": "Dang Valley Oilseeds",
+     "count": 2,
+     "net": 1862022,
+     "total": 1862022,
+     "share": 15.89
+    },
+    {
+     "code": "SUP-004",
+     "party": "Siraha Kisan Sahakari",
+     "count": 2,
+     "net": 1476000,
+     "total": 1476000,
+     "share": 12.6
+    },
+    {
+     "code": "SUP-006",
+     "party": "Birgunj Polymers",
+     "count": 2,
+     "net": 597000,
+     "total": 674610,
+     "share": 5.1
+    },
+    {
+     "code": "SUP-008",
+     "party": "Hetauda Plastic Udhyog",
+     "count": 1,
+     "net": 278400,
+     "total": 314592,
+     "share": 2.38
+    },
+    {
+     "code": "SUP-007",
+     "party": "Terai Print & Pack",
+     "count": 2,
+     "net": 216600,
+     "total": 244758,
+     "share": 1.85
+    },
+    {
+     "party": "Total",
+     "net": 11715591,
+     "total": 11857551,
+     "_style": "total"
+    }
+   ]
+  },
+  "campaign-performance": {
+   "period": "2026-07-17 to 2026-12-28 (2083-04-01 to 2083-09-13 BS, FY 2083/84)",
+   "title": "Campaign Performance",
+   "columns": [
+    {
+     "key": "name",
+     "label": "Campaign",
+     "type": "text"
+    },
+    {
+     "key": "channel",
+     "label": "Channel",
+     "type": "status"
+    },
+    {
+     "key": "budget",
+     "label": "Budget",
+     "type": "money"
+    },
+    {
+     "key": "spent",
+     "label": "Spent",
+     "type": "money"
+    },
+    {
+     "key": "impressions",
+     "label": "Impressions",
+     "type": "qty"
+    },
+    {
+     "key": "clicks",
+     "label": "Clicks",
+     "type": "qty"
+    },
+    {
+     "key": "ctr",
+     "label": "CTR %",
+     "type": "pct"
+    },
+    {
+     "key": "leads",
+     "label": "Leads",
+     "type": "qty"
+    },
+    {
+     "key": "cpl",
+     "label": "Cost / lead",
+     "type": "money"
+    },
+    {
+     "key": "conversions",
+     "label": "Conversions",
+     "type": "qty"
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue",
+     "type": "money"
+    }
+   ],
+   "rows": [
+    {
+     "_id": "6b323b93cfff897bd4c6bede",
+     "no": "CMP-8384-0001",
+     "name": "Dashain Festive Offer",
+     "channel": "facebook",
+     "objective": "Grow retail demand in Madhesh and Bagmati",
+     "startDate": "2026-09-29T00:00:00.000Z",
+     "endDate": "2026-10-24T00:00:00.000Z",
+     "budget": 45000,
+     "spent": 43800,
+     "impressions": 412000,
+     "clicks": 9850,
+     "leads": 164,
+     "conversions": 38,
+     "revenue": 286000,
+     "owner": "Priya Karna",
+     "status": "completed",
+     "createdAt": "2026-12-28T10:36:03.891Z",
+     "createdByName": "Priya Karna",
+     "ctr": 2.39,
+     "cpl": 267.07
+    },
+    {
+     "_id": "6b323b93cfff897bd4c6bedf",
+     "no": "CMP-8384-0002",
+     "name": "Tihar Purity Reels",
+     "channel": "tiktok",
+     "objective": "Grow retail demand in Madhesh and Bagmati",
+     "startDate": "2026-10-27T00:00:00.000Z",
+     "endDate": "2026-11-13T00:00:00.000Z",
+     "budget": 30000,
+     "spent": 28600,
+     "impressions": 688000,
+     "clicks": 12400,
+     "leads": 121,
+     "conversions": 22,
+     "revenue": 154000,
+     "owner": "Priya Karna",
+     "status": "completed",
+     "createdAt": "2026-12-28T10:36:03.893Z",
+     "createdByName": "Priya Karna",
+     "ctr": 1.8,
+     "cpl": 236.36
+    },
+    {
+     "_id": "6b323b93cfff897bd4c6bee0",
+     "no": "CMP-8384-0003",
+     "name": "Winter Kitchen Recipes",
+     "channel": "instagram",
+     "objective": "Grow retail demand in Madhesh and Bagmati",
+     "startDate": "2026-12-08T00:00:00.000Z",
+     "endDate": "2027-01-17T00:00:00.000Z",
+     "budget": 35000,
+     "spent": 14200,
+     "impressions": 164000,
+     "clicks": 4210,
+     "leads": 58,
+     "conversions": 9,
+     "revenue": 62000,
+     "owner": "Priya Karna",
+     "status": "active",
+     "createdAt": "2026-12-28T10:36:03.895Z",
+     "createdByName": "Priya Karna",
+     "ctr": 2.57,
+     "cpl": 244.83
+    },
+    {
+     "_id": "6b323b93cfff897bd4c6bee1",
+     "no": "CMP-8384-0004",
+     "name": "Janakpur Haat Sampling",
+     "channel": "event",
+     "objective": "Grow retail demand in Madhesh and Bagmati",
+     "startDate": "2026-12-18T00:00:00.000Z",
+     "endDate": "2027-01-09T00:00:00.000Z",
+     "budget": 25000,
+     "spent": 11000,
+     "impressions": 0,
+     "clicks": 0,
+     "leads": 74,
+     "conversions": 19,
+     "revenue": 48000,
+     "owner": "Priya Karna",
+     "status": "active",
+     "createdAt": "2026-12-28T10:36:03.897Z",
+     "createdByName": "Priya Karna",
+     "ctr": 0,
+     "cpl": 148.65
+    }
+   ],
+   "note": "Figures are typed in by the marketing team. No ad platform is connected."
+  }
+ }
+}

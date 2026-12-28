@@ -1,0 +1,19 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6bed2",
+  "no": "LV-8384-0001",
+  "employee": {
+   "_id": "6b323b8acfff897bd4c6afba",
+   "code": "EMP-006",
+   "name": "Suresh Paswan"
+  },
+  "type": "home",
+  "from": "2027-01-01T00:00:00.000Z",
+  "to": "2027-01-04T00:00:00.000Z",
+  "days": 4,
+  "reason": "Family function in Siraha",
+  "status": "pending",
+  "createdAt": "2026-12-28T10:36:03.870Z",
+  "createdByName": "Sunil Yadav"
+ }
+]

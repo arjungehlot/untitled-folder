@@ -1,0 +1,58 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6beec",
+  "title": "Sankranti til-chaku greeting",
+  "platform": "facebook",
+  "campaign": {
+   "_id": "6b323b93cfff897bd4c6bee2",
+   "name": "Maghe Sankranti Push"
+  },
+  "scheduledOn": "2027-01-11T00:00:00.000Z",
+  "assignedTo": "Priya Karna",
+  "status": "idea",
+  "createdAt": "2026-12-28T10:36:03.914Z",
+  "createdByName": "Priya Karna"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bee9",
+  "title": "Kachchi ghani process video",
+  "platform": "youtube",
+  "campaign": {
+   "_id": "6b323b93cfff897bd4c6bee0",
+   "name": "Winter Kitchen Recipes"
+  },
+  "scheduledOn": "2026-12-31T00:00:00.000Z",
+  "assignedTo": "Priya Karna",
+  "status": "in_design",
+  "createdAt": "2026-12-28T10:36:03.912Z",
+  "createdByName": "Priya Karna"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6beea",
+  "title": "Saag recipe carousel",
+  "platform": "instagram",
+  "campaign": {
+   "_id": "6b323b93cfff897bd4c6bee0",
+   "name": "Winter Kitchen Recipes"
+  },
+  "scheduledOn": "2026-12-29T00:00:00.000Z",
+  "assignedTo": "Priya Karna",
+  "status": "scheduled",
+  "createdAt": "2026-12-28T10:36:03.913Z",
+  "createdByName": "Priya Karna"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6beeb",
+  "title": "Batch purity explainer",
+  "platform": "facebook",
+  "campaign": {
+   "_id": "6b323b93cfff897bd4c6bee0",
+   "name": "Winter Kitchen Recipes"
+  },
+  "scheduledOn": "2026-12-24T00:00:00.000Z",
+  "assignedTo": "Priya Karna",
+  "status": "published",
+  "createdAt": "2026-12-28T10:36:03.914Z",
+  "createdByName": "Priya Karna"
+ }
+]

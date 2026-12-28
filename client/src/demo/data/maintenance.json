@@ -1,0 +1,97 @@
+[
+ {
+  "_id": "6b323b93cfff897bd4c6beca",
+  "no": "MNT-8384-0005",
+  "machine": {
+   "_id": "6b323b8acfff897bd4c6b2cf",
+   "code": "EXP-003",
+   "name": "Oil Expeller 3"
+  },
+  "date": "2027-01-04T00:00:00.000Z",
+  "type": "preventive",
+  "description": "Barrel replacement and alignment",
+  "performedBy": "Janaki Engineering Works",
+  "downtimeHours": 0,
+  "cost": 0,
+  "nextDueDate": "2027-03-05T00:00:00.000Z",
+  "status": "scheduled",
+  "createdAt": "2026-12-28T10:36:03.849Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b93cfff897bd4c6bd90",
+  "no": "MNT-8384-0004",
+  "machine": {
+   "_id": "6b323b8acfff897bd4c6b2cd",
+   "code": "EXP-001",
+   "name": "Oil Expeller 1"
+  },
+  "date": "2026-12-08T00:00:00.000Z",
+  "type": "preventive",
+  "description": "Greasing and alignment check",
+  "performedBy": "Janaki Engineering Works",
+  "downtimeHours": 2,
+  "cost": 2200,
+  "nextDueDate": "2027-02-06T00:00:00.000Z",
+  "status": "completed",
+  "createdAt": "2026-12-28T10:36:03.011Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b91cfff897bd4c6bad5",
+  "no": "MNT-8384-0003",
+  "machine": {
+   "_id": "6b323b8acfff897bd4c6b2cf",
+   "code": "EXP-003",
+   "name": "Oil Expeller 3"
+  },
+  "date": "2026-10-31T00:00:00.000Z",
+  "type": "preventive",
+  "description": "Cage bars cleaned, belts tensioned",
+  "performedBy": "Janaki Engineering Works",
+  "downtimeHours": 2.5,
+  "cost": 2600,
+  "nextDueDate": "2026-12-30T00:00:00.000Z",
+  "status": "completed",
+  "createdAt": "2026-12-28T10:36:01.045Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6baa7",
+  "no": "MNT-8384-0002",
+  "machine": {
+   "_id": "6b323b8acfff897bd4c6b2ce",
+   "code": "EXP-002",
+   "name": "Oil Expeller 2"
+  },
+  "date": "2026-10-29T00:00:00.000Z",
+  "type": "preventive",
+  "description": "Gearbox oil change and bearing greasing",
+  "performedBy": "Janaki Engineering Works",
+  "downtimeHours": 3,
+  "cost": 4200,
+  "nextDueDate": "2026-12-28T00:00:00.000Z",
+  "status": "completed",
+  "createdAt": "2026-12-28T10:36:00.869Z",
+  "createdByName": "Sunil Yadav"
+ },
+ {
+  "_id": "6b323b90cfff897bd4c6ba4f",
+  "no": "MNT-8384-0001",
+  "machine": {
+   "_id": "6b323b8acfff897bd4c6b2cd",
+   "code": "EXP-001",
+   "name": "Oil Expeller 1"
+  },
+  "date": "2026-10-23T00:00:00.000Z",
+  "type": "corrective",
+  "description": "Worm shaft re-metalled and choke ring replaced",
+  "performedBy": "Janaki Engineering Works",
+  "downtimeHours": 6,
+  "cost": 18500,
+  "nextDueDate": "2026-12-22T00:00:00.000Z",
+  "status": "completed",
+  "createdAt": "2026-12-28T10:36:00.627Z",
+  "createdByName": "Sunil Yadav"
+ }
+]

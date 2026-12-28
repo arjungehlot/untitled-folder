@@ -1,0 +1,5 @@
+import { cn } from '@/lib/utils';
+
+export const Mark = ({ className }: { className?: string }) => <svg viewBox="0 0 40 40" className={cn('size-9', className)} aria-hidden="true"><rect width="40" height="40" rx="11" fill="#f0b414" /><path d="M20 7.500c5 6.700 8 10.700 8 15.200a8 8 0 0 1-16 0c0-4.500 3-8.500 8-15.200z" fill="#0c1e42" /><path d="M12.600 25.600 17.500 19l2.800 3.400 2.200-2.400 4.900 5.600a8 8 0 0 1-14.800 0z" fill="#fff" /></svg>;
+const HUES = ['bg-blue-100 text-blue-800', 'bg-amber-100 text-amber-900', 'bg-emerald-100 text-emerald-800', 'bg-violet-100 text-violet-800', 'bg-rose-100 text-rose-800', 'bg-cyan-100 text-cyan-800'];
+export const Avatar = ({ name = '?', className }: { name?: string; className?: string }) => <span aria-hidden="true" className={cn('inline-flex size-7 shrink-0 items-center justify-center rounded-lg text-[11px] font-semibold', HUES[[...name].reduce((s, c) => s + c.charCodeAt(0), 0) % HUES.length], className)}>{name.split(' ').filter(Boolean).map((x) => x[0]).slice(0, 2).join('').toUpperCase()}</span>;

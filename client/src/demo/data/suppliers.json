@@ -1,0 +1,202 @@
+[
+ {
+  "_id": "6b323b8acfff897bd4c6af96",
+  "code": "SUP-001",
+  "name": "Mithila Krishi Traders",
+  "contactPerson": "Shyam Thakur",
+  "phone": "+977 9800000100",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "vatRegistered": false,
+  "category": "raw_material",
+  "paymentTermsDays": 15,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 3,
+  "outstanding": 432000,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.399Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af97",
+  "code": "SUP-002",
+  "name": "Sarlahi Tel Biu Bhandar",
+  "contactPerson": "Rajendra Mahato",
+  "phone": "+977 9800000101",
+  "address": {
+   "city": "Malangwa",
+   "district": "Sarlahi"
+  },
+  "vatRegistered": false,
+  "category": "raw_material",
+  "paymentTermsDays": 15,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 4,
+  "outstanding": 523200,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.401Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af98",
+  "code": "SUP-003",
+  "name": "Chitwan Agro Suppliers",
+  "contactPerson": "Prakash Adhikari",
+  "phone": "+977 9800000102",
+  "address": {
+   "city": "Bharatpur",
+   "district": "Chitwan"
+  },
+  "vatRegistered": false,
+  "category": "raw_material",
+  "paymentTermsDays": 30,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 5,
+  "outstanding": 446250,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.403Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af99",
+  "code": "SUP-004",
+  "name": "Siraha Kisan Sahakari",
+  "contactPerson": "Dinesh Chaudhary",
+  "phone": "+977 9800000103",
+  "address": {
+   "city": "Lahan",
+   "district": "Siraha"
+  },
+  "vatRegistered": false,
+  "category": "raw_material",
+  "paymentTermsDays": 7,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 3,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.405Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af9a",
+  "code": "SUP-005",
+  "name": "Dang Valley Oilseeds",
+  "contactPerson": "Gopal Oli",
+  "phone": "+977 9800000104",
+  "address": {
+   "city": "Ghorahi",
+   "district": "Dang"
+  },
+  "vatRegistered": false,
+  "category": "raw_material",
+  "paymentTermsDays": 30,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 4,
+  "outstanding": 941622,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.407Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af9b",
+  "code": "SUP-006",
+  "name": "Birgunj Polymers",
+  "contactPerson": "Manoj Agrawal",
+  "phone": "+977 9800000105",
+  "address": {
+   "city": "Birgunj",
+   "district": "Parsa"
+  },
+  "vatRegistered": true,
+  "category": "packaging",
+  "paymentTermsDays": 30,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 3,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.409Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af9c",
+  "code": "SUP-007",
+  "name": "Terai Print & Pack",
+  "contactPerson": "Santosh Gupta",
+  "phone": "+977 9800000106",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "vatRegistered": true,
+  "category": "packaging",
+  "paymentTermsDays": 30,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 5,
+  "outstanding": 64410,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.411Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af9d",
+  "code": "SUP-008",
+  "name": "Hetauda Plastic Udhyog",
+  "contactPerson": "Kiran Lama",
+  "phone": "+977 9800000107",
+  "address": {
+   "city": "Hetauda",
+   "district": "Makwanpur"
+  },
+  "vatRegistered": true,
+  "category": "packaging",
+  "paymentTermsDays": 21,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 3,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.415Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af9e",
+  "code": "SUP-009",
+  "name": "Janaki Engineering Works",
+  "contactPerson": "Ashok Mistri",
+  "phone": "+977 9800000108",
+  "address": {
+   "city": "Janakpur",
+   "district": "Dhanusha"
+  },
+  "vatRegistered": false,
+  "category": "machinery",
+  "paymentTermsDays": 15,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 4,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.417Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af9f",
+  "code": "SUP-010",
+  "name": "Dhanusha Transport Sewa",
+  "contactPerson": "Lalit Sah",
+  "phone": "+977 9800000109",
+  "address": {
+   "city": "Dhalkebar",
+   "district": "Dhanusha"
+  },
+  "vatRegistered": false,
+  "category": "services",
+  "paymentTermsDays": 7,
+  "creditLimit": 0,
+  "tdsRate": 1.5,
+  "rating": 4,
+  "outstanding": 0,
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.419Z"
+ }
+]

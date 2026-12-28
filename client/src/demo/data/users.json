@@ -1,0 +1,63 @@
+[
+ {
+  "_id": "6b323b89cfff897bd4c6af6b",
+  "name": "Ramesh Kumar Sah",
+  "email": "owner@himalayapureoil.example",
+  "role": {
+   "_id": "6b323b88aeac81d34d3eb75d",
+   "key": "owner",
+   "name": "Owner / Super Admin"
+  },
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:53.043Z",
+  "lastLoginAt": "2026-12-28T10:36:10.552Z"
+ },
+ {
+  "_id": "6b323b89cfff897bd4c6af6c",
+  "name": "Sunil Yadav",
+  "email": "factory@himalayapureoil.example",
+  "role": {
+   "_id": "6b323b88aeac81d34d3eb75f",
+   "key": "factory_manager",
+   "name": "Factory Manager"
+  },
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:53.371Z"
+ },
+ {
+  "_id": "6b323b89cfff897bd4c6af6d",
+  "name": "Anita Jha",
+  "email": "accounts@himalayapureoil.example",
+  "role": {
+   "_id": "6b323b88aeac81d34d3eb761",
+   "key": "accountant",
+   "name": "Accountant"
+  },
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:53.683Z"
+ },
+ {
+  "_id": "6b323b89cfff897bd4c6af6e",
+  "name": "Bikash Mandal",
+  "email": "sales@himalayapureoil.example",
+  "role": {
+   "_id": "6b323b88aeac81d34d3eb763",
+   "key": "sales_executive",
+   "name": "Marketing & Sales Executive"
+  },
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:53.996Z"
+ },
+ {
+  "_id": "6b323b8acfff897bd4c6af6f",
+  "name": "Priya Karna",
+  "email": "marketing@himalayapureoil.example",
+  "role": {
+   "_id": "6b323b88aeac81d34d3eb765",
+   "key": "digital_marketing",
+   "name": "Digital Marketing Manager"
+  },
+  "isActive": true,
+  "createdAt": "2026-12-28T10:35:54.310Z"
+ }
+]
