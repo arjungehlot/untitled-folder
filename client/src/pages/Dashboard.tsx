@@ -4,6 +4,7 @@ import { Link } from 'react-router';
 import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell as Slice, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import { Avatar } from '@/components/Brand';
 import { FlowChart } from '@/components/FlowChart';
+import { HUE } from '@/components/Look';
 import { Badge, Button, ErrorBox, Loading } from '@/components/ui';
 import { adDate, bs, cn, compact, money, qty, title, useFetch } from '@/lib/utils';
 import { can, useAuth } from '@/store/auth';
@@ -15,11 +16,6 @@ function CountUp({ to, format }: { to: number; format: (n: number) => string }) 
   useEffect(() => { if (still()) { setN(to); return; } let id = 0; const t0 = performance.now(); const a = from.current; const step = (t: number) => { const p = Math.min(1, Math.max(0, (t - t0) / 900)); const v = a + (to - a) * (1 - (1 - p) ** 3); from.current = v; setN(p === 1 ? to : v); if (p < 1) id = requestAnimationFrame(step); }; id = requestAnimationFrame(step); return () => cancelAnimationFrame(id); }, [to]);
   return <><span aria-hidden="true">{format(n)}</span><span className="sr-only">{format(to)}</span></>;
 }
-/** Card colours: icon tile, card tint and border, and the light that runs round the border on hover. */
-const HUE = {
-  blue: ['bg-blue-600 text-white', 'border-blue-200 bg-blue-50/70 hover:border-blue-400', '#1d4ed8'], mustard: ['bg-mustard text-navy', 'border-amber-300/80 bg-amber-50/80 hover:border-amber-400', '#d99a06'], green: ['bg-emerald-600 text-white', 'border-emerald-200 bg-emerald-50/70 hover:border-emerald-400', '#059669'],
-  rose: ['bg-rose-600 text-white', 'border-rose-200 bg-rose-50/70 hover:border-rose-400', '#e11d48'], violet: ['bg-violet-600 text-white', 'border-violet-200 bg-violet-50/70 hover:border-violet-400', '#7c3aed'], cake: ['bg-cake text-white', 'border-orange-200 bg-orange-50/70 hover:border-orange-300', '#8a5a2b'],
-} as const;
 interface K { icon: LucideIcon; hue: keyof typeof HUE; label: string; value: number; format: (n: number) => string; sub: string; to: string; warn?: boolean; change?: number }
 function Kpi({ k, i }: { k: K; i: number }) {
   const [tile, card, glow] = HUE[k.hue]; const up = (k.change ?? 0) >= 0;
